@@ -115,3 +115,13 @@ After downloading or generating files, always verify that none of them are empty
 ll          # List files with detailed info; check column 5 (size in bytes) to ensure it is > 0
 ls -lh      # Same output with human-readable file sizes (K, M, G)
 ```
+### Automating Tasks with for Loops
+A for loop iterates sequentially over all matching files in a directory and runs the same command on each file:
+```bash
+for var in *; do
+    command "$var" -o ${var/.ext/_new.ext}
+; done
+```
+- for var in * : Loops through every file in the current folder and assigns its name to the variable $var.
+- do ... done : Marks the beginning and end of the loop body (both keywords are required).
+- ${var/.gff/_longest.gff} : Parameter substitution—replaces .gff in the original filename with _longest.gff for the output file (do not wrap ${...} in double quotes).
