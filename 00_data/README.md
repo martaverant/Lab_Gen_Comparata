@@ -54,4 +54,18 @@ done < "$AN2name"
 - Reads diptera_dataset.tsv line by line (while IFS=$'\t' read -r AN sname ID).
 - Uses ncbi-datasets (datasets download genome accession "$AN" --include genome,gff3) to download only the genome assembly and GFF3 annotation, unzips them, renames both files with the 6-letter species ID, and deletes the temporary unzipped directory.
 
+30/11/2026
+
+(anche inserire nel 00_bash folder) 
+per verificare che i file non sono vuoti (sia quella 00_genome e 01_gff): 
+ll (quinta colonna) 
+ci manca Anoste però 
+terminiamo il lavoro di annotazione (guarda 04_annottazione) 
+
+
+
+
+
+
+
 
