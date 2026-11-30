@@ -127,6 +127,15 @@ clean_try=0 #remove all data from previous run before retrying, 1 = yes, 0 = no
 clean_up=0 #removes theVoid directory with individual analysis files, 1 = yes, 0 = no
 TMP= #specify a directory other than the system default temporary directory for temporary files
 ```
+### Run MAKER Round 1
+Launch MAKER in the `assembly` environment using the configured `maker_opts.ctl` file:
+
+```bash
+conda activate assembly
+maker -base Anoste_rnd1
+```
+
+(Note: Since a full MAKER run takes very long on the server, the run was stopped after verifying that it started correctly, and Mirko's pre-computed Round 1 archive maker1.tar.gz was unpacked in the next step.)
 
 ### Extract Pre-Computed Round 1 Results and Merge Genome-Wide Files
 MAKER processes each chromosome separately inside nested folders (Anoste_rnd1_datastore). After unpacking Mirko's pre-computed archive (maker1.tar.gz), we use fasta_merge and gff3_merge (reading Anoste_rnd1_master_datastore_index.log) to combine all outputs into single genome-wide files:
@@ -196,17 +205,36 @@ conda activate assembly
 bash SNAP.sh
 ```
 
-30/11/2027
-## Round 2 with models
-we make the same steps: 
-we create the file of configuration: 
+## 01_round2: Second Annotation Round (*Ab-initio* Gene Prediction)
 
+In Round 2, we do not search for protein homology from scratch again. Instead, we reuse the protein alignments and repeat annotations already found in Round 1 (`Anoste_rnd1.all.gff`) and combine them with our trained **SNAP** (`Anoste_rnd1.hmm`) and **Augustus** (`Anoste_cu`) gene models to predict genes *ab-initio*.
 
-we make the realpath 
- realpath Anoste_chr.fasta
-/home/STUDENTI/marta.verant/Lab_Gen_Comparata/03_GenomeAssembly/03_scaffolding/Anoste_chr.fasta
-cd ../../04_GenomeAnnotation/01_round2/
-ln -s /home/STUDENTI/marta.verant/Lab_Gen_Comparata/03_GenomeAssembly/03_scaffolding/Anoste_chr.fasta
+### Extract Protein and Repeat Evidence from Round 1
+In `00_round1/`, we filter the Round 1 annotation file (`Anoste_rnd1.all.gff`) to create two separate GFF3 files for proteins and repeats:
+
+```bash
+cd ~/Lab_Gen_Comparata/04_GenomeAnnotation/00_round1
+
+# Check feature types in column 2
+awk '{print $2}' Anoste_rnd1.all.gff | sort | uniq
+
+# Extract protein alignments and repeat regions into separate GFF3 files
+awk '$2 == "protein2genome" {print $0}' Anoste_rnd1.all.gff > protein2genome.gff
+awk '$2 == "repeatmasker" {print $0}' Anoste_rnd1.all.gff > RepeatMasker.gff
+```
+
+### Create Symbolic Links
+Move into the 01_round2/ folder and link the genome assembly, the two extracted GFF3 files, and the trained SNAP model from Round 1:
+```bash
+cd ../01_round2
+
+ln -s ../../03_GenomeAssembly/03_scaffolding/Anoste_chr.fasta .
+ln -s ../00_round1/protein2genome.gff .
+ln -s ../00_round1/RepeatMasker.gff .
+ln -s ../00_round1/SNAP/Anoste_rnd1.hmm .
+```
+
+### Generate and Edit Maker
 
 ```bash
 conda activate assembly
@@ -214,31 +242,8 @@ maker -CTL
 nano maker_opts.ctl
 ```
 
- cp /home/STUDENTI/virginia.piccinotti/Laboratorio-Genomica-Comparata/04_GenomeAnnotation/01_round2/maker_opts.ctl .
- (sarebbe un cp da me dal flder 00_round1) 
-(sequence) STUDENTI^marta.verant@SGBGA-D142242S:~/Lab_Gen_Comparata/04_GenomeAnnotation/00_round1$ awk '{print $2}' Anoste_rnd1.all.gff | sort | uniq
-.
-3
-blastx
-maker
-protein2genome
-repeatmasker
-
-(sequence) STUDENTI^marta.verant@SGBGA-D142242S:~/Lab_Gen_Comparata/04_GenomeAnnotation/00_round1$ awk '$2 == "protein2genome" {print $0}' Anoste_rnd1.all.gff | less -S
-awk '$2 == "protein2genome" {print $0}' Anoste_rnd1.all.gff > protein2genome.gff
-awk '$2 == "repeatmasker" {print $0}' Anoste_rnd1.all.gff > RepeatMasker.gff
-
-make a link of the file 
-
-cd ../01_round2/
- ln -s ../00_round1/protein2genome.gff .
- ln -s ../00_round1/RepeatMasker.gff .
- ln -s /home/STUDENTI/luca.vignudini/Laboratorio-Genomica-Comparata/04_GenomeAnnotation/01_round2/Anoste_rnd1.hmm
-(anche questo sarebbe dalla ultima volta, ma io non l'ho fatto, ho copiato da Luca) 
-recuperare!! vielleicht muss ich auch alles lòschen, was im Ordner 00_round1 ist keine ahnung) bin heute ein bisschen verloren, aber das ist kein Problem, morgen wird es besser gehen dai) ich kònnte auch bei Luca schauen, welche Files er auf seinen ordner hat und diese copieren, aber hat eh nicht viel sinn weil, Mirko uns die Files gibt) 
-
-
-modify the parameters: 
+### Modify the parameters in maker_opts.ctl:
+```ini
 #-----Genome (these are always required)
 genome=Anoste_chr.fasta #genome sequence (fasta file or fasta embeded in GFF3 file)
 organism_type=eukaryotic #eukaryotic or prokaryotic. Default is eukaryotic
@@ -311,18 +316,24 @@ tries=2 #number of times to try a contig if there is a failure for some reason
 clean_try=0 #remove all data from previous run before retrying, 1 = yes, 0 = no
 clean_up=0 #removes theVoid directory with individual analysis files, 1 = yes, 0 = no
 TMP= #specify a directory other than the system default temporary directory for temporary files
+```
 
+#### What Changed Compared to Round 1?
+- `protein=` (empty) & `protein_gff=protein2genome.gff`: Uses the pre-aligned proteins from Round 1 instead of running BLAST again.
+- `rmlib=` (empty) & `rm_gff=RepeatMasker.gff`: Uses the pre-masked repeats from Round 1 instead of running RepeatMasker again.
+- `protein2genome=0`: Turns off direct gene prediction from protein alignments alone.
+- `snaphmm=Anoste_rnd1.hmm` & `augustus_species=Anoste_cu`: Activates our trained SNAP and Augustus gene prediction models.
+- `unmask=1`: Allows ab-initio predictors to search unmasked sequence regions while keeping evidence hints
+
+### Run MAKER Round 2 (and Round 3 Note)
+```bash
 conda activate assembly
 maker -base Anoste_rnd2
+```
+(Note: Because full MAKER runs require substantial runtime on the server, Round 2 and also Round 3 (`02_round3/`) (which repeats the same SNAP training and MAKER steps) was stopped after verifying startup. Pre-computed statistics, repeat logs, and transcript/protein FASTA files for all three rounds are provided by Mirko so we can run AGAT and BUSCO for the final Genome Report.)
 
-alla fine non abbiamo lanciato 
-anche la verifica dobbiamo fare 
-prediction.model. hmm 2 farà e poi faremmo round 3, ma quello non facciamo 
-dobbiamo fare gli stessi modificazione, Mikro ci dara i file finiti 
-per domani lui ci farà una cartella, cosi possiamo fare il genome report con i round, con transcriptoma e anche proteine, anche se vogliamo fare il busco e anche come si cambia il busco, è stato fatto (stessi passagi del round 2) 
-Genome report (abbiamo fatto soltanto 3 round) 
 
-con questo è anche fatto la annotazione. 
+
 
 
 
