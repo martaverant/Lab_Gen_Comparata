@@ -105,3 +105,13 @@ chmod +x script.sh    # Make script executable
 
 * **Output Redirection (`-o`, `>`, `>>`):** `-o` specifies an output file name; `>` writes output into a file (overwriting existing content), while `>>` appends output to the end of an existing file.
 * **Symbolic Links (`ln -s`):** Creates shortcuts to large files without duplicating them (cyan = valid link, red = broken link, pink = compressed/image file). Paths can be **relative** (`../`) or **absolute** (`/home/...`).
+
+
+## 7. Checking File Integrity (`ll`) & `for` Loops
+
+### Check That Files Are Not Empty (`ll`)
+After downloading or generating files, always verify that none of them are empty (`0` bytes) by checking the **5th column** (file size) in `ll` (`ls -l`):
+```bash
+ll          # List files with detailed info; check column 5 (size in bytes) to ensure it is > 0
+ls -lh      # Same output with human-readable file sizes (K, M, G)
+```
