@@ -23,9 +23,8 @@ cd ../../                         # Move up two directory levels
 cd Lab_Gen_Comparata/03.../00.../ # Chain folders and complete names with Tab
 ```
 
-*Tip: Avoid spaces in file and directory names—use underscores (`_`) or hyphens (`-`) instead.*
+*Tipp: Avoid spaces in file and directory names—use underscores (`_`) or hyphens (`-`) instead.*
 
----
 
 ## 2. Reading, Inspecting & Editing Files
 
@@ -37,8 +36,6 @@ cd Lab_Gen_Comparata/03.../00.../ # Chain folders and complete names with Tab
 | `tail -n 10 <file>` | Show the last 10 lines of a file (or use `tail -f` to follow a growing log file) | `tail -n 10 genome.fasta` |
 | `wc -l <file>` | Count total lines in a file (`wc` alone shows lines, words, and characters) | `wc -l reads.fastq` |
 | `nano <file>` | Create or open a text/script file in the terminal to edit and save | `nano mapping.sh` |
-
----
 
 ## 3. Redirection & Pipes (`|`)
 
@@ -52,8 +49,6 @@ cd Lab_Gen_Comparata/03.../00.../ # Chain folders and complete names with Tab
 grep ">" input.fasta | wc -l > sequence_count.txt   # Count FASTA sequences and save total
 grep "word" file1 | sed 's/ /\t/g' | head -n 10     # Chain commands and peek at first 10 lines
 ```
-
----
 
 ## 4. Text Processing Tools (`grep`, `awk`, `sed`)
 
@@ -75,8 +70,6 @@ awk '{print $1}' table.tsv     # Print only the first column of a table
 sed 's/old/new/g' file.txt     # Replace every occurrence of "old" with "new"
 ```
 
----
-
 ## 5. File Permissions & Running Scripts
 
 Start Bash scripts (`.sh`) with a shebang (`#!/bin/bash`) and add comments (`#`) explaining what each step does:
@@ -91,8 +84,6 @@ chmod +x script.sh    # Make script executable
 ./script.sh           # Execute script
 ```
 
----
-
 ## 6. Essential Keyboard Shortcuts
 
 - **`Tab` (Auto-completion):** Type the first few letters of a command, file, or folder name and press `Tab`. Press `Tab` twice to see all matching options.
@@ -103,25 +94,26 @@ chmod +x script.sh    # Make script executable
 - **`Ctrl + l` or `clear` (Clear screen):** Clears the terminal window to keep your workspace clean.
 
 
-* **Output Redirection (`-o`, `>`, `>>`):** `-o` specifies an output file name; `>` writes output into a file (overwriting existing content), while `>>` appends output to the end of an existing file.
-* **Symbolic Links (`ln -s`):** Creates shortcuts to large files without duplicating them (cyan = valid link, red = broken link, pink = compressed/image file). Paths can be **relative** (`../`) or **absolute** (`/home/...`).
-
-
-## 7. Checking File Integrity (`ll`) & `for` Loops
-
-### Check That Files Are Not Empty (`ll`)
+## 7. Check That Files Are Not Empty (`ll`)
 After downloading or generating files, always verify that none of them are empty (`0` bytes) by checking the **5th column** (file size) in `ll` (`ls -l`):
 ```bash
 ll          # List files with detailed info; check column 5 (size in bytes) to ensure it is > 0
 ls -lh      # Same output with human-readable file sizes (K, M, G)
 ```
-### Automating Tasks with for Loops
-A for loop iterates sequentially over all matching files in a directory and runs the same command on each file:
+
+## 8. Automating Tasks with `for` Loops or `while`
+A `for` loop iterates sequentially over all matching files in a directory and runs the same command on each file:
 ```bash
-for var in *; do
-    command "$var" -o ${var/.ext/_new.ext}
-; done
+for var in *; do command "$var" -o ${var/.ext/_new.ext}; done
 ```
 - for var in * : Loops through every file in the current folder and assigns its name to the variable $var.
 - do ... done : Marks the beginning and end of the loop body (both keywords are required).
 - ${var/.gff/_longest.gff} : Parameter substitution—replaces .gff in the original filename with _longest.gff for the output file (do not wrap ${...} in double quotes).
+
+A `while` loop runs as long as a condition remains true—for example, reading a tab-separated file line by line (as used in 00_data/download_dataset.sh):
+```bash
+while IFS=$'\t' read -r col1 col2 col3; do command "$col1" "$col3"; done < table.tsv
+```
+- while IFS=$'\t' read -r col1 col2 col3 : Reads each tab-separated row from the input file and stores the columns in variables ($col1, $col2, $col3).
+- done < table.tsv : Feeds the file table.tsv line by line into the loop until the end of the file is reached.
+
