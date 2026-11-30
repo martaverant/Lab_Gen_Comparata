@@ -58,9 +58,32 @@ done < "$AN2name"
 
 (anche inserire nel 00_bash folder) 
 per verificare che i file non sono vuoti (sia quella 00_genome e 01_gff): 
-ll (quinta colonna) 
+ll (verificare se la quinta colonna non è vuota) 
 ci manca Anoste però 
 terminiamo il lavoro di annotazione (guarda 04_annottazione) 
+
+estrazione dei proteine: 
+gli ortogruppi vogliamo identificare 
+estrazione con agat ma prima i file gff nella versione longest isoforms varianti di isoforme diverse 
+filtrare il nostro gff per scegliere la isoforma piu lunga (non ce la scelta specifica per loro ) si pensa che ha piu informazioni. 
+
+cd 01_gff/
+conda activate GAAS
+dobbiamo lanciarlo su tutti i file dontro nella cartella 
+
+commandi FOUR LOOP (cugino di while): 
+for i in *: qualunque cosa nel folder
+;do : script input la variabile che abbiamo scelto (i) 
+; done: chuidiamo il forloop 
+: (-o output del programma) e modifichiamo il output _longest.gff) 
+ for gff in *; do agat_sp_keep_longest_isoform.pl --gff "$gff" -o ${gff/.gff/_longest.gff}; done
+
+
+ 
+
+
+
+
 
 
 
