@@ -30,8 +30,8 @@ bash download_dataset.sh diptera_dataset.tsv
 
 AN2name=$1
 
-mkdir -p 00_genome
-mkdir -p 01_gff
+mkdir 00_genome
+mkdir 01_gff
 
 while IFS=$'\t' read -r AN sname ID; do
         echo $AN
