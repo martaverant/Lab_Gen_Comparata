@@ -198,38 +198,4 @@ bash SNAP.sh
 
 
 
-~/Lab_Gen_Comparata/00_data$
- mkdir 00_data
-cd 00_data
-nano diptera_dataset.tsv
-cat diptera_dataset.tsv
-script:
-ln -s /home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/99_scripts/download_dataset.sh .
-cat download_dataset.sh
-#!/bin/bash
-
-#This script downloads genomes and relative gff from NCBI datasets creating ready to use folders
-
-AN2name=$1
-
-mkdir 00_genome
-mkdir 01_gff
-
-while IFS=$'\t' read -r AN sname ID; do
-        echo $AN
-        #download specifying the name of the folder
-        datasets download genome accession "$AN" --filename "$ID".zip --include genome,gff3
-        #unzip specifying the name of the folder
-        unzip "$ID".zip -d "$ID"
-        #rename the two file of interest
-        mv "$ID"/ncbi_dataset/data/"$AN"/*.fna 00_genome/"$ID".fna
-        mv "$ID"/ncbi_dataset/data/"$AN"/*.gff 01_gff/"$ID".gff
-        #delete the folder
-        rm -r "$ID"/
-done < "$AN2name"
-
-conda activate sequence
- bash download_dataset.sh diptera_dataset.tsv
-
-
 
