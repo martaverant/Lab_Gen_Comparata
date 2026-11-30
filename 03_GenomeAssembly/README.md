@@ -37,7 +37,7 @@ Explanation of the Commands (wtdbg2 & wtpoa-cns)
 Copy the pre-assembled `Anoste_raw.fasta` file from a classmate's directory into the working folder:
 
 ```bash
-cp /home/STUDENTI/virginia.piccinotti/Anoste_raw.fasta ~/Lab_Gen_Comparata/03_GenomeAssembly/00_assembly_raw/
+cp /home/STUDENTI/virginia.piccinotti/Anoste_raw.fasta ~/Laboratorio-Genomica-Comparata/03_GenomeAssembly/00_assembly_raw/
 ```
 
 ### Initial Quality Check (BUSCO)
