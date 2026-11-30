@@ -54,29 +54,28 @@ done < "$AN2name"
 - Reads diptera_dataset.tsv line by line (while IFS=$'\t' read -r AN sname ID).
 - Uses ncbi-datasets (datasets download genome accession "$AN" --include genome,gff3) to download only the genome assembly and GFF3 annotation, unzips them, renames both files with the 6-letter species ID, and deletes the temporary unzipped directory.
 
-30/11/2026
 
-(anche inserire nel 00_bash folder) 
-per verificare che i file non sono vuoti (sia quella 00_genome e 01_gff): 
-ll (verificare se la quinta colonna non è vuota) 
-ci manca Anoste però 
-terminiamo il lavoro di annotazione (guarda 04_annottazione) 
+## Post-Download Processing: File Verification & Longest Isoform Filtering
 
-estrazione dei proteine: 
-gli ortogruppi vogliamo identificare 
-estrazione con agat ma prima i file gff nella versione longest isoforms varianti di isoforme diverse 
-filtrare il nostro gff per scegliere la isoforma piu lunga (non ce la scelta specifica per loro ) si pensa che ha piu informazioni. 
+### Verify Downloaded Files (ll)
+Before running downstream analyses, check that none of the downloaded genome (.fna) or annotation (.gff) files are empty by inspecting the 5th column (file size) in ll:
+```bash
+ll 00_genome/ 01_gff/
+```
+(Note: Our own Anopheles stephensi (Anoste) genome and final annotation are added after.)
 
+## Filter GFF3 Annotations for the Longest Isoform per Gene (AGAT)
+
+Reference GFF3 annotations often contain multiple splice variants (isoforms) per gene. To avoid counting isoforms as separate genes during orthogroup inference, we filter every .gff file in 01_gff/ using a for loop (see 00_Bash 7.) and agat_sp_keep_longest_isoform.pl (GAAS environment) to retain only the longest isoform per gene (which typically carries the most exon information):
+```bash
 cd 01_gff/
 conda activate GAAS
-dobbiamo lanciarlo su tutti i file dontro nella cartella 
 
-commandi FOUR LOOP (cugino di while): 
-for i in *: qualunque cosa nel folder
-;do : script input la variabile che abbiamo scelto (i) 
-; done: chuidiamo il forloop 
-: (-o output del programma) e modifichiamo il output _longest.gff) 
- for gff in *; do agat_sp_keep_longest_isoform.pl --gff "$gff" -o ${gff/.gff/_longest.gff}; done
+for gff in *; do agat_sp_keep_longest_isoform.pl --gff "$gff" -o ${gff/.gff/_longest.gff}; done
+```
+
+(Next step: Extract and translate the protein sequences from these *_longest.gff files together with the corresponding .fna genome files for orthogroup identification.)
+
 
 
  
