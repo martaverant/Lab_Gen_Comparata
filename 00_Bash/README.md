@@ -69,6 +69,13 @@ awk '{print $1}' table.tsv     # Print only the first column of a table
 ```bash
 sed 's/old/new/g' file.txt     # Replace every occurrence of "old" with "new"
 ```
+### Tricks from Protein Formatting
+- **`sed -E` with `(...)` and `\1`:** Matches a part of a line in `(...)` and reuses it as `\1` in the replacement (for example, grabbing the protein name after `name=`).
+- **`<(command)` (Process substitution):** Feeds the output of a command (like `grep ">" file.faa`) into another tool as if it were a file—without saving a temporary file.
+- **`awk` counter (`++count`):** Loops through lines and numbers headers one by one (`>Anoste|protein1`, `>Anoste|protein2`, ...), while leaving sequence lines as they are.
+- **`basename -s .faa`:** Cuts off the `.faa` ending from a filename (for example, `species.faa` becomes `species`).
+- **`sed -i`:** Overwrites the file directly instead of only printing to the screen (test without `-i` first!).
+
 
 ## 5. File Permissions & Running Scripts
 
