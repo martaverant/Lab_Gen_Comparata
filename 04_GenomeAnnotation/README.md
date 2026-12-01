@@ -333,9 +333,10 @@ maker -base Anoste_rnd2
 (Note: Because full MAKER runs require substantial runtime on the server, Round 2 and also Round 3 (`02_round3/`) (which repeats the same SNAP training and MAKER steps) was stopped after verifying startup. Pre-computed statistics, repeat logs, and transcript/protein FASTA files for all three rounds are provided by Mirko so we can run AGAT and BUSCO for the final Genome Report.)
 
 
+
+
+
 01/12/2027
-
-
 Annotation, all rounds
 /home/PERSONALE/mirko.martini3/Lab_CompGeno/annotations
 genoma: /home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/03_GenomeAssembly/03_scaffolding/Anoste_chr.fasta
