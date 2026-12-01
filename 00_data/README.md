@@ -74,99 +74,100 @@ conda activate GAAS
 for gff in *; do agat_sp_keep_longest_isoform.pl --gff "$gff" -o ${gff/.gff/_longest.gff}; done
 ```
 
-01/12/2026
+## Protein Extraction and Header Standardization
 
-~/Lab_Gen_Comparata/00_data$ mkdir 02_proteoms
+After filtering the reference GFF3 files to retain the longest isoform per gene (`*_longest.gff`), we extract and translate the coding sequences into protein FASTA files (`.faa`) inside `02_proteoms/` using `agat_sp_extract_sequences.pl` (`GAAS` environment):
+
+```bash
+cd ~/Lab_Gen_Comparata/00_data
+mkdir 02_proteoms
 cd 01_gff/
+
+# Preview the command first with echo before running it for real
+for gff in *_longest.gff; do echo agat_sp_extract_sequences.pl -g "$gff" -f ../00_genome/${gff/_longest.gff/.fna} -t cds -p --cfs --output ../02_proteoms/${gff/_longest.gff/.faa}; done
+
+# Run extraction and protein translation
 for gff in *_longest.gff; do agat_sp_extract_sequences.pl -g "$gff" -f ../00_genome/${gff/_longest.gff/.fna} -t cds -p --cfs --output ../02_proteoms/${gff/_longest.gff/.faa}; done
+```
+### Parameters
+- -t cds : Specifies the feature type (cds, coding sequence) to extract.
+- -p : Translates nucleotide sequences into proteins.
+- --cfs : Removes trailing stop codons (*) from protein sequences so they do not cause downstream issues.
+- echo test : Printing the full command before executing lets you verify paths and filename replacements safely first.
 
--t: tipo di sequenza
--p: translate in protein
---cfs: asterisco potrebbe fare probleme lo togliamo (che segnala un codone di stop) 
---cis: 
-quando non siete sicuri -> con echo: for gff in *_longest.gff; do echo "intero comando prima del done" -> come farebbe e poi lanciare il commando 
+### Inspect & Standardize FASTA Headers
+Before running orthology inference, check file sizes (ll) and inspect the FASTA headers (head -n1 *) in 02_proteoms/:
 
+```bash
+cd ~/Lab_Gen_Comparata/00_data/02_proteoms
 ll
 head -n1 *
-creare un set che uniforma e viene utilizzato su tutte, ma non lo possiamo anche usare su ANOSTE
-la riga trasformarla con sed e regegs, un sed non è definitivo, non la sovrascrive è solo un output
+```
 
-sed -E 's/cds/coding_sequence/' Zeucuc.faa | head
-modificato: type=coding_sequence
-sed -E 's/-/__/g' Zeucuc.faa | head
+Because reference GFF3/FASTA headers vary across NCBI species—and our own Anopheles stephensi (Anoste) annotation from 04_GenomeAnnotation has a different header structure—we standardize headers to a uniform format (>SpeciesID|ProteinID):
 
-s: sostitution
+### 1. Test regex replacement on a single header line using process substitution <(...):
 
-## Generalizzazione:
-sed vuole un file
-file temporaneo common substitution: 
-opposto del reindirezzamento
-un file fittizio
-cerchiamo solo i header (grep ">")
+```bash
+sed -E 's/>rna-.[^ ]+ gene=gene-.[^ ]+ name=(.[^ ]+) .+$/>Zeucuc|\1/' <(grep ">" Zeucuc.faa) | head
+```
 
-header />rna-. qualunche spazio
-e la struttura gene=gene
-[^ ] senza 
+### 2. Apply header standardization to all reference proteomes (excluding Anoste):
 
-sed -E 's/>rna-.[^ ]+ gene=gene-.[^ ]+ name=(.[^ ]+) .+$/>Zeucuc\|\1/' <(grep ">" Zeucuc.faa) | head
-
-dobbiamo farlo a ogni specie (ma non su Anoste): 
+```bash
 mv Anoste.faa ..
 for geno in *; do sed -E "s/>rna-.[^ ]+ gene=gene-.[^ ]+ name=(.[^ ]+) .+$/>${geno/.faa/}\|\1/" "$geno" > ${geno/.faa/_renamed.faa}; done
+```
 
-for Anoste: perche abbiamo fatto noi la Annotazione
-awk '/^>/ {printf ">Anoste|protein%d\n", ++count; next} {print}' Anoste.faa > Anoste_renamed.faa
+### 3. Format headers for Anoste (from our own MAKER annotation) using awk:
 
-identificare le sequenze e 
-script: questo script elimina tutti le pseudogeni
+```bash
+cd ~/Lab_Gen_Comparata/00_data/02_proteoms
+awk '/^>/ {printf ">Anoste|protein%d\n", ++count; next} {print}' ../Anoste.faa > Anoste_renamed.faa
+```
 
-ln -s /home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/99_scripts/pseudogene_find_eliminate.sh
-cat pseudogene_find_eliminate.sh
+### 4. Overwrite original .faa names with the *_renamed.faa files (renaming loop with mv):
 
+```bash
+for i in *_renamed.faa; do mv "$i" "${i/_renamed/}"; done
+```
+
+## Pseudogene Filtering (pseudogene_find_eliminate.sh)
+To identify and remove sequences containing internal stop codons (*) / potential pseudogenes, we look at Mirko's script `pseudogene_find_eliminate.sh` :
+
+```bash
 #!/bin/bash/
-
 # list each plausible pseudogene present.
-
 mkdir raw_proteomes
 mv *.faa raw_proteomes/
-
 #make proteome one line
 cd raw_proteomes
 for proteome in *.faa; do
         awk '{if(NR==1) {print $0} else {if($0 ~ /^>/) {print "\n"$0} else {printf $0}}}' "$proteome" > ../${proteome/.faa}".faa"
 done
 cd ..
-
 #Extract all pseudogene names
 mkdir 00_pseudogene_name
-
 for proteome in *.faa; do
         species=$(basename -s .faa "$proteome")
         grep -B1 '*' "$proteome" | grep ">" >> 00_pseudogene_name/"$species"_pseudogenes_name.txt
 done
-
 #removes sequences identified as pseudogenes
-
 for pseudo_file in 00_pseudogene_name/*_pseudogenes_name.txt; do
         species=$(basename -s _pseudogenes_name.txt "$pseudo_file")
         while IFS=$'\t' read -r header; do
                 sed -E -i "/${header}/{N;d;}" "$species".faa # N option loads the next line found after the pattern and put it into pattern space too; d delete the pattern space
         done < "$pseudo_file"
 done
-
 mv 00_pseudogene_name ../00_genome
+```
 
-
-serve per rinominare i file renamed (con header giusti) sovrascrivere con i file senza renamed: 
-for i in *_renamed.faa; do mv $i ${i/_renamed/}; done
-
--i: sovvrascrivere il file di output
-
-##per lanciare il script: 
+Link the script and start it: 
+```bash
+ln -s /home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/99_scripts/pseudogene_find_eliminate.sh .
 bash pseudogene_find_eliminate.sh
+```
 
-non funziona il script!
-guardiamo la prossima volta 
 
 
 
