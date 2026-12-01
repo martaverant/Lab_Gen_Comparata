@@ -332,15 +332,46 @@ maker -base Anoste_rnd2
 ```
 (Note: Because full MAKER runs require substantial runtime on the server, Round 2 and also Round 3 (`02_round3/`) (which repeats the same SNAP training and MAKER steps) was stopped after verifying startup. Pre-computed statistics, repeat logs, and transcript/protein FASTA files for all three rounds are provided by Mirko so we can run AGAT and BUSCO for the final Genome Report.)
 
+
 Annotation, all rounds
 /home/PERSONALE/mirko.martini3/Lab_CompGeno/annotations
 genoma: /home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/03_GenomeAssembly/03_scaffolding/Anoste_chr.fasta
 
+to do:
+copy the 3 states di annotation: busco e agat statistics
+the round 3 is the final round
+
+/home/PERSONALE/mirko.martini3/Lab_CompGeno/maker_annotations.tar.gz
+genoma: /home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/03_GenomeAssembly/03_scaffolding/Anoste_chr.fasta
  
+maker2_annotation.proteins.fasta (prendiamo il secondo perchè quello è il miglore)
+cp maker2_annotation.proteins.fasta ../../00_data/02_proteoms/Anoste.faa
 
+da fare ancora a casa: 
 
+## per maker 2:
+```bash
+conda activate GAAS
+agat_sp_statistics.pl --gff maker2_annotation.gff -o Anoste_rnd2_model_stats.log
+agat_sq_repeats_analyzer.pl -i maker2_annotation.gff -o Anoste_rnd2_repeats.log 
 
+conda activate sequence
+export NUMEXPR_MAX_THREADS=80
+busco -m prot -l $BUSCO/diptera_odb12 -c 8 -o Anoste_rnd2_prot_busco -i maker2_annotation.proteins.fasta 
+busco -m tran -l $BUSCO/diptera_odb12 -c 8 -o Anoste_rnd2_tran_busco -i maker2_annotation.transcripts.fasta
+```
 
+## per maker 3: 
+```bash
+conda activate GAAS
+agat_sp_statistics.pl --gff maker3_annotation.gff -o Anoste_rnd3_model_stats.log
+agat_sq_repeats_analyzer.pl -i maker3_annotation.gff -o Anoste_rnd3_repeats.log 
+
+conda activate sequence
+export NUMEXPR_MAX_THREADS=80
+busco -m prot -l $BUSCO/diptera_odb12 -c 8 -o Anoste_rnd3_prot_busco -i maker3_annotation.proteins.fasta 
+busco -m tran -l $BUSCO/diptera_odb12 -c 8 -o Anoste_rnd3_tran_busco -i maker3_annotation.transcripts.fasta
+```
 
  
 
