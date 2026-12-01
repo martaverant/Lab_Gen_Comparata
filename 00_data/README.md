@@ -74,7 +74,99 @@ conda activate GAAS
 for gff in *; do agat_sp_keep_longest_isoform.pl --gff "$gff" -o ${gff/.gff/_longest.gff}; done
 ```
 
-(Next step: Extract and translate the protein sequences from these *_longest.gff files together with the corresponding .fna genome files for orthogroup identification.)
+01/12/2026
+
+~/Lab_Gen_Comparata/00_data$ mkdir 02_proteoms
+cd 01_gff/
+for gff in *_longest.gff; do agat_sp_extract_sequences.pl -g "$gff" -f ../00_genome/${gff/_longest.gff/.fna} -t cds -p --cfs --output ../02_proteoms/${gff/_longest.gff/.faa}; done
+
+-t: tipo di sequenza
+-p: translate in protein
+--cfs: asterisco potrebbe fare probleme lo togliamo (che segnala un codone di stop) 
+--cis: 
+quando non siete sicuri -> con echo: for gff in *_longest.gff; do echo "intero comando prima del done" -> come farebbe e poi lanciare il commando 
+
+ll
+head -n1 *
+creare un set che uniforma e viene utilizzato su tutte, ma non lo possiamo anche usare su ANOSTE
+la riga trasformarla con sed e regegs, un sed non è definitivo, non la sovrascrive è solo un output
+
+sed -E 's/cds/coding_sequence/' Zeucuc.faa | head
+modificato: type=coding_sequence
+sed -E 's/-/__/g' Zeucuc.faa | head
+
+s: sostitution
+
+## Generalizzazione:
+sed vuole un file
+file temporaneo common substitution: 
+opposto del reindirezzamento
+un file fittizio
+cerchiamo solo i header (grep ">")
+
+header />rna-. qualunche spazio
+e la struttura gene=gene
+[^ ] senza 
+
+sed -E 's/>rna-.[^ ]+ gene=gene-.[^ ]+ name=(.[^ ]+) .+$/>Zeucuc\|\1/' <(grep ">" Zeucuc.faa) | head
+
+dobbiamo farlo a ogni specie (ma non su Anoste): 
+mv Anoste.faa ..
+for geno in *; do sed -E "s/>rna-.[^ ]+ gene=gene-.[^ ]+ name=(.[^ ]+) .+$/>${geno/.faa/}\|\1/" "$geno" > ${geno/.faa/_renamed.faa}; done
+
+for Anoste: perche abbiamo fatto noi la Annotazione
+awk '/^>/ {printf ">Anoste|protein%d\n", ++count; next} {print}' Anoste.faa > Anoste_renamed.faa
+
+identificare le sequenze e 
+script: questo script elimina tutti le pseudogeni
+
+ln -s /home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/99_scripts/pseudogene_find_eliminate.sh
+cat pseudogene_find_eliminate.sh
+
+#!/bin/bash/
+
+# list each plausible pseudogene present.
+
+mkdir raw_proteomes
+mv *.faa raw_proteomes/
+
+#make proteome one line
+cd raw_proteomes
+for proteome in *.faa; do
+        awk '{if(NR==1) {print $0} else {if($0 ~ /^>/) {print "\n"$0} else {printf $0}}}' "$proteome" > ../${proteome/.faa}".faa"
+done
+cd ..
+
+#Extract all pseudogene names
+mkdir 00_pseudogene_name
+
+for proteome in *.faa; do
+        species=$(basename -s .faa "$proteome")
+        grep -B1 '*' "$proteome" | grep ">" >> 00_pseudogene_name/"$species"_pseudogenes_name.txt
+done
+
+#removes sequences identified as pseudogenes
+
+for pseudo_file in 00_pseudogene_name/*_pseudogenes_name.txt; do
+        species=$(basename -s _pseudogenes_name.txt "$pseudo_file")
+        while IFS=$'\t' read -r header; do
+                sed -E -i "/${header}/{N;d;}" "$species".faa # N option loads the next line found after the pattern and put it into pattern space too; d delete the pattern space
+        done < "$pseudo_file"
+done
+
+mv 00_pseudogene_name ../00_genome
+
+
+serve per rinominare i file renamed (con header giusti) sovrascrivere con i file senza renamed: 
+for i in *_renamed.faa; do mv $i ${i/_renamed/}; done
+
+-i: sovvrascrivere il file di output
+
+##per lanciare il script: 
+bash pseudogene_find_eliminate.sh
+
+non funziona il script!
+guardiamo la prossima volta 
 
 
 
