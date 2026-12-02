@@ -325,34 +325,23 @@ TMP= #specify a directory other than the system default temporary directory for 
 - `snaphmm=Anoste_rnd1.hmm` & `augustus_species=Anoste_cu`: Activates our trained SNAP and Augustus gene prediction models.
 - `unmask=1`: Allows ab-initio predictors to search unmasked sequence regions while keeping evidence hints
 
-### Run MAKER Round 2 (and Round 3 Note)
+### Run MAKER Round 2
 ```bash
 conda activate assembly
 maker -base Anoste_rnd2
 ```
-(Note: Because full MAKER runs require substantial runtime on the server, Round 2 and also Round 3 (`02_round3/`) (which repeats the same SNAP training and MAKER steps) was stopped after verifying startup. Pre-computed statistics, repeat logs, and transcript/protein FASTA files for all three rounds are provided by Mirko so we can run AGAT and BUSCO for the final Genome Report.)
+(Note: Because full MAKER runs require substantial runtime on the server, Round 2 was stopped after verifying startup. MAKER Round 3 works similarly to Round 2. Pre-computed annotation files (.gff, transcripts, and protein FASTA files) for all three rounds are provided by Mirko so we can run AGAT and BUSCO for the final Genome Report.)
 
+## Full and Completed Annotations
+First, we created a symbolic link to the compressed archive and then extracted it: 
 
+```bash
+ln -s /home/PERSONALE/mirko.martini3/Lab_CompGeno/maker_annotations.tar.gz .
+tar -z -xf maker_annotations.tar.gz
+```
 
-
-
-01/12/2027
-Annotation, all rounds
-/home/PERSONALE/mirko.martini3/Lab_CompGeno/annotations
-genoma: /home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/03_GenomeAssembly/03_scaffolding/Anoste_chr.fasta
-
-to do:
-copy the 3 states di annotation: busco e agat statistics
-the round 3 is the final round
-
-/home/PERSONALE/mirko.martini3/Lab_CompGeno/maker_annotations.tar.gz
-genoma: /home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/03_GenomeAssembly/03_scaffolding/Anoste_chr.fasta
- 
-maker2_annotation.proteins.fasta (prendiamo il secondo perchè quello è il miglore)
-cp maker2_annotation.proteins.fasta ../../00_data/02_proteoms/Anoste.faa
-
-
-## per maker 2:
+### MAKER Round 2 and MAKER Round 3: Run BUSCO and AGAT for Quality Control
+Run AGAT and BUSCO in the respective Conda environments and save the results for comparison to determine which round produces the best annotation:
 ```bash
 conda activate GAAS
 agat_sp_statistics.pl --gff maker2_annotation.gff -o Anoste_rnd2_model_stats.log
@@ -362,10 +351,7 @@ conda activate sequence
 export NUMEXPR_MAX_THREADS=80
 busco -m prot -l $BUSCO/diptera_odb12 -c 8 -o Anoste_rnd2_prot_busco -i maker2_annotation.proteins.fasta 
 busco -m tran -l $BUSCO/diptera_odb12 -c 8 -o Anoste_rnd2_tran_busco -i maker2_annotation.transcripts.fasta
-```
 
-## per maker 3: 
-```bash
 conda activate GAAS
 agat_sp_statistics.pl --gff maker3_annotation.gff -o Anoste_rnd3_model_stats.log
 agat_sq_repeats_analyzer.pl -i maker3_annotation.gff -o Anoste_rnd3_repeats.log 
@@ -376,28 +362,29 @@ busco -m prot -l $BUSCO/diptera_odb12 -c 8 -o Anoste_rnd3_prot_busco -i maker3_a
 busco -m tran -l $BUSCO/diptera_odb12 -c 8 -o Anoste_rnd3_tran_busco -i maker3_annotation.transcripts.fasta
 ```
 
-### devo ancora fare:!!! 
+#### Move the Results into the Folders 01_round2 and 02_round3
+```bash
+mv Anoste_rnd2_model_stats.log 01_round2/
+mv Anoste_rnd2_repeats.log 01_round2/
+mv Anoste_rnd2_prot_busco 01_round2/
+mv Anoste_rnd2_tran_busco 01_round2/
 
-mv Anoste_rnd2_model_stats.log 01_round2
-mv Anoste_rnd2_repeats.log 01_round2
-mv Anoste_rnd3_model_stats.log 02_round3
-mv Anoste_rnd3_repeats.log 02_round3
-mv Anoste_rnd2_prot_busco 01_round2
-mv Anoste_rnd2_tran_busco 01_round2
-mv Anoste_rnd3_prot_busco 02_round3
-mv Anoste_rnd3_tran_busco 02_round3
+mv Anoste_rnd3_model_stats.log 02_round3/
+mv Anoste_rnd3_repeats.log 02_round3/
+mv Anoste_rnd3_prot_busco 02_round3/
+mv Anoste_rnd3_tran_busco 02_round3/
+```
 
-maybe also move .gff and .fasta? (maybe it made also sense to make this before agat and busco) 
+## Copy Best Round into Dataset
+After verifying the best result from BUSCO and AGAT, copy the protein file into the proteomes dataset folder: 
 
-and then safe: 
-git pull
-git add (all the outputs of agat e busco)
-git commit -m ""
-git push 
+```bash
+cp maker2_annotation.proteins.fasta ../../00_data/02_proteoms/Anoste.faa
+```
 
+## Summary and Round Comparison 
 
-
-
+[tabel of BUSCO AND AGAT]
 
 
 
