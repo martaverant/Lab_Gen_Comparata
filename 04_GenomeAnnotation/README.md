@@ -374,12 +374,22 @@ mv Anoste_rnd3_model_stats.log Anoste_rnd3_repeats.log Anoste_rnd3_prot_busco An
 
 ## Summary and Round Comparison 
 
-[tabel of BUSCO AND AGAT of the 3 rounds]
+| Metric | Round 1 (`maker1`) | Round 2 (`maker2`) | Round 3 (`maker3`) |
+| :--- | :--- | :--- | :--- |
+| **Annotation Method** | Homology (`protein2genome=1`) | *Ab-initio* (`SNAP` + `Augustus`) | *Ab-initio* (re-trained `SNAP` + `Augustus`) |
+| **Number of Genes (AGAT)** | 11,453 | 18,812 | 19,439 |
+| **Number of mRNAs / Proteins (AGAT)** | 11,453 | 18,812 | 19,439 |
+| **Mean Gene Length (bp) (AGAT)** | 3,548 | 4,408 | 5,713 |
+| **Mean CDS Length (bp) (AGAT)** | 1,747 | 1,281 | 1,257 |
+| **Mean Exons per mRNA (AGAT)** | 4.3 | 3.7 | 3.8 |
+| **BUSCO Proteome (`-m prot`)** | `C:91.3% [S:90.5%, D:0.8%], F:3.0%, M:5.7%` | `C:92.1% [S:91.4%, D:0.8%], F:3.0%, M:4.9%` | `C:92.4% [S:91.6%, D:0.8%], F:2.4%, M:5.2%` |
+| **BUSCO Transcriptome (`-m tran`)** | `C:91.3% [S:90.6%, D:0.7%], F:3.0%, M:5.7%` | `C:92.4% [S:91.6%, D:0.8%], F:3.1%, M:4.5%` | `C:93.5% [S:90.2%, D:3.3%], F:2.3%, M:4.2%` |
+
 
 
 ## Copy Best Round into Dataset
 After verifying the best result from BUSCO and AGAT, copy the protein file into the proteomes dataset folder: 
->(Note: Round 3 in Mirko's archive was generated using additional transcriptome data and contains multiple isoforms, which slightly lowered its completeness compared to Round 2 therefore, Round 2 (`maker2_annotation.proteins.fasta`) was selected as our final proteome for comparative genomics.)
+> (Note: Round 3 in Mirko's archive was generated using additional transcriptome data and contains alternative splicing isoforms (3.3% duplicated BUSCOs in the transcriptome), whereas Round 2 (`maker2_annotation.proteins.fasta`) provides a clean, non-redundant proteome with one protein per gene (92.1% proteome / 92.4% transcriptome BUSCO completeness, 0.8% duplicated). Therefore, Round 2 was selected as our final proteome for OrthoFinder.)
 
 ```bash
 cd ~/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
