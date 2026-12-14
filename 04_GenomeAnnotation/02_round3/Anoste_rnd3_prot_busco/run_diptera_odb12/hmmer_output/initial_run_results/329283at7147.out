@@ -1,0 +1,14 @@
+#                                                                                                      --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                  accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                          ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050202.1_RagTag-snap-gene-65.6-mRNA-1 -            177 329283               -            175   2.2e-60  203.6   3.2   1   1   1.4e-64   2.7e-60  203.4   3.2     2   161     7   176     6   177 0.84 protein AED:0.41 eAED:0.41 QI:208|1|1|1|0.33|0.75|4|388|177
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/329283at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/329283at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/329283at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:14:19 2026
+# [ok]

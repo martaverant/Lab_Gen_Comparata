@@ -1,0 +1,24 @@
+#                                                                                                          --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                      accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                              ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+snap-NC_050202.1_RagTag-processed-gene-82.7-mRNA-1 -           1671 309944               -            533  4.9e-116  388.5  85.4   1  11   2.3e-16   4.5e-12   45.4   0.5     2    55   111   169   110   209 0.75 protein AED:0.25 eAED:0.25 QI:0|0.33|0|1|1|1|4|0|1671
+snap-NC_050202.1_RagTag-processed-gene-82.7-mRNA-1 -           1671 309944               -            533  4.9e-116  388.5  85.4   2  11   8.5e-20   1.6e-15   56.7   0.3    47   113   296   372   282   377 0.72 protein AED:0.25 eAED:0.25 QI:0|0.33|0|1|1|1|4|0|1671
+snap-NC_050202.1_RagTag-processed-gene-82.7-mRNA-1 -           1671 309944               -            533  4.9e-116  388.5  85.4   3  11    0.0069   1.3e+02    0.9   0.0   120   141   440   461   425   462 0.80 protein AED:0.25 eAED:0.25 QI:0|0.33|0|1|1|1|4|0|1671
+snap-NC_050202.1_RagTag-processed-gene-82.7-mRNA-1 -           1671 309944               -            533  4.9e-116  388.5  85.4   4  11   3.4e-06     0.066   11.8   0.9   134   163   474   503   470   517 0.86 protein AED:0.25 eAED:0.25 QI:0|0.33|0|1|1|1|4|0|1671
+snap-NC_050202.1_RagTag-processed-gene-82.7-mRNA-1 -           1671 309944               -            533  4.9e-116  388.5  85.4   5  11   5.4e-18     1e-13   50.8   0.0   156   215   523   589   511   596 0.81 protein AED:0.25 eAED:0.25 QI:0|0.33|0|1|1|1|4|0|1671
+snap-NC_050202.1_RagTag-processed-gene-82.7-mRNA-1 -           1671 309944               -            533  4.9e-116  388.5  85.4   6  11   4.1e-12     8e-08   31.3   0.2   208   246   643   681   631   691 0.84 protein AED:0.25 eAED:0.25 QI:0|0.33|0|1|1|1|4|0|1671
+snap-NC_050202.1_RagTag-processed-gene-82.7-mRNA-1 -           1671 309944               -            533  4.9e-116  388.5  85.4   7  11   1.7e-12   3.3e-08   32.6   6.6   246   318   833   917   827   963 0.78 protein AED:0.25 eAED:0.25 QI:0|0.33|0|1|1|1|4|0|1671
+snap-NC_050202.1_RagTag-processed-gene-82.7-mRNA-1 -           1671 309944               -            533  4.9e-116  388.5  85.4   8  11     0.065   1.3e+03   -2.3   0.0   288   308  1019  1039  1011  1051 0.80 protein AED:0.25 eAED:0.25 QI:0|0.33|0|1|1|1|4|0|1671
+snap-NC_050202.1_RagTag-processed-gene-82.7-mRNA-1 -           1671 309944               -            533  4.9e-116  388.5  85.4   9  11     7e-06      0.14   10.8   0.5   277   325  1145  1193  1116  1204 0.68 protein AED:0.25 eAED:0.25 QI:0|0.33|0|1|1|1|4|0|1671
+snap-NC_050202.1_RagTag-processed-gene-82.7-mRNA-1 -           1671 309944               -            533  4.9e-116  388.5  85.4  10  11   0.00088        17    3.9   0.1   325   341  1219  1235  1214  1254 0.84 protein AED:0.25 eAED:0.25 QI:0|0.33|0|1|1|1|4|0|1671
+snap-NC_050202.1_RagTag-processed-gene-82.7-mRNA-1 -           1671 309944               -            533  4.9e-116  388.5  85.4  11  11   2.9e-51   5.6e-47  160.6  28.0   354   531  1320  1572  1292  1574 0.66 protein AED:0.25 eAED:0.25 QI:0|0.33|0|1|1|1|4|0|1671
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/309944at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/309944at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/309944at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:11:04 2026
+# [ok]

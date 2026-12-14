@@ -1,0 +1,19 @@
+#                                                                                                           --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                       accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                               ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050202.1_RagTag-snap-gene-501.32-mRNA-1    -           2751 305005               -            460  4.3e-285  945.5   0.4   1   1  1.3e-288  6.2e-285  945.0   0.4     3   460  2293  2750  2291  2750 1.00 protein AED:0.07 eAED:0.07 QI:293|0.88|0.8|1|0.88|0.8|10|1136|2751
+maker-NC_050201.1_RagTag-augustus-gene-62.0-mRNA-1  -            609 305005               -            460  2.1e-108  363.1   0.3   1   1  5.7e-112  2.8e-108  362.7   0.3    11   459   144   594   137   595 0.90 protein AED:0.00 eAED:0.00 QI:1214|1|1|1|1|1|6|3933|609
+maker-NC_050203.1_RagTag-augustus-gene-658.3-mRNA-1 -            805 305005               -            460   1.4e-55  189.0   0.7   1   2   4.2e-35     2e-31  109.3   0.0     9   243    52   312    45   360 0.83 protein AED:0.00 eAED:0.28 QI:0|0|0|1|1|1|12|0|805
+maker-NC_050203.1_RagTag-augustus-gene-658.3-mRNA-1 -            805 305005               -            460   1.4e-55  189.0   0.7   2   2   1.4e-25     7e-22   77.8   0.4   358   458   402   500   370   502 0.91 protein AED:0.00 eAED:0.28 QI:0|0|0|1|1|1|12|0|805
+maker-NC_050203.1_RagTag-snap-gene-432.105-mRNA-1   -            815 305005               -            460   4.2e-50  170.9   0.0   1   2   2.2e-52   1.1e-48  166.2   0.0    14   438    62   473    52   479 0.83 protein AED:0.00 eAED:0.53 QI:0|0|0|1|0|0.5|2|0|815
+maker-NC_050203.1_RagTag-snap-gene-432.105-mRNA-1   -            815 305005               -            460   4.2e-50  170.9   0.0   2   2       0.2   9.6e+02   -1.7   0.0   447   456   509   518   503   521 0.87 protein AED:0.00 eAED:0.53 QI:0|0|0|1|0|0.5|2|0|815
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/305005at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/305005at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/305005at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:12:31 2026
+# [ok]

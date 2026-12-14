@@ -1,0 +1,19 @@
+#                                                                                                                                                   --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                               accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                                       ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+74667at7147_30069_0:0018c4|maker-NC_050202.1_RagTag-augustus-gene-514.0-mRNA-1:2588-6934|+  -           1449 74667                -            364  2.8e-140  466.2  22.0   1   5   2.9e-23   1.2e-19   69.3   4.1    10    78   375   444   371   447 0.89 -
+74667at7147_30069_0:0018c4|maker-NC_050202.1_RagTag-augustus-gene-514.0-mRNA-1:2588-6934|+  -           1449 74667                -            364  2.8e-140  466.2  22.0   2   5    0.0001      0.44    8.2   0.0    66    98   494   526   489   533 0.89 -
+74667at7147_30069_0:0018c4|maker-NC_050202.1_RagTag-augustus-gene-514.0-mRNA-1:2588-6934|+  -           1449 74667                -            364  2.8e-140  466.2  22.0   3   5     2e-54   8.4e-51  171.8   0.1   105   226   563   684   540   698 0.93 -
+74667at7147_30069_0:0018c4|maker-NC_050202.1_RagTag-augustus-gene-514.0-mRNA-1:2588-6934|+  -           1449 74667                -            364  2.8e-140  466.2  22.0   4   5   9.8e-71   4.2e-67  225.5   2.4   219   346   717   844   710   853 0.95 -
+74667at7147_30069_0:0018c4|maker-NC_050202.1_RagTag-augustus-gene-514.0-mRNA-1:2588-6934|+  -           1449 74667                -            364  2.8e-140  466.2  22.0   5   5      0.12     5e+02   -1.8   0.0    85   156  1105  1174  1085  1177 0.78 -
+267016at7147_30069_0:0006dd|maker-NC_050202.1_RagTag-augustus-gene-194.17-mRNA-1:106-1218|+ -            371 74667                -            364     0.013   13.2   0.1   1   1   5.2e-06     0.022   12.5   0.1   140   226   136   228   130   244 0.81 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/74667at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker3_annotation.transcripts.fasta.modified.fas
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_tran_busco/run_diptera_odb12/hmmer_output/initial_run_results/74667at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/74667at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker3_annotation.transcripts.fasta.modified.fas 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:22:55 2026
+# [ok]

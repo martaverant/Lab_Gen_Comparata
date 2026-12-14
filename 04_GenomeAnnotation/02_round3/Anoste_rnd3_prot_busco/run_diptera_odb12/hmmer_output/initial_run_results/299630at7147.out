@@ -1,0 +1,26 @@
+#                                                                                                                 --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                             accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                     ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050202.1_RagTag-augustus-gene-103.58-mRNA-1      -            997 299630               -            925  1.6e-264  880.7  24.6   1   1  9.2e-268    2e-264  880.4  24.6     6   924     1   996     1   997 0.82 protein AED:0.00 eAED:0.00 QI:572|1|1|1|0.77|0.6|10|0|997
+augustus-NC_050203.1_RagTag-processed-gene-747.128-mRNA-1 -            206 299630               -            925   2.1e-12   46.3   0.7   1   1   1.1e-15   2.5e-12   46.1   0.7   230   354     6   134     2   191 0.68 protein AED:0.39 eAED:0.39 QI:0|-1|0|1|-1|1|1|0|206
+maker-NC_050203.1_RagTag-augustus-gene-425.19-mRNA-1      -            177 299630               -            925   5.1e-09   35.2   3.1   1   2   2.4e-12   5.1e-09   35.2   3.1   239   322    13    92     2   115 0.69 protein AED:0.00 eAED:0.00 QI:434|1|1|1|0.66|0.75|4|940|177
+maker-NC_050203.1_RagTag-augustus-gene-425.19-mRNA-1      -            177 299630               -            925   5.1e-09   35.2   3.1   2   2      0.51   1.1e+03   -2.3   0.0   263   300   129   166   126   173 0.77 protein AED:0.00 eAED:0.00 QI:434|1|1|1|0.66|0.75|4|940|177
+maker-NC_050203.1_RagTag-augustus-gene-122.29-mRNA-1      -            502 299630               -            925   3.5e-07   29.1   0.1   1   2   1.6e-10   3.5e-07   29.1   0.1   246   392    12   155     3   249 0.66 protein AED:0.00 eAED:0.00 QI:822|1|1|1|1|1|2|1801|502
+maker-NC_050203.1_RagTag-augustus-gene-122.29-mRNA-1      -            502 299630               -            925   3.5e-07   29.1   0.1   2   2         9   1.9e+04  -12.0  19.6   659   747   372   490   356   498 0.32 protein AED:0.00 eAED:0.00 QI:822|1|1|1|1|1|2|1801|502
+maker-NC_050202.1_RagTag-snap-gene-707.107-mRNA-1         -           1276 299630               -            925   0.00036   19.1  14.9   1   2         9   1.9e+04   -9.1  24.4   341   593   171   437   129   453 0.49 protein AED:0.00 eAED:0.00 QI:0|0|0|1|0.5|0.8|5|0|1276
+maker-NC_050202.1_RagTag-snap-gene-707.107-mRNA-1         -           1276 299630               -            925   0.00036   19.1  14.9   2   2   1.7e-07   0.00036   19.1  14.9   153   298   348   492   337   495 0.45 protein AED:0.00 eAED:0.00 QI:0|0|0|1|0.5|0.8|5|0|1276
+augustus-NC_050202.1_RagTag-processed-gene-807.115-mRNA-1 -            447 299630               -            925      0.17   10.3  54.9   1   1   0.00035      0.75    8.1  55.0   378   610    21   263     1   430 0.56 protein AED:0.44 eAED:0.44 QI:0|0|0|1|1|1|4|0|447
+maker-NC_050203.1_RagTag-snap-gene-231.21-mRNA-1          -            417 299630               -            925       0.2   10.1  21.4   1   2     0.011        24    3.2  15.5   550   696    28    74    11    91 0.41 protein AED:0.00 eAED:0.00 QI:82|1|1|1|1|1|5|0|417
+maker-NC_050203.1_RagTag-snap-gene-231.21-mRNA-1          -            417 299630               -            925       0.2   10.1  21.4   2   2   8.7e-05      0.19   10.1   0.3    26    56   161   191   158   203 0.88 protein AED:0.00 eAED:0.00 QI:82|1|1|1|1|1|5|0|417
+maker-NC_050202.1_RagTag-augustus-gene-738.44-mRNA-1      -            478 299630               -            925      0.36    9.2   0.4   1   1   0.00024      0.51    8.7   0.4   776   823   276   325   273   348 0.75 protein AED:0.25 eAED:0.25 QI:0|0.5|0.4|0.6|1|0.8|5|319|478
+maker-NC_050203.1_RagTag-augustus-gene-654.1-mRNA-1       -            625 299630               -            925      0.75    8.1   9.8   1   1   0.00049       1.1    7.6   9.8   545   741   359   587   298   597 0.62 protein AED:0.18 eAED:0.21 QI:0|0.8|0.83|1|1|1|6|0|625
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/299630at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/299630at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/299630at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:10:20 2026
+# [ok]

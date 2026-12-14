@@ -1,0 +1,15 @@
+#                                                                                                             --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                         accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                 ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050203.1_RagTag-augustus-gene-684.253-mRNA-1 -            930 60284                -            912         0 1892.9   0.0   1   1         0         0 1892.6   0.0     7   912    20   930    14   930 0.99 protein AED:0.25 eAED:0.25 QI:0|1|1|1|0.58|0.61|13|193|930
+maker-NC_050202.1_RagTag-snap-gene-516.25-mRNA-1      -            689 60284                -            912   8.4e-05   20.6   0.0   1   1   1.3e-08   0.00013   20.1   0.0   502   596   312   411   298   447 0.78 protein AED:0.21 eAED:0.21 QI:18|0.8|0.83|1|0.8|0.83|6|139|689
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/60284at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/60284at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/60284at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:15:01 2026
+# [ok]

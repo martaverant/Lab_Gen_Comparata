@@ -1,0 +1,18 @@
+#                                                                                                                                                   --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                               accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                                       ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+289959at7147_30069_0:000254|maker-NC_050201.1_RagTag-augustus-gene-108.49-mRNA-1:0-863|+    -            288 289959               -            224  5.4e-101  335.6  10.1   1   1  3.5e-104  7.4e-101  335.1  10.1     5   224    60   288    57   288 0.94 -
+289959at7147_265458_0:0006ee|maker-NC_050201.1_RagTag-snap-gene-109.72-mRNA-1:8-376|-       -            123 289959               -            224   5.6e-39  132.8   6.9   1   1   3.5e-42   7.4e-39  132.4   6.9    81   179    16   123     9   123 0.88 -
+203937at7147_30069_0:001a86|maker-NC_050203.1_RagTag-augustus-gene-23.187-mRNA-1:123-2288|+ -            722 289959               -            224    0.0086   14.4   0.7   1   1   7.3e-06     0.015   13.6   0.7    35   101    56   125    44   141 0.74 -
+67176at7147_1521116_0:00128b|maker-NC_050202.1_RagTag-augustus-gene-510.49-mRNA-1:0-632|+   -            211 289959               -            224     0.015   13.6   2.8   1   2      0.23   4.8e+02   -1.1   0.0   133   162     7    36     2    53 0.50 -
+67176at7147_1521116_0:00128b|maker-NC_050202.1_RagTag-augustus-gene-510.49-mRNA-1:0-632|+   -            211 289959               -            224     0.015   13.6   2.8   2   2   5.9e-06     0.013   13.9   1.0    88   219    75   206    48   210 0.85 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/289959at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker3_annotation.transcripts.fasta.modified.fas
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_tran_busco/run_diptera_odb12/hmmer_output/initial_run_results/289959at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/289959at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker3_annotation.transcripts.fasta.modified.fas 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:18:15 2026
+# [ok]

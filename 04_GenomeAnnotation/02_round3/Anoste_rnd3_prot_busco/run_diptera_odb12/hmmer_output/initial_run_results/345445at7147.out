@@ -1,0 +1,19 @@
+#                                                                                                                --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                            accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                    ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+augustus-NC_050202.1_RagTag-processed-gene-837.92-mRNA-1 -           1458 345445               -            473  6.9e-173  576.0  64.6   1   6   1.3e-48   2.5e-44  152.1   0.0    56   158   325   440   309   448 0.84 protein AED:0.34 eAED:0.44 QI:0|0|0|1|1|1|8|0|1458
+augustus-NC_050202.1_RagTag-processed-gene-837.92-mRNA-1 -           1458 345445               -            473  6.9e-173  576.0  64.6   2   6   3.4e-86   6.5e-82  276.0   1.7   156   310   489   646   466   656 0.90 protein AED:0.34 eAED:0.44 QI:0|0|0|1|1|1|8|0|1458
+augustus-NC_050202.1_RagTag-processed-gene-837.92-mRNA-1 -           1458 345445               -            473  6.9e-173  576.0  64.6   3   6   4.3e-06     0.083   11.9   9.3   310   396   671   759   667   763 0.62 protein AED:0.34 eAED:0.44 QI:0|0|0|1|1|1|8|0|1458
+augustus-NC_050202.1_RagTag-processed-gene-837.92-mRNA-1 -           1458 345445               -            473  6.9e-173  576.0  64.6   4   6         1   1.9e+04  -10.2  12.8   337   392   792   850   780   885 0.44 protein AED:0.34 eAED:0.44 QI:0|0|0|1|1|1|8|0|1458
+augustus-NC_050202.1_RagTag-processed-gene-837.92-mRNA-1 -           1458 345445               -            473  6.9e-173  576.0  64.6   5   6   8.1e-11   1.6e-06   27.5   0.1   351   390   944   983   930   986 0.83 protein AED:0.34 eAED:0.44 QI:0|0|0|1|1|1|8|0|1458
+augustus-NC_050202.1_RagTag-processed-gene-837.92-mRNA-1 -           1458 345445               -            473  6.9e-173  576.0  64.6   6   6     9e-45   1.8e-40  139.4  10.5   374   469  1070  1165  1064  1168 0.92 protein AED:0.34 eAED:0.44 QI:0|0|0|1|1|1|8|0|1458
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/345445at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/345445at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/345445at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:12:25 2026
+# [ok]

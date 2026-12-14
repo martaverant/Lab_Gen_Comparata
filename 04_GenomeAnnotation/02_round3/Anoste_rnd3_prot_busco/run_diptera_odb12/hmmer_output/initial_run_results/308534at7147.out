@@ -1,0 +1,22 @@
+#                                                                                                                       --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                   accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                           ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050203.1_RagTag-augustus-gene-243.3-mRNA-1             -            909 308534               -            550  1.9e-302 1003.8  31.9   1   1  8.2e-302    4e-298  989.5  31.9    15   550   280   882   254   882 0.89 protein AED:0.01 eAED:0.01 QI:432|1|1|1|0.75|0.76|13|2524|909
+maker-NC_050202.1_RagTag-snap-gene-887.143-mRNA-1               -           1209 308534               -            550   4.7e-69  233.4   0.0   1   5     0.033   1.6e+02    0.6   0.5    58    99    31    72    27    80 0.82 protein AED:0.09 eAED:0.09 QI:772|0.88|0.89|1|0.94|0.94|19|1049|1209
+maker-NC_050202.1_RagTag-snap-gene-887.143-mRNA-1               -           1209 308534               -            550   4.7e-69  233.4   0.0   2   5         4   1.9e+04   -9.6  16.3    21   149    83   211    64   239 0.71 protein AED:0.09 eAED:0.09 QI:772|0.88|0.89|1|0.94|0.94|19|1049|1209
+maker-NC_050202.1_RagTag-snap-gene-887.143-mRNA-1               -           1209 308534               -            550   4.7e-69  233.4   0.0   3   5         4   1.9e+04  -13.4  20.3    16   141   253   383   238   395 0.80 protein AED:0.09 eAED:0.09 QI:772|0.88|0.89|1|0.94|0.94|19|1049|1209
+maker-NC_050202.1_RagTag-snap-gene-887.143-mRNA-1               -           1209 308534               -            550   4.7e-69  233.4   0.0   4   5         1   4.9e+03   -4.4  13.0    12    97   406   494   394   529 0.77 protein AED:0.09 eAED:0.09 QI:772|0.88|0.89|1|0.94|0.94|19|1049|1209
+maker-NC_050202.1_RagTag-snap-gene-887.143-mRNA-1               -           1209 308534               -            550   4.7e-69  233.4   0.0   5   5   9.6e-73   4.7e-69  233.4   0.0   285   546   925  1194   904  1197 0.91 protein AED:0.09 eAED:0.09 QI:772|0.88|0.89|1|0.94|0.94|19|1049|1209
+maker-NC_050202.1_RagTag-augustus-gene-368.15-mRNA-1            -           1520 308534               -            550     9e-40  136.7   0.2   1   2      0.13   6.1e+02   -1.4   6.2    94   193   760   863   757   889 0.64 protein AED:0.22 eAED:0.22 QI:266|0.76|0.78|1|0.76|0.78|14|1227|1520
+maker-NC_050202.1_RagTag-augustus-gene-368.15-mRNA-1            -           1520 308534               -            550     9e-40  136.7   0.2   2   2   1.8e-43     9e-40  136.7   0.2   311   545  1099  1335  1093  1338 0.85 protein AED:0.22 eAED:0.22 QI:266|0.76|0.78|1|0.76|0.78|14|1227|1520
+augustus_masked-NC_050202.1_RagTag-processed-gene-556.21-mRNA-1 -            128 308534               -            550    0.0094   14.5   0.0   1   1   2.7e-06     0.013   14.1   0.0   395   418     6    29     1    66 0.67 protein AED:0.36 eAED:0.38 QI:0|-1|0|1|-1|1|1|0|128
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/308534at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/308534at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/308534at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:10:28 2026
+# [ok]

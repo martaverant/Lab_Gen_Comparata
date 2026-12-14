@@ -1,0 +1,21 @@
+#                                                                                                                --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                            accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                    ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+augustus-NC_050202.1_RagTag-processed-gene-859.35-mRNA-1 -           1716 169173               -            257     6e-21   75.2   3.3   1   8     0.093   1.8e+03   -1.8   0.1   117   156   136   170   105   171 0.82 protein AED:0.00 eAED:0.17 QI:0|0|0|0.75|1|1|4|0|1716
+augustus-NC_050202.1_RagTag-processed-gene-859.35-mRNA-1 -           1716 169173               -            257     6e-21   75.2   3.3   2   8         1   1.9e+04   -5.7  11.5    21    38   408   425   368   472 0.54 protein AED:0.00 eAED:0.17 QI:0|0|0|0.75|1|1|4|0|1716
+augustus-NC_050202.1_RagTag-processed-gene-859.35-mRNA-1 -           1716 169173               -            257     6e-21   75.2   3.3   3   8      0.21   4.1e+03   -2.9   2.4     8    32  1075  1099  1065  1113 0.54 protein AED:0.00 eAED:0.17 QI:0|0|0|0.75|1|1|4|0|1716
+augustus-NC_050202.1_RagTag-processed-gene-859.35-mRNA-1 -           1716 169173               -            257     6e-21   75.2   3.3   4   8   1.2e-18   2.3e-14   53.6   0.4    20   100  1123  1204  1104  1220 0.74 protein AED:0.00 eAED:0.17 QI:0|0|0|0.75|1|1|4|0|1716
+augustus-NC_050202.1_RagTag-processed-gene-859.35-mRNA-1 -           1716 169173               -            257     6e-21   75.2   3.3   5   8   4.1e-12     8e-08   32.2   0.1   122   176  1301  1358  1231  1371 0.70 protein AED:0.00 eAED:0.17 QI:0|0|0|0.75|1|1|4|0|1716
+augustus-NC_050202.1_RagTag-processed-gene-859.35-mRNA-1 -           1716 169173               -            257     6e-21   75.2   3.3   6   8   4.8e-05      0.93    9.0   0.1   186   217  1422  1456  1410  1476 0.77 protein AED:0.00 eAED:0.17 QI:0|0|0|0.75|1|1|4|0|1716
+augustus-NC_050202.1_RagTag-processed-gene-859.35-mRNA-1 -           1716 169173               -            257     6e-21   75.2   3.3   7   8         1   1.9e+04  -11.6  26.7    97   254  1500  1656  1487  1658 0.69 protein AED:0.00 eAED:0.17 QI:0|0|0|0.75|1|1|4|0|1716
+augustus-NC_050202.1_RagTag-processed-gene-859.35-mRNA-1 -           1716 169173               -            257     6e-21   75.2   3.3   8   8      0.01     2e+02    1.4   0.3   242   257  1697  1712  1673  1712 0.86 protein AED:0.00 eAED:0.17 QI:0|0|0|0.75|1|1|4|0|1716
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/169173at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/169173at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/169173at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:05:46 2026
+# [ok]

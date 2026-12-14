@@ -1,0 +1,20 @@
+#                                                                                                                       --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                   accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                           ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050202.1_RagTag-augustus-gene-546.74-mRNA-1            -            278 5674                 -            267  7.3e-152  504.1   0.0   1   1    3e-155  8.3e-152  504.0   0.0     2   267     3   277     2   277 0.96 protein AED:0.02 eAED:0.02 QI:115|1|1|1|1|1|3|904|278
+maker-NC_050202.1_RagTag-augustus-gene-320.80-mRNA-1            -            625 5674                 -            267   0.00032   20.0   0.1   1   1   1.9e-07   0.00053   19.3   0.1    49   128   394   468   382   478 0.81 protein AED:0.00 eAED:0.00 QI:45|1|1|1|0.5|0.66|3|416|625
+maker-NC_050202.1_RagTag-augustus-gene-281.18-mRNA-1            -            295 5674                 -            267    0.0019   17.5   0.0   1   1   1.1e-06    0.0031   16.8   0.0    50    87   111   148    96   156 0.90 protein AED:0.40 eAED:0.83 QI:0|0|0|1|1|1|2|0|295
+maker-NC_050202.1_RagTag-augustus-gene-281.16-mRNA-1            -            286 5674                 -            267    0.0042   16.4   0.0   1   1   2.4e-06    0.0065   15.8   0.0    50    88    98   136    80   144 0.89 protein AED:0.00 eAED:0.01 QI:0|0|0|1|1|1|2|0|286
+augustus_masked-NC_050202.1_RagTag-processed-gene-687.48-mRNA-1 -            288 5674                 -            267    0.0064   15.8   0.0   1   1   3.4e-06    0.0094   15.2   0.0    48    87    60    99    24   104 0.87 protein AED:0.35 eAED:0.35 QI:285|1|1|1|0.66|0.75|4|0|288
+snap-NC_050202.1_RagTag-processed-gene-584.60-mRNA-1            -           1454 5674                 -            267      0.12   11.6   0.0   1   1    0.0001      0.28   10.4   0.0    48   126    84   158    72   166 0.83 protein AED:0.01 eAED:0.01 QI:780|0.8|0.66|1|0.8|0.66|6|0|1454
+maker-NC_050202.1_RagTag-snap-gene-1.78-mRNA-1                  -            606 5674                 -            267      0.14   11.4   0.0   1   1   8.2e-05      0.23   10.7   0.0    43    82   410   449   393   460 0.85 protein AED:0.34 eAED:0.45 QI:0|0|0|1|0.5|0.33|3|0|606
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/5674at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/5674at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/5674at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:13:28 2026
+# [ok]

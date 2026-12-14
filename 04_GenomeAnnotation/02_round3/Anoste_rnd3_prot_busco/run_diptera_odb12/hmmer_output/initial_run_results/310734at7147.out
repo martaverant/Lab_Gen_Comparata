@@ -1,0 +1,22 @@
+#                                                                                                                       --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                   accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                           ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050203.1_RagTag-augustus-gene-83.74-mRNA-1             -            939 310734               -            445  7.2e-164  546.0  24.4   1   5   0.00061         4    6.3   0.0     3    26   195   218   193   242 0.69 protein AED:0.23 eAED:0.23 QI:0|1|0.66|1|1|0.66|3|145|939
+maker-NC_050203.1_RagTag-augustus-gene-83.74-mRNA-1             -            939 310734               -            445  7.2e-164  546.0  24.4   2   5     8e-15   5.2e-11   42.2   0.0    36    88   286   338   277   366 0.79 protein AED:0.23 eAED:0.23 QI:0|1|0.66|1|1|0.66|3|145|939
+maker-NC_050203.1_RagTag-augustus-gene-83.74-mRNA-1             -            939 310734               -            445  7.2e-164  546.0  24.4   3   5     1e-08   6.8e-05   22.1   4.9    68   167   403   502   395   513 0.75 protein AED:0.23 eAED:0.23 QI:0|1|0.66|1|1|0.66|3|145|939
+maker-NC_050203.1_RagTag-augustus-gene-83.74-mRNA-1             -            939 310734               -            445  7.2e-164  546.0  24.4   4   5  1.5e-118  9.5e-115  384.1  13.3    79   398   464   809   454   821 0.73 protein AED:0.23 eAED:0.23 QI:0|1|0.66|1|1|0.66|3|145|939
+maker-NC_050203.1_RagTag-augustus-gene-83.74-mRNA-1             -            939 310734               -            445  7.2e-164  546.0  24.4   5   5   3.7e-30   2.4e-26   92.7   0.0   381   445   870   939   860   939 0.90 protein AED:0.23 eAED:0.23 QI:0|1|0.66|1|1|0.66|3|145|939
+maker-NC_050203.1_RagTag-augustus-gene-204.80-mRNA-1            -            432 310734               -            445   1.8e-07   30.6   2.5   1   3   0.00015      0.99    8.3   0.0   222   261    78   118    65   129 0.79 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|3|0|432
+maker-NC_050203.1_RagTag-augustus-gene-204.80-mRNA-1            -            432 310734               -            445   1.8e-07   30.6   2.5   2   3   2.1e-06     0.013   14.5   0.0   398   438   245   281   228   284 0.85 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|3|0|432
+maker-NC_050203.1_RagTag-augustus-gene-204.80-mRNA-1            -            432 310734               -            445   1.8e-07   30.6   2.5   3   3   0.00083       5.4    5.9   0.5    60    81   334   355   328   424 0.64 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|3|0|432
+augustus_masked-NC_050202.1_RagTag-processed-gene-104.34-mRNA-1 -            878 310734               -            445      0.26   10.2   5.9   1   1   7.3e-05      0.47    9.4   5.9    58   146   650   734   628   768 0.69 protein AED:0.18 eAED:0.18 QI:0|0|0|0.4|1|1|5|0|878
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/310734at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/310734at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/310734at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:11:12 2026
+# [ok]

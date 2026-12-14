@@ -1,0 +1,22 @@
+#                                                                                                                                               --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                           accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                                   ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+26452at7147_30069_0:00188c|maker-NC_050202.1_RagTag-augustus-gene-40.17-mRNA-1:0-3974|+ -           1325 26452                -            432   7.5e-95  317.2  70.3   1   9   2.5e-22   2.1e-18   65.3   4.1     1    60   195   258   195   268 0.84 -
+26452at7147_30069_0:00188c|maker-NC_050202.1_RagTag-augustus-gene-40.17-mRNA-1:0-3974|+ -           1325 26452                -            432   7.5e-95  317.2  70.3   2   9   7.4e-20   6.3e-16   57.1   5.1    48   110   275   344   266   355 0.81 -
+26452at7147_30069_0:00188c|maker-NC_050202.1_RagTag-augustus-gene-40.17-mRNA-1:0-3974|+ -           1325 26452                -            432   7.5e-95  317.2  70.3   3   9   9.5e-06      0.08   10.6   0.6   108   139   427   458   403   468 0.77 -
+26452at7147_30069_0:00188c|maker-NC_050202.1_RagTag-augustus-gene-40.17-mRNA-1:0-3974|+ -           1325 26452                -            432   7.5e-95  317.2  70.3   4   9   1.5e-10   1.3e-06   26.4   0.4   140   190   508   558   500   567 0.79 -
+26452at7147_30069_0:00188c|maker-NC_050202.1_RagTag-augustus-gene-40.17-mRNA-1:0-3974|+ -           1325 26452                -            432   7.5e-95  317.2  70.3   5   9   4.3e-15   3.7e-11   41.4   1.3   171   244   628   707   609   734 0.84 -
+26452at7147_30069_0:00188c|maker-NC_050202.1_RagTag-augustus-gene-40.17-mRNA-1:0-3974|+ -           1325 26452                -            432   7.5e-95  317.2  70.3   6   9   6.5e-19   5.6e-15   54.0   0.3   233   289   788   851   781   866 0.78 -
+26452at7147_30069_0:00188c|maker-NC_050202.1_RagTag-augustus-gene-40.17-mRNA-1:0-3974|+ -           1325 26452                -            432   7.5e-95  317.2  70.3   7   9   8.6e-05      0.73    7.5   0.0   302   326   895   919   891   926 0.81 -
+26452at7147_30069_0:00188c|maker-NC_050202.1_RagTag-augustus-gene-40.17-mRNA-1:0-3974|+ -           1325 26452                -            432   7.5e-95  317.2  70.3   8   9   1.1e-05     0.093   10.4   4.6   316   364   956  1004   948  1022 0.75 -
+26452at7147_30069_0:00188c|maker-NC_050202.1_RagTag-augustus-gene-40.17-mRNA-1:0-3974|+ -           1325 26452                -            432   7.5e-95  317.2  70.3   9   9   3.1e-26   2.6e-22   78.1   7.0   355   426  1024  1104   997  1110 0.75 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/26452at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker3_annotation.transcripts.fasta.modified.fas
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_tran_busco/run_diptera_odb12/hmmer_output/initial_run_results/26452at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/26452at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker3_annotation.transcripts.fasta.modified.fas 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:18:16 2026
+# [ok]

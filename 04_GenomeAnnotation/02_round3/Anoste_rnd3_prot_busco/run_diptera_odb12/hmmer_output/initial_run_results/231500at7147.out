@@ -1,0 +1,19 @@
+#                                                                                                                   --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                               accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                       ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050202.1_RagTag-snap-gene-367.35-mRNA-1            -           1567 231500               -            363  4.1e-187  621.8  16.7   1   1  1.7e-189  1.1e-185  617.1  16.7     1   361   429   814   429   815 0.91 protein AED:0.09 eAED:0.10 QI:0|0.8|0.72|1|0.6|0.54|11|1284|1567
+maker-NC_050203.1_RagTag-augustus-gene-56.24-mRNA-1         -            331 231500               -            363   0.00082   18.7   9.5   1   2   1.3e-07   0.00082   18.7   9.5   115   227    27   140    24   166 0.74 protein AED:0.00 eAED:0.15 QI:0|0|0|1|1|1|5|0|331
+maker-NC_050203.1_RagTag-augustus-gene-56.24-mRNA-1         -            331 231500               -            363   0.00082   18.7   9.5   2   2       0.8   5.2e+03   -3.7   0.2   162   170   302   310   276   326 0.47 protein AED:0.00 eAED:0.15 QI:0|0|0|1|1|1|5|0|331
+snap_masked-NC_050203.1_RagTag-processed-gene-410.57-mRNA-1 -            645 231500               -            363         1    8.5   9.0   1   3   0.00062         4    6.5   0.5    27    51   193   217   188   221 0.93 protein AED:0.12 eAED:0.13 QI:0|0.33|0.5|1|1|1|4|262|645
+snap_masked-NC_050203.1_RagTag-processed-gene-410.57-mRNA-1 -            645 231500               -            363         1    8.5   9.0   2   3    0.0067        43    3.1   0.1    17    32   257   272   250   291 0.85 protein AED:0.12 eAED:0.13 QI:0|0.33|0.5|1|1|1|4|262|645
+snap_masked-NC_050203.1_RagTag-processed-gene-410.57-mRNA-1 -            645 231500               -            363         1    8.5   9.0   3   3     0.013        85    2.2   0.1    23    59   500   537   477   546 0.75 protein AED:0.12 eAED:0.13 QI:0|0.33|0.5|1|1|1|4|262|645
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/231500at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/231500at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/231500at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:09:19 2026
+# [ok]

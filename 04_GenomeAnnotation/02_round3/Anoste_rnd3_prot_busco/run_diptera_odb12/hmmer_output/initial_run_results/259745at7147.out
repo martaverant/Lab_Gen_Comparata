@@ -1,0 +1,21 @@
+#                                                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050203.1_RagTag-augustus-gene-579.51-mRNA-1 -           1011 259745               -            537  8.5e-167  556.0  33.0   1   5   1.7e-77   1.1e-73  248.7   2.5     1   164     1   186     1   197 0.84 protein AED:0.05 eAED:0.05 QI:522|0.75|0.8|1|0.75|0.8|5|2967|1011
+maker-NC_050203.1_RagTag-augustus-gene-579.51-mRNA-1 -           1011 259745               -            537  8.5e-167  556.0  33.0   2   5   4.9e-12   3.2e-08   32.6   0.3   155   220   259   321   249   337 0.76 protein AED:0.05 eAED:0.05 QI:522|0.75|0.8|1|0.75|0.8|5|2967|1011
+maker-NC_050203.1_RagTag-augustus-gene-579.51-mRNA-1 -           1011 259745               -            537  8.5e-167  556.0  33.0   3   5   1.5e-16   9.8e-13   47.5   0.5   241   312   379   449   356   490 0.63 protein AED:0.05 eAED:0.05 QI:522|0.75|0.8|1|0.75|0.8|5|2967|1011
+maker-NC_050203.1_RagTag-augustus-gene-579.51-mRNA-1 -           1011 259745               -            537  8.5e-167  556.0  33.0   4   5      0.13   8.5e+02   -1.8   0.7   209   289   508   588   488   644 0.58 protein AED:0.05 eAED:0.05 QI:522|0.75|0.8|1|0.75|0.8|5|2967|1011
+maker-NC_050203.1_RagTag-augustus-gene-579.51-mRNA-1 -           1011 259745               -            537  8.5e-167  556.0  33.0   5   5   1.2e-76   7.6e-73  245.9   2.8   308   534   735   987   719   990 0.77 protein AED:0.05 eAED:0.05 QI:522|0.75|0.8|1|0.75|0.8|5|2967|1011
+maker-NC_050202.1_RagTag-augustus-gene-152.32-mRNA-1 -           1100 259745               -            537   8.7e-20   70.8   0.1   1   2   1.3e-23   8.7e-20   70.8   0.1   316   524   651   851   616   861 0.75 protein AED:0.24 eAED:0.24 QI:123|1|1|1|1|0.75|8|0|1100
+maker-NC_050202.1_RagTag-augustus-gene-152.32-mRNA-1 -           1100 259745               -            537   8.7e-20   70.8   0.1   2   2      0.34   2.2e+03   -3.2   0.6   156   169  1015  1028   985  1056 0.49 protein AED:0.24 eAED:0.24 QI:123|1|1|1|1|0.75|8|0|1100
+maker-NC_050202.1_RagTag-augustus-gene-93.16-mRNA-1  -            957 259745               -            537      0.19   10.3   2.8   1   1   4.9e-05      0.32    9.5   2.8    55   104   860   909   844   912 0.82 protein AED:0.03 eAED:0.03 QI:0|0|0|1|1|1|5|0|957
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/259745at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/259745at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/259745at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:12:11 2026
+# [ok]

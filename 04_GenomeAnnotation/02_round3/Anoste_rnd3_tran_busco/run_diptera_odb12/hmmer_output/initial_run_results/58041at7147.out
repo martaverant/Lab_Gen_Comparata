@@ -1,0 +1,22 @@
+#                                                                                                                                                     --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                                 accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                                         ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+58041at7147_30069_0:002f57|maker-NC_050202.1_RagTag-augustus-gene-311.67-mRNA-1:957-2075|+    -            373 58041                -            340  5.7e-210  695.1   0.0   1   1  4.7e-213  6.6e-210  694.9   0.0    18   337    52   371    35   373 0.98 -
+56466at7147_1496333_0:0012fd|maker-NC_050203.1_RagTag-snap-gene-677.142-mRNA-1:156-1178|+     -            341 58041                -            340   3.3e-09   35.0   0.1   1   2   1.1e-11   1.6e-08   32.7   0.0    57   166    44   161     1   170 0.69 -
+56466at7147_1496333_0:0012fd|maker-NC_050203.1_RagTag-snap-gene-677.142-mRNA-1:156-1178|+     -            341 58041                -            340   3.3e-09   35.0   0.1   2   2      0.12   1.7e+02   -0.2   0.0   248   323   254   328   237   333 0.76 -
+56466at7147_30069_0:000bec|maker-NC_050202.1_RagTag-augustus-gene-23.5-mRNA-1:341-1390|+      -            350 58041                -            340   6.2e-05   21.0   0.0   1   2   1.8e-07   0.00025   19.0   0.0    39   144    31   140     2   172 0.73 -
+56466at7147_30069_0:000bec|maker-NC_050202.1_RagTag-augustus-gene-23.5-mRNA-1:341-1390|+      -            350 58041                -            340   6.2e-05   21.0   0.0   2   2      0.25   3.6e+02   -1.3   0.0   265   323   279   335   269   344 0.64 -
+204245at7147_30069_0:00254a|maker-NC_050203.1_RagTag-augustus-gene-128.10-mRNA-1:0-1157|+     -            386 58041                -            340    0.0026   15.6   0.0   1   1   2.5e-06    0.0036   15.2   0.0    22   132     3   116     1   144 0.74 -
+34908at7147_30069_0:001533|maker-NC_050202.1_RagTag-snap-gene-488.54-mRNA-1:0-1517|+          -            506 58041                -            340    0.0039   15.1   0.1   1   1   6.5e-06    0.0092   13.8   0.1    20   247   174   403   164   411 0.70 -
+194287at7147_1496333_0:000e30|maker-NC_050202.1_RagTag-augustus-gene-821.15-mRNA-1:353-1054|+ -            234 58041                -            340     0.064   11.1   0.4   1   2     0.006       8.6    4.1   0.0    24    45     4    25     1    37 0.87 -
+194287at7147_1496333_0:000e30|maker-NC_050202.1_RagTag-augustus-gene-821.15-mRNA-1:353-1054|+ -            234 58041                -            340     0.064   11.1   0.4   2   2    0.0023       3.2    5.4   0.1    83   105    44    66    33    77 0.90 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/58041at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker3_annotation.transcripts.fasta.modified.fas
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_tran_busco/run_diptera_odb12/hmmer_output/initial_run_results/58041at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/58041at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker3_annotation.transcripts.fasta.modified.fas 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:21:17 2026
+# [ok]

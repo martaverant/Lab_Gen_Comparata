@@ -1,0 +1,15 @@
+#                                                                                                                       --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                   accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                           ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+augustus_masked-NC_050202.1_RagTag-processed-gene-476.28-mRNA-1 -            836 59009                -            305    5e-143  475.6   0.2   1   1  6.9e-147  6.7e-143  475.2   0.2     1   304   533   836   533   836 0.98 protein AED:0.16 eAED:0.16 QI:105|0.87|0.77|1|1|1|9|58|836
+maker-NC_050203.1_RagTag-augustus-gene-403.8-mRNA-1             -            507 59009                -            305     0.049   12.6   0.0   1   1   9.4e-06     0.092   11.7   0.0    93   144    10    61     6   108 0.88 protein AED:0.07 eAED:0.07 QI:214|0.83|0.85|1|1|1|7|3002|507
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/59009at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/59009at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/59009at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker3_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:14:53 2026
+# [ok]

@@ -1,0 +1,22 @@
+#                                                                                                                                                                --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                                            accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                                                    ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+285523at7147_30069_0:002008|maker-NC_050203.1_RagTag-augustus-gene-831.5-mRNA-1:237-1868|+               -            544 285523               -            492    4e-285  944.8   0.0   1   1  4.1e-288    5e-285  944.5   0.0     8   492    42   528    37   528 0.99 -
+100019at7147_1496333_0:000249|augustus_masked-NC_050201.1_RagTag-processed-gene-25.60-mRNA-1:1905-3326|+ -            474 285523               -            492   6.3e-64  215.2   0.0   1   1   2.1e-66   2.6e-63  213.2   0.0    38   491    33   468    24   469 0.88 -
+100019at7147_1496333_0:000d9e|augustus_masked-NC_050202.1_RagTag-processed-gene-677.0-mRNA-1:0-1421|+    -            474 285523               -            492   4.4e-63  212.4   0.0   1   1   3.2e-65   3.8e-62  209.3   0.0    36   490    31   467    16   469 0.88 -
+100019at7147_1496333_0:000249|maker-NC_050203.1_RagTag-snap-gene-212.43-mRNA-1:0-1415|+                  -            472 285523               -            492     2e-61  207.0   0.0   1   1     4e-64   4.9e-61  205.7   0.0    38   491    30   466    22   467 0.90 -
+19729at7147_30069_0:002cc2|maker-NC_050203.1_RagTag-augustus-gene-72.60-mRNA-1:147-1463|+                -            439 285523               -            492   2.8e-22   77.9   0.0   1   2   4.3e-17   5.2e-14   50.6   0.0    35   264    22   245     2   259 0.88 -
+19729at7147_30069_0:002cc2|maker-NC_050203.1_RagTag-augustus-gene-72.60-mRNA-1:147-1463|+                -            439 285523               -            492   2.8e-22   77.9   0.0   2   2   1.8e-09   2.2e-06   25.4   0.0   364   488   316   438   303   439 0.93 -
+199997at7147_30069_0:001359|maker-NC_050202.1_RagTag-augustus-gene-367.61-mRNA-1:128-3408|+              -           1067 285523               -            492      0.03   11.8   0.0   1   1   4.5e-05     0.055   10.9   0.0    75   175   135   235    66   328 0.67 -
+199997at7147_42026_0:000858|maker-NC_050202.1_RagTag-snap-gene-373.123-mRNA-1:503-3262|+                 -            920 285523               -            492     0.042   11.3   0.1   1   2   7.5e-05     0.092   10.2   0.0    87   181    20   114     5   208 0.71 -
+199997at7147_42026_0:000858|maker-NC_050202.1_RagTag-snap-gene-373.123-mRNA-1:503-3262|+                 -            920 285523               -            492     0.042   11.3   0.1   2   2       1.6   1.9e+03   -4.1   0.0   446   468   855   877   851   881 0.78 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/285523at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker3_annotation.transcripts.fasta.modified.fas
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_tran_busco/run_diptera_odb12/hmmer_output/initial_run_results/285523at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/285523at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker3_annotation.transcripts.fasta.modified.fas 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:19:00 2026
+# [ok]

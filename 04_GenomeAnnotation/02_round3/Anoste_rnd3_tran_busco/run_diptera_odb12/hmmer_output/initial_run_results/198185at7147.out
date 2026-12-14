@@ -1,0 +1,20 @@
+#                                                                                                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                                        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                                                ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+198185at7147_30069_0:000ff7|augustus_masked-NC_050202.1_RagTag-processed-gene-821.34-mRNA-1:0-3605|+ -           1202 198185               -           1094         0 1779.2   6.1   1   2  3.7e-300  5.3e-297  987.2   0.1     9   480    11   481     4   507 0.97 -
+198185at7147_30069_0:000ff7|augustus_masked-NC_050202.1_RagTag-processed-gene-821.34-mRNA-1:0-3605|+ -           1202 198185               -           1094         0 1779.2   6.1   2   2  8.6e-242  1.2e-238  793.9   2.1   560  1094   650  1202   637  1202 0.92 -
+27507at7147_30069_0:0009cd|maker-NC_050202.1_RagTag-augustus-gene-0.81-mRNA-1:0-656|+                -            219 198185               -           1094     0.057   10.2   3.9   1   1   5.2e-05     0.074    9.9   3.9   454   589    53   194    43   202 0.52 -
+69557at7147_30069_0:00171f|maker-NC_050202.1_RagTag-snap-gene-454.9-mRNA-1:104-1375|+                -            424 198185               -           1094     0.064   10.1   5.2   1   1   5.2e-05     0.074    9.9   5.2   502   611   135   244    80   313 0.52 -
+166159at7147_30069_0:0006a6|maker-NC_050202.1_RagTag-augustus-gene-901.16-mRNA-1:2812-3318|-         -            169 198185               -           1094      0.26    8.1  11.1   1   1   0.00019      0.27    8.0  11.1   479   581    49   103    35   166 0.41 -
+43790at7147_30069_0:002344|maker-NC_050203.1_RagTag-augustus-gene-804.7-mRNA-1:522-2291|+            -            590 198185               -           1094       4.8    3.8   8.4   1   1    0.0043       6.2    3.5   8.4   536   602   353   425   310   501 0.58 -
+75697at7147_30069_0:00204c|maker-NC_050203.1_RagTag-augustus-gene-37.15-mRNA-1:295-660|+             -            122 198185               -           1094       8.8    3.0   7.4   1   1    0.0066       9.4    2.9   7.4   548   590    48    90    15   107 0.55 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/198185at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker3_annotation.transcripts.fasta.modified.fas
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_tran_busco/run_diptera_odb12/hmmer_output/initial_run_results/198185at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/198185at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd3_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker3_annotation.transcripts.fasta.modified.fas 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:15:31 2026
+# [ok]
