@@ -96,7 +96,7 @@ for gff in *_longest.gff; do agat_sp_extract_sequences.pl -g "$gff" -f ../00_gen
 - echo test : Printing the full command before executing lets you verify paths and filename replacements safely first.
 
 ### Inspect & Standardize FASTA Headers
-Before running orthology inference, check file sizes (ll) and inspect the FASTA headers (head -n1 *) in 02_proteoms/ (if not already done copy Anoste.faa in the folder):
+Before running orthology inference, copy our *Anopheles stephensi* (`Anoste`) proteome from `04_GenomeAnnotation` into `02_proteoms/` (if not already done), check file sizes (`ll`), and inspect the FASTA headers (`head -n1 *`):
 
 ```bash
 cd ~/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
@@ -106,7 +106,7 @@ ll
 head -n1 *
 ```
 
-Because reference GFF3/FASTA headers vary across NCBI species—and our own Anopheles stephensi (Anoste) annotation from 04_GenomeAnnotation has a different header structure—we standardize headers to a uniform format (>SpeciesID|ProteinID):
+Because reference GFF3/FASTA headers vary across NCBI species—and our own Anopheles stephensi (Anoste) annotation from 04_GenomeAnnotation has a different header structure—we standardize all headers to a uniform format (`>SpeciesID|ProteinID`):
 
 ### 1. Test regex replacement on a single header line using process substitution <(...):
 
@@ -115,43 +115,39 @@ sed -E 's/>rna-.[^ ]+ gene=gene-.[^ ]+ name=(.[^ ]+) .+$/>Zeucuc|\1/' <(grep ">"
 ```
 
 ### 2. Apply header standardization to all reference proteomes (excluding Anoste):
-
 ```bash
 mv Anoste.faa ..
-for geno in *; do sed -E "s/>rna-.[^ ]+ gene=gene-.[^ ]+ name=(.[^ ]+) .+$/>${geno/.faa/}\|\1/" "$geno" > ${geno/.faa/_renamed.faa}; done
+for geno in *; do
+    sed -E "s/>rna-.[^ ]+ gene=gene-.[^ ]+ name=(.[^ ]+) .+$/>${geno/.faa/}\|\1/" "$geno" > "${geno/.faa/_renamed.faa}"; done
 ```
 
-### 3. Format headers for Anoste (from our own MAKER annotation) using awk: RICONTROLLARE!!!!!
+### 3. Format headers for `Anoste` (from our MAKER annotation) using `awk`
+Since our *Anopheles stephensi* (`Anoste`) proteome comes from our own MAKER annotation (`04_GenomeAnnotation`), its FASTA headers have a different structure than the NCBI reference proteomes. We format them sequentially (`>Anoste|protein1`, `>Anoste|protein2`, ...) using `awk`:
 
 ```bash
 cd ~/Lab_Gen_Comparata/00_data/02_proteoms
 awk '/^>/ {printf ">Anoste|protein%d\n", ++count; next} {print}' ../Anoste.faa > Anoste_renamed.faa
+```
 
-# 14/12/2026
-MANCA QUALCOSA
- head -n1 *renamed.faa
- less Drosuz_renamed.faa
- mkdir rename
- mv *renamed* rename/
-rm *.faa
-  mv rename/* .
- rm -r rename/
- for i in *; do mv $i ${i/_renamed/}; done
- bash pseudogene_find_eliminate.sh
- grep '*' Aedaeg
- rm -r raw_proteomes/
- rm pseudogene_find_eliminate.sh
- cd ../../
-mkdir 05_OG.Inference_Phylogenomic
- cd 05_OG.Inference_Phylogenomic/
-conda activate orthofinder
- orthofinder -f ../00_data/02_proteoms/ -t 10 -a 10 -o ./00_orthofinder
+### 4. Verify Renamed Headers and Replace Original .faa Files
+Inspect the first header line of each `*_renamed.faa` file, replace the original unformatted `.faa` files with the renamed versions, and strip the `_renamed` suffix so every species has a clean `<SpeciesID>.faa` file:
+```bash
+# Check formatted headers
+head -n1 *renamed.faa
 
-  ```
+# Replace original .faa files with the renamed versions
+for i in *_renamed.faa; do
+    mv "$i" "${i/_renamed/}"; done
+```
 
-## Pseudogene Filtering (pseudogene_find_eliminate.sh)
-To identify and remove sequences containing internal stop codons (*) / potential pseudogenes, we look at Mirko's script `pseudogene_find_eliminate.sh` :
+## Pseudogene Filtering
+Annotation files can occasionally contain sequences annotated as `CDS` that include internal stop codons (`*`), indicating potential pseudogenes rather than functional coding sequences. To identify and remove any sequence containing an internal `*`, we link Mirko's script `pseudogene_find_eliminate.sh` and run it inside `02_proteoms/`:
 
+```bash
+ln -s /home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/99_scripts/pseudogene_find_eliminate.sh .
+bash pseudogene_find_eliminate.sh
+```
+#### The Script `pseudogene_find_eliminate.sh`
 ```bash
 #!/bin/bash/
 
@@ -172,7 +168,7 @@ mkdir 00_pseudogene_name
 
 for proteome in *.faa; do
         species=$(basename -s .faa "$proteome")
-        grep -B1 '*' "$proteome" | grep ">" >> 00_pseudogene_name/"$species"_pseudogenes_name.txt
+        grep -B1 '*' "$proteome" \ | grep ">" >> 00_pseudogene_name/"$species"_pseudogenes_name.txt
 done
 
 #removes sequences identified as pseudogenes
@@ -186,32 +182,25 @@ done
 
 mv 00_pseudogene_name ../00_genome
 ```
+##### How It Works
+- Moves the input `.faa` files into a `raw_proteomes/` backup directory and converts multi-line FASTA sequences into single-line format in the parent directory.
+- Searches for internal stop codons (`*`) with `grep -B1 '*'`, extracts the corresponding headers (`>`), and saves them per species in `00_pseudogene_name/*_pseudogenes_name.txt`.
+- Reads each header list line by line (`while IFS=$'\t' read -r header`) and deletes both the header and its following sequence line in-place (`sed -i "/${header}/{N;d;}"`).
+- Moves `00_pseudogene_name/` to `../00_genome`.
 
-Link the script and start it: 
+### Verify Filtering and Clean Up Directory
+After running the script, verify that no internal stop codons `(*)` remain in the proteomes (e.g., with `grep '*'`), remove temporary backup folders/symlinks, and ensure `../00_genome/00_pseudogene_name` is cleanly updated so `02_proteoms/` contains only the final `.faa` files required by OrthoFinder:
+
 ```bash
-ln -s /home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/99_scripts/pseudogene_find_eliminate.sh .
-bash pseudogene_find_eliminate.sh
-```
+# Verify that internal stop codons were removed (e.g., for Aedaeg)
+grep '*' Aedaeg.faa
 
-
-non funziona il server
-il prof fa un riassunto delli geni ortologhi e paraloghi 
-confrontazione
-cincettura dei ortologhi: tendono di avere la stessa funzione
-ricerca della ortologia 
-
-orthofinder (software per cercarli) 
-cerca sequenze simili, crea dei orthogruppi ma anche con paraloghi per questo ripulire
-sono sempre approssimazioni 
-
-
-rm -r raw_proteomes
+# Remove temporary backup directory and script symlink
+rm -r raw_proteomes/
 rm pseudogene_find_eliminate.sh
-rm -r ../00_genome/00_pseudogene_name
-mv 00_pseudogene_name ../00_genome/
-conda activate orthofinder
-
-orthofinder -f ../00_data/02_proteoms -t 10 -a 10 -o ./00_orthofinder
+```
+> **Next Step:** Now that `00_data/02_proteoms/` contains only our cleaned, standardized `.faa` proteome files, continue to [05_OG.Inference_Phylogenomic](../05_OG.Inference_Phylogenomic/README.md) to run orthology inference with **OrthoFinder**.
+> 
 
 
 
