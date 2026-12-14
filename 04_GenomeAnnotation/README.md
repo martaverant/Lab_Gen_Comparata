@@ -362,29 +362,32 @@ busco -m prot -l $BUSCO/diptera_odb12 -c 8 -o Anoste_rnd3_prot_busco -i maker3_a
 busco -m tran -l $BUSCO/diptera_odb12 -c 8 -o Anoste_rnd3_tran_busco -i maker3_annotation.transcripts.fasta
 ```
 
-#### Move the Results into the Folders 01_round2 and 02_round3
+#### Move the Results into the Folders 01_round2 and 02_round3 (DEVO ANCORA FARLO) E ANCHE SALVARLO!!!
 ```bash
-mv Anoste_rnd2_model_stats.log 01_round2/
-mv Anoste_rnd2_repeats.log 01_round2/
-mv Anoste_rnd2_prot_busco 01_round2/
-mv Anoste_rnd2_tran_busco 01_round2/
+mv Anoste_rnd2_model_stats.log ../01_round2/
+mv Anoste_rnd2_repeats.log ../01_round2/
+mv Anoste_rnd2_prot_busco ../01_round2/
+mv Anoste_rnd2_tran_busco ../01_round2/
 
-mv Anoste_rnd3_model_stats.log 02_round3/
-mv Anoste_rnd3_repeats.log 02_round3/
-mv Anoste_rnd3_prot_busco 02_round3/
-mv Anoste_rnd3_tran_busco 02_round3/
+mv Anoste_rnd3_model_stats.log ../02_round3/
+mv Anoste_rnd3_repeats.log ../02_round3/
+mv Anoste_rnd3_prot_busco ../02_round3/
+mv Anoste_rnd3_tran_busco ../02_round3/
 ```
+
+## Summary and Round Comparison 
+
+[tabel of BUSCO AND AGAT of the 3 rounds]
+
 
 ## Copy Best Round into Dataset
 After verifying the best result from BUSCO and AGAT, copy the protein file into the proteomes dataset folder: 
 
 ```bash
+cd ~/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
 cp maker2_annotation.proteins.fasta ../../00_data/02_proteoms/Anoste.faa
 ```
 
-## Summary and Round Comparison 
-
-[tabel of BUSCO AND AGAT]
 
 
 
