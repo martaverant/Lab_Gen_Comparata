@@ -96,9 +96,11 @@ for gff in *_longest.gff; do agat_sp_extract_sequences.pl -g "$gff" -f ../00_gen
 - echo test : Printing the full command before executing lets you verify paths and filename replacements safely first.
 
 ### Inspect & Standardize FASTA Headers
-Before running orthology inference, check file sizes (ll) and inspect the FASTA headers (head -n1 *) in 02_proteoms/:
+Before running orthology inference, check file sizes (ll) and inspect the FASTA headers (head -n1 *) in 02_proteoms/ (if not already done copy Anoste.faa in the folder):
 
 ```bash
+cd ~/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+cp maker2_annotation.proteins.fasta ../../00_data/02_proteoms/Anoste.faa
 cd ~/Lab_Gen_Comparata/00_data/02_proteoms
 ll
 head -n1 *
@@ -119,46 +121,69 @@ mv Anoste.faa ..
 for geno in *; do sed -E "s/>rna-.[^ ]+ gene=gene-.[^ ]+ name=(.[^ ]+) .+$/>${geno/.faa/}\|\1/" "$geno" > ${geno/.faa/_renamed.faa}; done
 ```
 
-### 3. Format headers for Anoste (from our own MAKER annotation) using awk:
+### 3. Format headers for Anoste (from our own MAKER annotation) using awk: RICONTROLLARE!!!!!
 
 ```bash
 cd ~/Lab_Gen_Comparata/00_data/02_proteoms
 awk '/^>/ {printf ">Anoste|protein%d\n", ++count; next} {print}' ../Anoste.faa > Anoste_renamed.faa
-```
 
-### 4. Overwrite original .faa names with the *_renamed.faa files (renaming loop with mv):
+# 14/12/2026
+MANCA QUALCOSA
+ head -n1 *renamed.faa
+ less Drosuz_renamed.faa
+ mkdir rename
+ mv *renamed* rename/
+rm *.faa
+  mv rename/* .
+ rm -r rename/
+ for i in *; do mv $i ${i/_renamed/}; done
+ bash pseudogene_find_eliminate.sh
+ grep '*' Aedaeg
+ rm -r raw_proteomes/
+ rm pseudogene_find_eliminate.sh
+ cd ../../
+mkdir 05_OG.Inference_Phylogenomic
+ cd 05_OG.Inference_Phylogenomic/
+conda activate orthofinder
+ orthofinder -f ../00_data/02_proteoms/ -t 10 -a 10 -o ./00_orthofinder
 
-```bash
-for i in *_renamed.faa; do mv "$i" "${i/_renamed/}"; done
-```
+  ```
 
 ## Pseudogene Filtering (pseudogene_find_eliminate.sh)
 To identify and remove sequences containing internal stop codons (*) / potential pseudogenes, we look at Mirko's script `pseudogene_find_eliminate.sh` :
 
 ```bash
 #!/bin/bash/
+
 # list each plausible pseudogene present.
+
 mkdir raw_proteomes
 mv *.faa raw_proteomes/
+
 #make proteome one line
 cd raw_proteomes
 for proteome in *.faa; do
         awk '{if(NR==1) {print $0} else {if($0 ~ /^>/) {print "\n"$0} else {printf $0}}}' "$proteome" > ../${proteome/.faa}".faa"
 done
 cd ..
+
 #Extract all pseudogene names
 mkdir 00_pseudogene_name
+
 for proteome in *.faa; do
         species=$(basename -s .faa "$proteome")
         grep -B1 '*' "$proteome" | grep ">" >> 00_pseudogene_name/"$species"_pseudogenes_name.txt
 done
+
 #removes sequences identified as pseudogenes
+
 for pseudo_file in 00_pseudogene_name/*_pseudogenes_name.txt; do
         species=$(basename -s _pseudogenes_name.txt "$pseudo_file")
         while IFS=$'\t' read -r header; do
-                sed -E -i "/${header}/{N;d;}" "$species".faa # N option loads the next line found after the pattern and put it into pattern space too; d delete the pattern space
+                sed -i "/${header}/{N;d;}" "$species".faa # N option loads the next line found after the pattern and put it into pattern space too; d delete the pattern space
         done < "$pseudo_file"
 done
+
 mv 00_pseudogene_name ../00_genome
 ```
 
@@ -168,6 +193,25 @@ ln -s /home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/99_scripts/pseudog
 bash pseudogene_find_eliminate.sh
 ```
 
+
+non funziona il server
+il prof fa un riassunto delli geni ortologhi e paraloghi 
+confrontazione
+cincettura dei ortologhi: tendono di avere la stessa funzione
+ricerca della ortologia 
+
+orthofinder (software per cercarli) 
+cerca sequenze simili, crea dei orthogruppi ma anche con paraloghi per questo ripulire
+sono sempre approssimazioni 
+
+
+rm -r raw_proteomes
+rm pseudogene_find_eliminate.sh
+rm -r ../00_genome/00_pseudogene_name
+mv 00_pseudogene_name ../00_genome/
+conda activate orthofinder
+
+orthofinder -f ../00_data/02_proteoms -t 10 -a 10 -o ./00_orthofinder
 
 
 
