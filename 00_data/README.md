@@ -49,8 +49,7 @@ done < "$AN2name"
 
 #### How it works
 
-- Creates two clean output directories: 
-- 00_genome/ (containing $ID.fna) and 01_gff/ (containing $ID.gff).
+- Creates two clean output directories: 00_genome/ (containing $ID.fna) and 01_gff/ (containing $ID.gff).
 - Reads diptera_dataset.tsv line by line (while IFS=$'\t' read -r AN sname ID).
 - Uses ncbi-datasets (datasets download genome accession "$AN" --include genome,gff3) to download only the genome assembly and GFF3 annotation, unzips them, renames both files with the 6-letter species ID, and deletes the temporary unzipped directory.
 
@@ -168,7 +167,7 @@ mkdir 00_pseudogene_name
 
 for proteome in *.faa; do
         species=$(basename -s .faa "$proteome")
-        grep -B1 '*' "$proteome" \ | grep ">" >> 00_pseudogene_name/"$species"_pseudogenes_name.txt
+        grep -B1 '*' "$proteome" | grep ">" >> 00_pseudogene_name/"$species"_pseudogenes_name.txt
 done
 
 #removes sequences identified as pseudogenes
@@ -189,7 +188,7 @@ mv 00_pseudogene_name ../00_genome
 - Moves `00_pseudogene_name/` to `../00_genome`.
 
 ### Verify Filtering and Clean Up Directory
-After running the script, verify that no internal stop codons `(*)` remain in the proteomes (e.g., with `grep '*'`), remove temporary backup folders/symlinks, and ensure `../00_genome/00_pseudogene_name` is cleanly updated so `02_proteoms/` contains only the final `.faa` files required by OrthoFinder:
+After running the script, verify that no internal stop codons (`*`) remain in the proteomes (e.g., with `grep '*'`), remove temporary backup folders/symlinks, and ensure `../00_genome/00_pseudogene_name` is cleanly updated so `02_proteoms/` contains only the final `.faa` files required by OrthoFinder:
 
 ```bash
 # Verify that internal stop codons were removed (e.g., for Aedaeg)
@@ -199,8 +198,9 @@ grep '*' Aedaeg.faa
 rm -r raw_proteomes/
 rm pseudogene_find_eliminate.sh
 ```
-> **Next Step:** Now that `00_data/02_proteoms/` contains only our cleaned, standardized `.faa` proteome files, continue to [05_OG.Inference_Phylogenomic](../05_OG.Inference_Phylogenomic/README.md) to run orthology inference with **OrthoFinder**.
-> 
+
+
+> **Next Step:** Now that `00_data/02_proteoms/` contains only our cleaned, standardized `.faa` proteome files, continue to [05_OG.Inference_Phylogenomic](../05_OG.Inference_Phylogenomic/README.md) to run orthology inference with **OrthoFinder**. 
 
 
 
