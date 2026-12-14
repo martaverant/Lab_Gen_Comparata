@@ -1,0 +1,30 @@
+#                                                                                                                                                  --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                              accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                                      ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+303297at7147_30069_0:0011e1|maker-NC_050202.1_RagTag-augustus-gene-71.1-mRNA-1:0-6770|+    -           2257 303297               -           1754         0 2290.2  78.7   1   7    5e-295  4.6e-292  970.8   5.4     2   641    10   657     9   671 0.95 -
+303297at7147_30069_0:0011e1|maker-NC_050202.1_RagTag-augustus-gene-71.1-mRNA-1:0-6770|+    -           2257 303297               -           1754         0 2290.2  78.7   2   7  2.1e-132  1.9e-129  431.7   4.5   638   934   681   980   672   987 0.94 -
+303297at7147_30069_0:0011e1|maker-NC_050202.1_RagTag-augustus-gene-71.1-mRNA-1:0-6770|+    -           2257 303297               -           1754         0 2290.2  78.7   3   7     7e-49   6.4e-46  154.8   2.1   914  1065  1008  1157   984  1167 0.78 -
+303297at7147_30069_0:0011e1|maker-NC_050202.1_RagTag-augustus-gene-71.1-mRNA-1:0-6770|+    -           2257 303297               -           1754         0 2290.2  78.7   4   7   0.00092      0.85    5.2  12.4  1051  1103  1249  1302  1209  1321 0.58 -
+303297at7147_30069_0:0011e1|maker-NC_050202.1_RagTag-augustus-gene-71.1-mRNA-1:0-6770|+    -           2257 303297               -           1754         0 2290.2  78.7   5   7   2.6e-28   2.4e-25   86.6   0.0  1117  1185  1372  1439  1357  1454 0.89 -
+303297at7147_30069_0:0011e1|maker-NC_050202.1_RagTag-augustus-gene-71.1-mRNA-1:0-6770|+    -           2257 303297               -           1754         0 2290.2  78.7   6   7   2.6e-24   2.4e-21   73.3   4.6  1187  1363  1536  1750  1517  1757 0.58 -
+303297at7147_30069_0:0011e1|maker-NC_050202.1_RagTag-augustus-gene-71.1-mRNA-1:0-6770|+    -           2257 303297               -           1754         0 2290.2  78.7   7   7  2.4e-177  2.2e-174  580.7  10.6  1376  1745  1828  2223  1764  2228 0.82 -
+45005at7147_30069_0:002dc9|maker-NC_050203.1_RagTag-snap-gene-730.51-mRNA-1:12-2549|+      -            846 303297               -           1754   7.9e-22   74.9   0.0   1   3       2.2     2e+03   -6.0   5.3  1367  1437    13    90     3   109 0.52 -
+45005at7147_30069_0:002dc9|maker-NC_050203.1_RagTag-snap-gene-730.51-mRNA-1:12-2549|+      -            846 303297               -           1754   7.9e-22   74.9   0.0   2   3   8.6e-25   7.9e-22   74.9   0.0  1506  1665   261   422   213   429 0.82 -
+45005at7147_30069_0:002dc9|maker-NC_050203.1_RagTag-snap-gene-730.51-mRNA-1:12-2549|+      -            846 303297               -           1754   7.9e-22   74.9   0.0   3   3       7.4   6.8e+03   -7.8   7.3  1048  1111   567   631   523   648 0.58 -
+255002at7147_30069_0:000b9e|maker-NC_050202.1_RagTag-snap-gene-563.62-mRNA-1:0-6710|+      -           2237 303297               -           1754   3.8e-21   72.6   0.0   1   1   6.9e-24   6.3e-21   71.9   0.0  1440  1720  1794  2064  1742  2081 0.81 -
+45005at7147_343691_0:000245|maker-NC_050202.1_RagTag-snap-gene-663.27-mRNA-1:6-1349|+      -            448 303297               -           1754   1.6e-15   54.0   0.0   1   1     2e-18   1.8e-15   53.8   0.0  1517  1646   241   369   184   395 0.83 -
+340706at7147_30069_0:000258|maker-NC_050201.1_RagTag-augustus-gene-75.2-mRNA-1:0-1013|+    -            338 303297               -           1754     0.066    8.9   0.1   1   1   8.2e-05     0.075    8.7   0.1   157   226   124   200    55   208 0.83 -
+75109at7147_30069_0:002a28|snap-NC_050203.1_RagTag-processed-gene-862.22-mRNA-1:60-2486|+  -            809 303297               -           1754     0.088    8.4  11.0   1   1   0.00014      0.13    7.9  11.0  1297  1383   354   440   339   487 0.76 -
+76503at7147_30069_0:000a1f|maker-NC_050202.1_RagTag-snap-gene-504.14-mRNA-1:0-527|+        -            176 303297               -           1754       1.9    4.0  21.5   1   1    0.0024       2.2    3.8  21.5  1013  1101    73   161    52   175 0.76 -
+315138at7147_30069_0:001e1d|snap-NC_050203.1_RagTag-processed-gene-275.19-mRNA-1:21-1796|+ -            592 303297               -           1754       2.6    3.6  14.8   1   1     0.004       3.7    3.1  14.8  1204  1408   198   407   183   428 0.58 -
+294280at7147_30069_0:00216f|maker-NC_050203.1_RagTag-snap-gene-668.2-mRNA-1:30-1595|+      -            522 303297               -           1754       5.9    2.4   5.9   1   1    0.0092       8.5    1.9   5.9  1035  1090   335   388   317   422 0.67 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/303297at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker2_annotation.transcripts.fasta.modified.fas
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/hmmer_output/initial_run_results/303297at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/303297at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker2_annotation.transcripts.fasta.modified.fas 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:16:55 2026
+# [ok]

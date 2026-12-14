@@ -1,0 +1,19 @@
+#                                                                                                        --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                    accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                            ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050202.1_RagTag-snap-gene-800.4-mRNA-1  -            282 162812               -            233  5.6e-124  412.1   0.0   1   1  1.1e-127  6.8e-124  411.8   0.0     7   232    44   278    38   279 0.94 protein AED:0.01 eAED:0.02 QI:0|0|0|1|0.75|0.6|5|0|282
+maker-NC_050202.1_RagTag-snap-gene-69.29-mRNA-1  -            399 162812               -            233   3.3e-10   39.8   0.6   1   2     0.087   5.5e+02   -0.2   0.0    14    33    76    95    65   103 0.78 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|2|0|399
+maker-NC_050202.1_RagTag-snap-gene-69.29-mRNA-1  -            399 162812               -            233   3.3e-10   39.8   0.6   2   2   2.7e-13   1.7e-09   37.5   0.5    84   198   171   285   133   310 0.80 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|2|0|399
+maker-NC_050202.1_RagTag-snap-gene-373.73-mRNA-1 -            455 162812               -            233     0.052   13.0   0.2   1   3   3.4e-05      0.21   11.0   0.0     7    38    93   124    87   133 0.87 protein AED:0.00 eAED:0.00 QI:0|0|0|1|0.66|0.75|4|0|455
+maker-NC_050202.1_RagTag-snap-gene-373.73-mRNA-1 -            455 162812               -            233     0.052   13.0   0.2   2   3      0.32     2e+03   -2.1   0.0    79   109   174   204   154   211 0.80 protein AED:0.00 eAED:0.00 QI:0|0|0|1|0.66|0.75|4|0|455
+maker-NC_050202.1_RagTag-snap-gene-373.73-mRNA-1 -            455 162812               -            233     0.052   13.0   0.2   3   3      0.49   3.1e+03   -2.7   0.1   100   129   259   289   232   306 0.70 protein AED:0.00 eAED:0.00 QI:0|0|0|1|0.66|0.75|4|0|455
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/162812at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/162812at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/162812at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:05:13 2026
+# [ok]

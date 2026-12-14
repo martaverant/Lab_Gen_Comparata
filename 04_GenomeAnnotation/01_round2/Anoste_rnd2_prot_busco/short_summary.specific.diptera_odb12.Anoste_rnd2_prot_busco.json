@@ -1,0 +1,66 @@
+{
+    "parameters": {
+        "out_path": "/home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations",
+        "cpu": "8",
+        "force": "False",
+        "restart": "False",
+        "quiet": "False",
+        "download_path": "/home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/busco_downloads",
+        "datasets_version": "odb12",
+        "offline": "False",
+        "download_base_url": "https://busco-data.ezlab.org/v5/data/",
+        "auto-lineage": "False",
+        "auto-lineage-prok": "False",
+        "auto-lineage-euk": "False",
+        "use_augustus": "False",
+        "use_miniprot": "False",
+        "use_metaeuk": "False",
+        "skip_bbtools": "False",
+        "batch_mode": "False",
+        "tar": "False",
+        "opt-out-run-stats": "False",
+        "plot_percentages": "False",
+        "in": "/home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta",
+        "out": "Anoste_rnd2_prot_busco",
+        "mode": "proteins",
+        "lineage_dataset": "/usr/local/share/busco_databases/diptera_odb12",
+        "main_out": "/home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_prot_busco",
+        "lineage_results_dir": "run_diptera_odb12",
+        "domain": "eukaryota",
+        "ncbi_taxid": "7147",
+        "orthodb_version": "12.0",
+        "dataset_version": "01"
+    },
+    "lineage_dataset": {
+        "name": "diptera_odb12",
+        "creation_date": "2025-07-01",
+        "number_of_buscos": "5067",
+        "number_of_species": "76"
+    },
+    "versions": {
+        "python": [
+            3,
+            12,
+            11,
+            "final",
+            0
+        ],
+        "busco": "6.0.0",
+        "hmmsearch": 3.4
+    },
+    "results": {
+        "one_line_summary": "C:92.1%[S:91.4%,D:0.8%],F:3.0%,M:4.9%,n:5067",
+        "Complete percentage": 92.1,
+        "Complete BUSCOs": 4669,
+        "Single copy percentage": 91.4,
+        "Single copy BUSCOs": 4630,
+        "Multi copy percentage": 0.8,
+        "Multi copy BUSCOs": 39,
+        "Fragmented percentage": 3.0,
+        "Fragmented BUSCOs": 152,
+        "Missing percentage": 4.9,
+        "Missing BUSCOs": 246,
+        "n_markers": 5067,
+        "domain": "eukaryota"
+    }
+}

@@ -1,0 +1,19 @@
+#                                                                                                                                                --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                            accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                                    ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+322179at7147_30069_0:00163f|snap-NC_050202.1_RagTag-processed-gene-756.4-mRNA-1:0-3704|+ -           1235 322179               -            639  7.3e-254  842.7 172.3   1   6  3.5e-196  2.9e-192  639.2  31.1     1   527     3   546     3   556 0.77 -
+322179at7147_30069_0:00163f|snap-NC_050202.1_RagTag-processed-gene-756.4-mRNA-1:0-3704|+ -           1235 322179               -            639  7.3e-254  842.7 172.3   2   6      0.68   5.6e+03   -6.0   8.3   302   424   486   610   470   623 0.62 -
+322179at7147_30069_0:00163f|snap-NC_050202.1_RagTag-processed-gene-756.4-mRNA-1:0-3704|+ -           1235 322179               -            639  7.3e-254  842.7 172.3   3   6   0.00097         8    3.4  26.0   326   431   634   749   581   754 0.61 -
+322179at7147_30069_0:00163f|snap-NC_050202.1_RagTag-processed-gene-756.4-mRNA-1:0-3704|+ -           1235 322179               -            639  7.3e-254  842.7 172.3   4   6   3.6e-17     3e-13   47.8  46.0   374   538   746   935   730   941 0.64 -
+322179at7147_30069_0:00163f|snap-NC_050202.1_RagTag-processed-gene-756.4-mRNA-1:0-3704|+ -           1235 322179               -            639  7.3e-254  842.7 172.3   5   6   4.7e-06     0.039   11.1  12.1   481   540   939   997   918  1000 0.69 -
+322179at7147_30069_0:00163f|snap-NC_050202.1_RagTag-processed-gene-756.4-mRNA-1:0-3704|+ -           1235 322179               -            639  7.3e-254  842.7 172.3   6   6     3e-47   2.5e-43  147.2  41.6   482   637  1034  1194   989  1196 0.73 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/322179at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker2_annotation.transcripts.fasta.modified.fas
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/hmmer_output/initial_run_results/322179at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/322179at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker2_annotation.transcripts.fasta.modified.fas 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:16:54 2026
+# [ok]

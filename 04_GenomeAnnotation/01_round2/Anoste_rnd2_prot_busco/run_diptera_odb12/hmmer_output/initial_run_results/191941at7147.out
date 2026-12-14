@@ -1,0 +1,15 @@
+#                                                                                                                   --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                               accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                       ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+snap_masked-NC_050203.1_RagTag-processed-gene-365.38-mRNA-1 -           1813 191941               -            931         0 1774.1  19.9   1   2         0         0 1774.1  19.9     9   916   104  1063    91  1072 0.93 protein AED:0.04 eAED:0.04 QI:0|0|0|1|1|1|10|0|1813
+snap_masked-NC_050203.1_RagTag-processed-gene-365.38-mRNA-1 -           1813 191941               -            931         0 1774.1  19.9   2   2         1   1.9e+04  -10.7   9.1    13    96  1194  1280  1183  1294 0.72 protein AED:0.04 eAED:0.04 QI:0|0|0|1|1|1|10|0|1813
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/191941at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/191941at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/191941at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:05:30 2026
+# [ok]

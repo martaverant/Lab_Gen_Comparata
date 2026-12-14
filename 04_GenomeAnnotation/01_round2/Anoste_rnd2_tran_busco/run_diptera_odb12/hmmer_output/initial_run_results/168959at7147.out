@@ -1,0 +1,16 @@
+#                                                                                                                                             --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                         accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                                 ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+168959at7147_30069_0:001a88|maker-NC_050203.1_RagTag-snap-gene-553.10-mRNA-1:0-1178|+ -            393 168959               -            112   7.7e-29   99.1   8.4   1   3   1.2e-05       0.1   11.7   0.1     2    24     3    25     2    36 0.86 -
+168959at7147_30069_0:001a88|maker-NC_050203.1_RagTag-snap-gene-553.10-mRNA-1:0-1178|+ -            393 168959               -            112   7.7e-29   99.1   8.4   2   3     4e-24   3.3e-20   71.3   1.5    28    93    67   136    44   143 0.79 -
+168959at7147_30069_0:001a88|maker-NC_050203.1_RagTag-snap-gene-553.10-mRNA-1:0-1178|+ -            393 168959               -            112   7.7e-29   99.1   8.4   3   3   8.8e-08   0.00073   18.7   0.0    87   112   367   393   357   393 0.85 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/168959at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker2_annotation.transcripts.fasta.modified.fas
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/hmmer_output/initial_run_results/168959at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/168959at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker2_annotation.transcripts.fasta.modified.fas 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:14:48 2026
+# [ok]

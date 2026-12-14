@@ -1,0 +1,20 @@
+#                                                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+snap-NC_050203.1_RagTag-processed-gene-81.36-mRNA-1  -            443 254236               -            186  1.6e-101  337.9   4.8   1   1    6e-105  2.2e-101  337.4   4.8     1   184   251   440   251   442 0.97 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|2|0|443
+snap-NC_050202.1_RagTag-processed-gene-883.57-mRNA-1 -            795 254236               -            186   3.7e-16   59.6   0.9   1   1   3.9e-19   1.5e-15   57.6   0.9     7   182   600   788   598   791 0.80 protein AED:0.02 eAED:0.71 QI:0|0|0|1|1|1|7|0|795
+maker-NC_050203.1_RagTag-snap-gene-423.2-mRNA-1      -            205 254236               -            186   2.2e-09   37.5   0.4   1   1   1.2e-12   4.5e-09   36.5   0.4     8   180    32   203    27   205 0.83 protein AED:0.00 eAED:0.00 QI:0|0|0|1|0.66|0.75|4|0|205
+maker-NC_050202.1_RagTag-snap-gene-717.77-mRNA-1     -            217 254236               -            186     0.017   15.1   0.1   1   1     5e-06     0.019   14.9   0.1   109   180   144   215    70   217 0.80 protein AED:0.00 eAED:0.57 QI:0|0|0|1|1|1|4|0|217
+maker-NC_050203.1_RagTag-snap-gene-136.39-mRNA-1     -            765 254236               -            186     0.021   14.7   1.7   1   3     0.022        81    3.0   0.2    90   134   239   283   235   303 0.85 protein AED:0.00 eAED:0.20 QI:0|0|0|1|1|1|5|0|765
+maker-NC_050203.1_RagTag-snap-gene-136.39-mRNA-1     -            765 254236               -            186     0.021   14.7   1.7   2   3   0.00021      0.78    9.6   0.0    51   135   480   563   468   569 0.84 protein AED:0.00 eAED:0.20 QI:0|0|0|1|1|1|5|0|765
+maker-NC_050203.1_RagTag-snap-gene-136.39-mRNA-1     -            765 254236               -            186     0.021   14.7   1.7   3   3       2.7     1e+04   -3.8   0.1    98   116   596   614   594   635 0.78 protein AED:0.00 eAED:0.20 QI:0|0|0|1|1|1|5|0|765
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/254236at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/254236at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/254236at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:07:11 2026
+# [ok]

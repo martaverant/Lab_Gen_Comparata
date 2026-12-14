@@ -1,0 +1,27 @@
+#                                                                                                                                             --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                         accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                                 ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+163233at7147_30069_0:0029fa|maker-NC_050203.1_RagTag-snap-gene-342.2-mRNA-1:0-9335|+  -           3112 163233               -           2571         0 5074.7  81.3   1   8         0         0 1435.5   0.9     1   657     2   674     2   687 0.97 -
+163233at7147_30069_0:0029fa|maker-NC_050203.1_RagTag-snap-gene-342.2-mRNA-1:0-9335|+  -           3112 163233               -           2571         0 5074.7  81.3   2   8  5.8e-123  2.4e-119  398.1   0.7   659   871   721   941   712   952 0.93 -
+163233at7147_30069_0:0029fa|maker-NC_050203.1_RagTag-snap-gene-342.2-mRNA-1:0-9335|+  -           3112 163233               -           2571         0 5074.7  81.3   3   8   1.5e-39   6.1e-36  121.4   0.0   863   948  1043  1140  1040  1153 0.87 -
+163233at7147_30069_0:0029fa|maker-NC_050203.1_RagTag-snap-gene-342.2-mRNA-1:0-9335|+  -           3112 163233               -           2571         0 5074.7  81.3   4   8   3.5e-73   1.4e-69  233.0   0.0   945  1068  1258  1383  1253  1390 0.95 -
+163233at7147_30069_0:0029fa|maker-NC_050203.1_RagTag-snap-gene-342.2-mRNA-1:0-9335|+  -           3112 163233               -           2571         0 5074.7  81.3   5   8         0         0 1783.2  36.5  1060  2004  1424  2414  1416  2423 0.93 -
+163233at7147_30069_0:0029fa|maker-NC_050203.1_RagTag-snap-gene-342.2-mRNA-1:0-9335|+  -           3112 163233               -           2571         0 5074.7  81.3   6   8   7.4e-20   3.1e-16   56.1   0.1  1997  2042  2447  2492  2442  2500 0.87 -
+163233at7147_30069_0:0029fa|maker-NC_050203.1_RagTag-snap-gene-342.2-mRNA-1:0-9335|+  -           3112 163233               -           2571         0 5074.7  81.3   7   8  2.6e-185  1.1e-181  604.9   8.6  2038  2345  2528  2835  2523  2851 0.97 -
+163233at7147_30069_0:0029fa|maker-NC_050203.1_RagTag-snap-gene-342.2-mRNA-1:0-9335|+  -           3112 163233               -           2571         0 5074.7  81.3   8   8  7.6e-143  3.1e-139  464.1   0.2  2338  2569  2875  3106  2870  3108 0.98 -
+60133at7147_30069_0:0007fb|maker-NC_050202.1_RagTag-snap-gene-153.13-mRNA-1:0-15314|+ -           5105 163233               -           2571   2.9e-72  241.9  36.9   1   6   3.9e-14   1.6e-10   37.1   0.2   115   644    96   635    84   651 0.67 -
+60133at7147_30069_0:0007fb|maker-NC_050202.1_RagTag-snap-gene-153.13-mRNA-1:0-15314|+ -           5105 163233               -           2571   2.9e-72  241.9  36.9   2   6   5.9e-07    0.0024   13.3   1.5   677   753  1726  1802  1710  1814 0.87 -
+60133at7147_30069_0:0007fb|maker-NC_050202.1_RagTag-snap-gene-153.13-mRNA-1:0-15314|+ -           5105 163233               -           2571   2.9e-72  241.9  36.9   3   6     0.007        29   -0.2   0.1  1137  1177  2288  2327  2283  2334 0.78 -
+60133at7147_30069_0:0007fb|maker-NC_050202.1_RagTag-snap-gene-153.13-mRNA-1:0-15314|+ -           5105 163233               -           2571   2.9e-72  241.9  36.9   4   6   4.9e-06      0.02   10.2   0.1  1642  1701  3875  3935  3858  3951 0.80 -
+60133at7147_30069_0:0007fb|maker-NC_050202.1_RagTag-snap-gene-153.13-mRNA-1:0-15314|+ -           5105 163233               -           2571   2.9e-72  241.9  36.9   5   6   5.2e-11   2.2e-07   26.7   0.4  1830  1918  3990  4088  3979  4147 0.75 -
+60133at7147_30069_0:0007fb|maker-NC_050202.1_RagTag-snap-gene-153.13-mRNA-1:0-15314|+ -           5105 163233               -           2571   2.9e-72  241.9  36.9   6   6   5.3e-54   2.2e-50  169.4   8.3  2249  2501  4846  5087  4838  5093 0.94 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/163233at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker2_annotation.transcripts.fasta.modified.fas
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/hmmer_output/initial_run_results/163233at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/163233at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker2_annotation.transcripts.fasta.modified.fas 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:13:27 2026
+# [ok]

@@ -1,0 +1,28 @@
+#                                                                                                        --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                    accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                            ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050202.1_RagTag-snap-gene-609.16-mRNA-1 -            910 325325               -            469   2.8e-57  194.4   0.0   1   5   6.9e-16   2.6e-12   46.1   0.0     6    94   113   215   109   245 0.81 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|2|0|910
+maker-NC_050202.1_RagTag-snap-gene-609.16-mRNA-1 -            910 325325               -            469   2.8e-57  194.4   0.0   2   5    0.0041        16    4.0   0.0   141   182   309   359   258   366 0.62 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|2|0|910
+maker-NC_050202.1_RagTag-snap-gene-609.16-mRNA-1 -            910 325325               -            469   2.8e-57  194.4   0.0   3   5    0.0026       9.7    4.6   0.0   183   222   379   420   369   424 0.79 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|2|0|910
+maker-NC_050202.1_RagTag-snap-gene-609.16-mRNA-1 -            910 325325               -            469   2.8e-57  194.4   0.0   4   5   8.6e-33   3.2e-29  101.8   0.0   215   413   433   689   423   702 0.74 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|2|0|910
+maker-NC_050202.1_RagTag-snap-gene-609.16-mRNA-1 -            910 325325               -            469   2.8e-57  194.4   0.0   5   5   2.7e-10     1e-06   27.7   0.0   417   454   759   796   751   800 0.83 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|2|0|910
+maker-NC_050203.1_RagTag-snap-gene-574.41-mRNA-1 -            313 325325               -            469    0.0014   17.3   0.0   1   2      0.31   1.2e+03   -2.2   0.0   147   184    20    57    12    67 0.69 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|2|0|313
+maker-NC_050203.1_RagTag-snap-gene-574.41-mRNA-1 -            313 325325               -            469    0.0014   17.3   0.0   2   2     1e-06    0.0038   15.9   0.0   149   293   106   259    86   277 0.81 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|2|0|313
+maker-NC_050203.1_RagTag-snap-gene-203.0-mRNA-1  -            460 325325               -            469    0.0077   14.9   0.2   1   3      0.04   1.5e+02    0.7   0.0   162   197   164   199   156   245 0.76 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|3|0|460
+maker-NC_050203.1_RagTag-snap-gene-203.0-mRNA-1  -            460 325325               -            469    0.0077   14.9   0.2   2   3    0.0041        15    4.0   0.1   154   204   283   334   261   350 0.70 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|3|0|460
+maker-NC_050203.1_RagTag-snap-gene-203.0-mRNA-1  -            460 325325               -            469    0.0077   14.9   0.2   3   3    0.0011       4.1    5.9   0.0   154   191   414   451   392   457 0.87 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|3|0|460
+maker-NC_050201.1_RagTag-snap-gene-169.23-mRNA-1 -            318 325325               -            469      0.01   14.5   1.6   1   3     0.025        93    1.4   0.1   141   183     4    50     1    62 0.73 protein AED:0.01 eAED:0.01 QI:0|0|0|1|0|0|2|0|318
+maker-NC_050201.1_RagTag-snap-gene-169.23-mRNA-1 -            318 325325               -            469      0.01   14.5   1.6   2   3   4.3e-05      0.16   10.5   0.1   153   221   101   172    76   178 0.76 protein AED:0.01 eAED:0.01 QI:0|0|0|1|0|0|2|0|318
+maker-NC_050201.1_RagTag-snap-gene-169.23-mRNA-1 -            318 325325               -            469      0.01   14.5   1.6   3   3      0.66   2.5e+03   -3.3   0.0   153   176   240   263   221   270 0.71 protein AED:0.01 eAED:0.01 QI:0|0|0|1|0|0|2|0|318
+maker-NC_050202.1_RagTag-snap-gene-332.20-mRNA-1 -            323 325325               -            469     0.069   11.7   0.0   1   2   9.2e-05      0.35    9.4   0.0   134   190    40    98    13   108 0.80 protein AED:0.00 eAED:0.00 QI:0|0|0|1|0|0.5|2|0|323
+maker-NC_050202.1_RagTag-snap-gene-332.20-mRNA-1 -            323 325325               -            469     0.069   11.7   0.0   2   2     0.096   3.6e+02   -0.5   0.0   244   266   281   303   278   308 0.91 protein AED:0.00 eAED:0.00 QI:0|0|0|1|0|0.5|2|0|323
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/325325at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/325325at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/325325at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:11:03 2026
+# [ok]

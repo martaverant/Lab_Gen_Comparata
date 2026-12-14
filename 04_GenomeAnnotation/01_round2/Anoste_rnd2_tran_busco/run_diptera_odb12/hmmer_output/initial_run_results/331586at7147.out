@@ -1,0 +1,29 @@
+#                                                                                                                                                      --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                                  accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                                          ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+331586at7147_30069_0:002434|augustus-NC_050203.1_RagTag-processed-gene-49.17-mRNA-1:189-7037|+ -           2283 331586               -            871         0 1193.0 166.6   1  13   1.1e-37   3.1e-34  117.2  13.9     1    89   193   300   193   320 0.84 -
+331586at7147_30069_0:002434|augustus-NC_050203.1_RagTag-processed-gene-49.17-mRNA-1:189-7037|+ -           2283 331586               -            871         0 1193.0 166.6   2  13   1.6e-14   4.3e-11   40.6  10.6    83   160   330   410   312   449 0.62 -
+331586at7147_30069_0:002434|augustus-NC_050203.1_RagTag-processed-gene-49.17-mRNA-1:189-7037|+ -           2283 331586               -            871         0 1193.0 166.6   3  13   3.7e-06      0.01   12.9   7.4    86   164   542   621   491   635 0.70 -
+331586at7147_30069_0:002434|augustus-NC_050203.1_RagTag-processed-gene-49.17-mRNA-1:189-7037|+ -           2283 331586               -            871         0 1193.0 166.6   4  13      0.13   3.6e+02   -2.1   6.5   117   192   706   781   690   791 0.69 -
+331586at7147_30069_0:002434|augustus-NC_050203.1_RagTag-processed-gene-49.17-mRNA-1:189-7037|+ -           2283 331586               -            871         0 1193.0 166.6   5  13         2   5.6e+03   -6.1   8.8   128   228   837   902   803   922 0.47 -
+331586at7147_30069_0:002434|augustus-NC_050203.1_RagTag-processed-gene-49.17-mRNA-1:189-7037|+ -           2283 331586               -            871         0 1193.0 166.6   6  13   1.1e-08   3.1e-05   21.3   4.1   196   263  1010  1081   968  1101 0.71 -
+331586at7147_30069_0:002434|augustus-NC_050203.1_RagTag-processed-gene-49.17-mRNA-1:189-7037|+ -           2283 331586               -            871         0 1193.0 166.6   7  13    0.0042        12    2.8   0.3   237   266  1114  1145  1093  1164 0.80 -
+331586at7147_30069_0:002434|augustus-NC_050203.1_RagTag-processed-gene-49.17-mRNA-1:189-7037|+ -           2283 331586               -            871         0 1193.0 166.6   8  13  3.6e-247  9.9e-244  810.3  11.7   261   694  1244  1682  1205  1690 0.89 -
+331586at7147_30069_0:002434|augustus-NC_050203.1_RagTag-processed-gene-49.17-mRNA-1:189-7037|+ -           2283 331586               -            871         0 1193.0 166.6   9  13   1.4e-23   3.9e-20   70.6   3.6   675   740  1788  1854  1779  1877 0.78 -
+331586at7147_30069_0:002434|augustus-NC_050203.1_RagTag-processed-gene-49.17-mRNA-1:189-7037|+ -           2283 331586               -            871         0 1193.0 166.6  10  13     0.062   1.7e+02   -1.0  12.8   115   167  1914  1966  1896  1988 0.50 -
+331586at7147_30069_0:002434|augustus-NC_050203.1_RagTag-processed-gene-49.17-mRNA-1:189-7037|+ -           2283 331586               -            871         0 1193.0 166.6  11  13     0.077   2.1e+02   -1.3   7.2   729   765  2011  2053  1997  2062 0.67 -
+331586at7147_30069_0:002434|augustus-NC_050203.1_RagTag-processed-gene-49.17-mRNA-1:189-7037|+ -           2283 331586               -            871         0 1193.0 166.6  12  13     0.077   2.1e+02   -1.3   0.0   747   766  2076  2095  2073  2102 0.81 -
+331586at7147_30069_0:002434|augustus-NC_050203.1_RagTag-processed-gene-49.17-mRNA-1:189-7037|+ -           2283 331586               -            871         0 1193.0 166.6  13  13   1.2e-58   3.3e-55  186.6   0.0   767   869  2145  2247  2135  2249 0.95 -
+341938at7147_30069_0:000874|maker-NC_050202.1_RagTag-snap-gene-513.26-mRNA-1:0-878|+           -            293 331586               -            871     0.064   10.3  11.3   1   1   2.9e-05     0.081   10.0  11.3    78   189   124   241    98   255 0.61 -
+297115at7147_325434_0:000c9b|snap-NC_050201.1_RagTag-processed-gene-3.7-mRNA-1:0-2333|+        -            778 331586               -            871      0.16    9.0  12.5   1   2    0.0018         5    4.0   0.3    72   141   243   313   218   335 0.75 -
+297115at7147_325434_0:000c9b|snap-NC_050201.1_RagTag-processed-gene-3.7-mRNA-1:0-2333|+        -            778 331586               -            871      0.16    9.0  12.5   2   2     8e-05      0.22    8.5   6.4   109   170   598   659   561   682 0.72 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/331586at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker2_annotation.transcripts.fasta.modified.fas
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/hmmer_output/initial_run_results/331586at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/331586at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker2_annotation.transcripts.fasta.modified.fas 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:16:50 2026
+# [ok]

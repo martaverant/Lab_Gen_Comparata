@@ -1,0 +1,15 @@
+#                                                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050202.1_RagTag-snap-gene-528.62-mRNA-1     -            945 274263               -            782         0 1254.9  21.0   1   1         0         0 1247.8  21.0     1   773     2   852     2   858 0.89 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|7|0|945
+snap-NC_050201.1_RagTag-processed-gene-168.10-mRNA-1 -            813 274263               -            782     0.016   13.6   2.5   1   1   1.9e-06     0.018   13.4   1.1   103   169   323   391   262   400 0.82 protein AED:0.14 eAED:0.14 QI:0|0|0|0.8|1|1|10|0|813
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/274263at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/274263at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/274263at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:08:30 2026
+# [ok]

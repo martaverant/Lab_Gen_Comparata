@@ -1,0 +1,20 @@
+#                                                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+snap-NC_050202.1_RagTag-processed-gene-820.13-mRNA-1 -           2796 64935                -           1534         0 2520.9  56.2   1   6     1e-33   9.4e-30  102.8   0.0     1    65   144   208   144   219 0.93 protein AED:0.00 eAED:0.27 QI:0|0|0|1|1|1|10|0|2796
+snap-NC_050202.1_RagTag-processed-gene-820.13-mRNA-1 -           2796 64935                -           1534         0 2520.9  56.2   2   6   1.5e-46   1.4e-42  145.3   0.7    69   181   276   389   267   397 0.90 protein AED:0.00 eAED:0.27 QI:0|0|0|1|1|1|10|0|2796
+snap-NC_050202.1_RagTag-processed-gene-820.13-mRNA-1 -           2796 64935                -           1534         0 2520.9  56.2   3   6   2.2e-73   2.1e-69  234.2   0.0   181   335   436   592   429   601 0.94 protein AED:0.00 eAED:0.27 QI:0|0|0|1|1|1|10|0|2796
+snap-NC_050202.1_RagTag-processed-gene-820.13-mRNA-1 -           2796 64935                -           1534         0 2520.9  56.2   4   6         0         0 1580.9   8.6   337  1243   620  1619   614  1625 0.89 protein AED:0.00 eAED:0.27 QI:0|0|0|1|1|1|10|0|2796
+snap-NC_050202.1_RagTag-processed-gene-820.13-mRNA-1 -           2796 64935                -           1534         0 2520.9  56.2   5   6  1.3e-150  1.2e-146  490.3   0.2  1242  1532  1649  1968  1638  1976 0.88 protein AED:0.00 eAED:0.27 QI:0|0|0|1|1|1|10|0|2796
+snap-NC_050202.1_RagTag-processed-gene-820.13-mRNA-1 -           2796 64935                -           1534         0 2520.9  56.2   6   6         2   1.9e+04  -24.3  26.0  1059  1141  1997  2084  1972  2101 0.57 protein AED:0.00 eAED:0.27 QI:0|0|0|1|1|1|10|0|2796
+maker-NC_050203.1_RagTag-snap-gene-655.1-mRNA-1      -            269 64935                -           1534      0.19    9.0   0.0   1   1   2.6e-05      0.24    8.7   0.0  1430  1486    46   102    39   122 0.87 protein AED:0.34 eAED:0.39 QI:0|0|0|1|0.5|0.57|7|0|269
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/64935at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/64935at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/64935at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:13:51 2026
+# [ok]

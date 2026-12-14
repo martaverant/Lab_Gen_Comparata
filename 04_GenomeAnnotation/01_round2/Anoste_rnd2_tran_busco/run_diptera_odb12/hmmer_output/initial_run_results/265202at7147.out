@@ -1,0 +1,18 @@
+#                                                                                                                                                  --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                              accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                                      ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+265202at7147_30069_0:000f51|maker-NC_050202.1_RagTag-snap-gene-328.12-mRNA-1:0-1100|+      -            367 265202               -            278  5.8e-110  365.8   6.8   1   2  1.4e-113  5.8e-110  365.8   6.8     1   252     1   254     1   277 0.92 -
+265202at7147_30069_0:000f51|maker-NC_050202.1_RagTag-snap-gene-328.12-mRNA-1:0-1100|+      -            367 265202               -            278  5.8e-110  365.8   6.8   2   2     0.097     4e+02   -1.1   0.4   226   277   314   363   290   364 0.47 -
+63716at7147_1496333_0:002420|snap-NC_050203.1_RagTag-processed-gene-656.31-mRNA-1:0-1319|+ -            440 265202               -            278     0.071   11.2   0.1   1   3    0.0047        19    3.2   0.0   116   151   118   154   114   164 0.89 -
+63716at7147_1496333_0:002420|snap-NC_050203.1_RagTag-processed-gene-656.31-mRNA-1:0-1319|+ -            440 265202               -            278     0.071   11.2   0.1   2   3     0.076   3.1e+02   -0.8   0.0   118   151   227   260   215   271 0.83 -
+63716at7147_1496333_0:002420|snap-NC_050203.1_RagTag-processed-gene-656.31-mRNA-1:0-1319|+ -            440 265202               -            278     0.071   11.2   0.1   3   3    0.0025        10    4.1   0.0   111   165   357   411   350   416 0.88 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/265202at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker2_annotation.transcripts.fasta.modified.fas
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/hmmer_output/initial_run_results/265202at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/265202at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker2_annotation.transcripts.fasta.modified.fas 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:15:57 2026
+# [ok]

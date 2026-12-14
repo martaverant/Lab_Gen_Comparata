@@ -1,0 +1,19 @@
+#                                                                                                        --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                    accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                            ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050202.1_RagTag-snap-gene-456.91-mRNA-1 -            698 311472               -            334  6.2e-145  482.7  29.0   1   4  2.9e-134  2.7e-130  434.5   1.1     5   249     3   247     1   252 0.94 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|2|0|698
+maker-NC_050202.1_RagTag-snap-gene-456.91-mRNA-1 -            698 311472               -            334  6.2e-145  482.7  29.0   2   4   8.6e-07    0.0081   15.5   7.5   250   299   416   466   384   475 0.75 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|2|0|698
+maker-NC_050202.1_RagTag-snap-gene-456.91-mRNA-1 -            698 311472               -            334  6.2e-145  482.7  29.0   3   4     1e-09   9.8e-06   25.1   1.5   269   330   475   536   464   539 0.73 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|2|0|698
+maker-NC_050202.1_RagTag-snap-gene-456.91-mRNA-1 -            698 311472               -            334  6.2e-145  482.7  29.0   4   4   1.2e-08   0.00011   21.6   0.4   203   330   567   697   555   698 0.67 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|2|0|698
+maker-NC_050202.1_RagTag-snap-gene-912.5-mRNA-1  -            494 311472               -            334   1.5e-55  188.9  12.7   1   2     0.082   7.7e+02   -0.9   0.4   269   292    16    39     2   102 0.52 protein AED:0.00 eAED:0.00 QI:0|0|0|1|0.5|0.66|3|0|494
+maker-NC_050202.1_RagTag-snap-gene-912.5-mRNA-1  -            494 311472               -            334   1.5e-55  188.9  12.7   2   2   5.8e-59   5.5e-55  187.0   6.3     3   330   114   429   112   433 0.75 protein AED:0.00 eAED:0.00 QI:0|0|0|1|0.5|0.66|3|0|494
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/311472at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/311472at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/311472at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:09:45 2026
+# [ok]

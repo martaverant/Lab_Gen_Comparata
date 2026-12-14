@@ -1,0 +1,22 @@
+#                                                                                                                                                 --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                             accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                                     ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+298064at7147_30069_0:001d23|maker-NC_050203.1_RagTag-snap-gene-454.6-mRNA-1:0-1766|+      -            589 298064               -            418  2.8e-227  753.1  21.3   1   3  4.1e-214  5.6e-211  699.5   8.3     1   363     1   386     1   409 0.88 -
+298064at7147_30069_0:001d23|maker-NC_050203.1_RagTag-snap-gene-454.6-mRNA-1:0-1766|+      -            589 298064               -            418  2.8e-227  753.1  21.3   2   3       0.9   1.2e+03   -3.4   0.1   265   293   432   460   414   479 0.71 -
+298064at7147_30069_0:001d23|maker-NC_050203.1_RagTag-snap-gene-454.6-mRNA-1:0-1766|+      -            589 298064               -            418  2.8e-227  753.1  21.3   3   3   9.6e-21   1.3e-17   62.4   1.7   343   416   498   580   485   582 0.81 -
+340913at7147_30069_0:002350|maker-NC_050203.1_RagTag-snap-gene-158.15-mRNA-1:0-7397|+     -           2466 298064               -            418   9.9e-12   43.1   0.0   1   1   1.5e-14     2e-11   42.1   0.0    74   159    27   116    23   155 0.82 -
+299296at7147_329112_0:0022c9|maker-NC_050203.1_RagTag-snap-gene-647.40-mRNA-1:132-548|+   -            139 298064               -            418   8.2e-10   36.8   0.0   1   1   6.3e-13   8.6e-10   36.7   0.0    75   206     2   136     1   139 0.78 -
+271012at7147_30069_0:0027fa|maker-NC_050203.1_RagTag-snap-gene-86.29-mRNA-1:0-1634|+      -            545 298064               -            418   3.8e-09   34.6   0.1   1   1   4.2e-12   5.8e-09   34.0   0.1    78   189   407   526   394   531 0.84 -
+168098at7147_30069_0:002681|maker-NC_050203.1_RagTag-augustus-gene-161.33-mRNA-1:0-2156|+ -            719 298064               -            418   5.1e-06   24.3   0.1   1   2   1.2e-08   1.7e-05   22.6   0.0    69   163    38   142    20   194 0.81 -
+168098at7147_30069_0:002681|maker-NC_050203.1_RagTag-augustus-gene-161.33-mRNA-1:0-2156|+ -            719 298064               -            418   5.1e-06   24.3   0.1   2   2      0.33   4.5e+02   -1.9   0.0   335   378   270   311   265   315 0.82 -
+61410at7147_30069_0:001016|maker-NC_050202.1_RagTag-augustus-gene-519.6-mRNA-1:27-3782|+  -           1252 298064               -            418   0.00092   16.8   0.8   1   1   1.3e-06    0.0018   15.9   0.8   119   202   273   357   261   366 0.85 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/298064at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker2_annotation.transcripts.fasta.modified.fas
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/hmmer_output/initial_run_results/298064at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/298064at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker2_annotation.transcripts.fasta.modified.fas 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:15:36 2026
+# [ok]

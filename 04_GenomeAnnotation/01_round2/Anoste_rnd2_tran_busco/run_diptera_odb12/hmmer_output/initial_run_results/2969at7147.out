@@ -1,0 +1,19 @@
+#                                                                                                                                              --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                          accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                                  ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+2969at7147_1496333_0:0003a7|maker-NC_050201.1_RagTag-snap-gene-50.80-mRNA-1:0-2036|+   -            679 2969                 -            663         0 1377.3   0.0   1   1         0         0 1377.1   0.0     5   663    13   679     9   679 0.98 -
+2969at7147_29031_0:00029d|maker-NC_050203.1_RagTag-snap-gene-805.0-mRNA-1:1581-3137|+  -            519 2969                 -            663   1.2e-78  263.7   0.0   1   1     1e-81   1.4e-78  263.5   0.0   155   662     2   518     1   519 0.87 -
+61797at7147_1521116_0:0009ad|maker-NC_050202.1_RagTag-snap-gene-502.12-mRNA-1:0-911|+  -            304 2969                 -            663   7.1e-55  185.1   0.0   1   1   5.9e-58   8.2e-55  184.9   0.0   363   660    18   301     2   304 0.90 -
+2969at7147_7370_0:0018a8|maker-NC_050202.1_RagTag-snap-gene-747.9-mRNA-1:87-1331|+     -            415 2969                 -            663     1e-44  151.6   0.0   1   1   8.2e-48   1.1e-44  151.4   0.0   258   651     7   409     1   415 0.79 -
+2969at7147_286459_0:001886|maker-NC_050202.1_RagTag-snap-gene-747.10-mRNA-1:255-1331|+ -            359 2969                 -            663   3.3e-43  146.6   0.0   1   1   2.6e-46   3.6e-43  146.5   0.0   305   662     2   359     1   359 0.81 -
+61797at7147_38358_0:000981|maker-NC_050202.1_RagTag-augustus-gene-502.1-mRNA-1:0-830|+ -            277 2969                 -            663   8.6e-20   69.2   0.0   1   1   7.7e-23   1.1e-19   68.9   0.0    70   220     4   155     1   175 0.89 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/2969at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker2_annotation.transcripts.fasta.modified.fas
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/hmmer_output/initial_run_results/2969at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/2969at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker2_annotation.transcripts.fasta.modified.fas 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:18:07 2026
+# [ok]

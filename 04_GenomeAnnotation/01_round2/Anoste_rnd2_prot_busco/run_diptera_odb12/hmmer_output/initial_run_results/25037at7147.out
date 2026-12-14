@@ -1,0 +1,26 @@
+#                                                                                                                       --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                   accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                           ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050203.1_RagTag-snap-gene-361.65-mRNA-1                -            142 25037                -            274   7.3e-85  285.2  11.5   1   1   4.6e-88   7.9e-85  285.1  11.5   139   274     6   142     1   142 0.93 protein AED:0.01 eAED:0.01 QI:0|0|0|1|1|1|2|0|142
+snap-NC_050202.1_RagTag-processed-gene-159.15-mRNA-1            -            436 25037                -            274      0.75    9.7  14.1   1   2    0.0002      0.34   10.8  11.8    75   172    95   185    51   215 0.37 protein AED:0.01 eAED:0.16 QI:0|0|0|0.75|1|1|4|0|436
+snap-NC_050202.1_RagTag-processed-gene-159.15-mRNA-1            -            436 25037                -            274      0.75    9.7  14.1   2   2       6.1     1e+04   -3.9   0.0   189   203   365   379   363   381 0.80 protein AED:0.01 eAED:0.16 QI:0|0|0|0.75|1|1|4|0|436
+snap_masked-NC_050202.1_RagTag-processed-gene-146.14-mRNA-1     -            227 25037                -            274       1.5    8.7  13.9   1   1    0.0011         2    8.3  13.9    37   135     5   108     1   117 0.65 protein AED:1.00 eAED:1.00 QI:0|0|0|0|1|1|4|0|227
+maker-NC_050202.1_RagTag-snap-gene-340.6-mRNA-1                 -            160 25037                -            274         2    8.3  28.2   1   1    0.0014       2.4    8.0  28.2    34   149    30   132     7   151 0.33 protein AED:0.45 eAED:0.45 QI:0|0|0|1|1|1|2|0|160
+snap-NC_050202.1_RagTag-processed-gene-40.11-mRNA-1             -           1466 25037                -            274       2.9    7.8   7.6   1   1    0.0028       4.8    7.1   7.6    42   171   481   602   446   606 0.44 protein AED:0.00 eAED:0.02 QI:0|0|0|1|1|1|7|0|1466
+snap-NC_050202.1_RagTag-processed-gene-733.4-mRNA-1             -            246 25037                -            274       2.9    7.8   5.9   1   1    0.0022       3.8    7.4   5.9    58   140    79   155    43   171 0.40 protein AED:0.37 eAED:0.37 QI:0|0|0|0.5|1|1|2|0|246
+snap-NC_050202.1_RagTag-processed-gene-807.53-mRNA-1            -            447 25037                -            274       3.4    7.6  18.8   1   2   0.00074       1.3    9.0  13.1    61   138   185   262   134   274 0.40 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|4|0|447
+snap-NC_050202.1_RagTag-processed-gene-807.53-mRNA-1            -            447 25037                -            274       3.4    7.6  18.8   2   2      0.16   2.7e+02    1.3   0.3    63   110   368   395   349   437 0.37 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|4|0|447
+snap_masked-NC_050203.1_RagTag-processed-gene-70.51-mRNA-1      -            131 25037                -            274       5.6    6.9   7.8   1   1    0.0038       6.6    6.6   7.8    54   140    30   106     9   119 0.38 protein AED:1.00 eAED:1.00 QI:0|0|0|0|1|1|3|0|131
+snap_masked-NC_050201.1_RagTag-processed-gene-58.66-mRNA-1      -            247 25037                -            274       5.6    6.8  15.9   1   1    0.0039       6.7    6.6  15.9    47   105     9    66     1   112 0.39 protein AED:1.00 eAED:1.00 QI:0|0|0|0|1|1|4|0|247
+augustus_masked-NC_050203.1_RagTag-processed-gene-629.11-mRNA-1 -            223 25037                -            274       7.7    6.4   5.3   1   1    0.0056       9.5    6.1   5.3    28   140    48   120    27   180 0.40 protein AED:1.00 eAED:1.00 QI:0|0|0|0|1|1|2|0|223
+augustus-NC_050202.1_RagTag-processed-gene-228.1-mRNA-1         -            303 25037                -            274       8.4    6.3  10.9   1   1    0.0068        12    5.8  10.9    72   161    55   142    36   194 0.43 protein AED:0.00 eAED:0.18 QI:0|0|0|1|1|1|4|0|303
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/25037at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/25037at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/25037at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:08:25 2026
+# [ok]

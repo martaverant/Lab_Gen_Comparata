@@ -1,0 +1,24 @@
+#                                                                                                        --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                    accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                            ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050203.1_RagTag-snap-gene-608.35-mRNA-1 -            686 199581               -            533  1.1e-195  651.2  27.9   1   3   1.1e-54   5.2e-51  173.7   5.2     1   163    33   215    33   217 0.88 protein AED:0.00 eAED:0.00 QI:0|0|0|1|0.66|0.75|4|0|686
+maker-NC_050203.1_RagTag-snap-gene-608.35-mRNA-1 -            686 199581               -            533  1.1e-195  651.2  27.9   2   3   3.2e-21   1.5e-17   63.2   0.0   155   206   231   282   227   289 0.91 protein AED:0.00 eAED:0.00 QI:0|0|0|1|0.66|0.75|4|0|686
+maker-NC_050203.1_RagTag-snap-gene-608.35-mRNA-1 -            686 199581               -            533  1.1e-195  651.2  27.9   3   3  2.9e-128  1.4e-124  416.5  13.7   206   532   308   681   301   682 0.85 protein AED:0.00 eAED:0.00 QI:0|0|0|1|0.66|0.75|4|0|686
+maker-NC_050202.1_RagTag-snap-gene-494.15-mRNA-1 -            853 199581               -            533   4.3e-33  114.5   5.2   1   2     8e-35   3.7e-31  108.1   2.9    10   484   238   743   229   758 0.74 protein AED:0.00 eAED:0.07 QI:0|0|0|1|1|1|3|0|853
+maker-NC_050202.1_RagTag-snap-gene-494.15-mRNA-1 -            853 199581               -            533   4.3e-33  114.5   5.2   2   2   0.00042         2    6.8   0.0   483   531   782   829   768   831 0.77 protein AED:0.00 eAED:0.07 QI:0|0|0|1|1|1|3|0|853
+maker-NC_050203.1_RagTag-snap-gene-209.67-mRNA-1 -            901 199581               -            533   2.2e-28   99.0  19.7   1   3   2.1e-23   9.9e-20   70.4   0.2    23   293   302   592   281   629 0.79 protein AED:0.01 eAED:0.01 QI:0|0|0|1|1|1|7|0|901
+maker-NC_050203.1_RagTag-snap-gene-209.67-mRNA-1 -            901 199581               -            533   2.2e-28   99.0  19.7   2   3   9.7e-11   4.6e-07   28.6  10.1   317   447   647   784   618   816 0.81 protein AED:0.01 eAED:0.01 QI:0|0|0|1|1|1|7|0|901
+maker-NC_050203.1_RagTag-snap-gene-209.67-mRNA-1 -            901 199581               -            533   2.2e-28   99.0  19.7   3   3    0.0012       5.6    5.3   0.1   478   532   842   899   832   900 0.77 protein AED:0.01 eAED:0.01 QI:0|0|0|1|1|1|7|0|901
+maker-NC_050202.1_RagTag-snap-gene-164.10-mRNA-1 -           1573 199581               -            533   3.5e-15   55.4  19.0   1   3   0.00027       1.3    7.4   0.1    30   199   392   562   366   566 0.70 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|4|0|1573
+maker-NC_050202.1_RagTag-snap-gene-164.10-mRNA-1 -           1573 199581               -            533   3.5e-15   55.4  19.0   2   3      0.14   6.5e+02   -1.6   0.6   471   513   631   673   623   681 0.86 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|4|0|1573
+maker-NC_050202.1_RagTag-snap-gene-164.10-mRNA-1 -           1573 199581               -            533   3.5e-15   55.4  19.0   3   3   1.9e-18   8.8e-15   54.1   8.5   247   475  1239  1488  1221  1504 0.70 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|4|0|1573
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/199581at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/199581at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/199581at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:05:12 2026
+# [ok]

@@ -1,0 +1,20 @@
+#                                                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050202.1_RagTag-snap-gene-336.88-mRNA-1     -            684 72669                -            509  2.5e-281  933.8  14.8   1   1  4.6e-283  1.7e-279  927.7  14.8     3   499    25   560    23   566 0.91 protein AED:0.01 eAED:0.01 QI:0|0|0|1|1|1|6|0|684
+maker-NC_050203.1_RagTag-snap-gene-529.20-mRNA-1     -            473 72669                -            509   2.6e-25   89.2  25.5   1   2   1.1e-12   4.3e-09   35.7  11.4    19   229    59   277    45   299 0.73 protein AED:0.00 eAED:0.22 QI:0|0|0|1|1|1|3|0|473
+maker-NC_050203.1_RagTag-snap-gene-529.20-mRNA-1     -            473 72669                -            509   2.6e-25   89.2  25.5   2   2   3.1e-20   1.2e-16   60.7   5.3   314   479   294   471   276   473 0.84 protein AED:0.00 eAED:0.22 QI:0|0|0|1|1|1|3|0|473
+maker-NC_050202.1_RagTag-augustus-gene-502.3-mRNA-1  -            502 72669                -            509   1.7e-22   79.9  26.1   1   2   1.4e-19   5.3e-16   58.5  12.9    11   220    76   296    67   310 0.78 protein AED:0.27 eAED:0.28 QI:0|0|0|1|1|1|7|0|502
+maker-NC_050202.1_RagTag-augustus-gene-502.3-mRNA-1  -            502 72669                -            509   1.7e-22   79.9  26.1   2   2   2.6e-10   9.7e-07   27.9   4.9   318   478   319   491   298   498 0.82 protein AED:0.27 eAED:0.28 QI:0|0|0|1|1|1|7|0|502
+maker-NC_050202.1_RagTag-augustus-gene-665.43-mRNA-1 -            274 72669                -            509     0.026   13.3   2.3   1   1     1e-05     0.038   12.8   2.3    17   109    76   169    68   172 0.86 protein AED:0.06 eAED:0.07 QI:0|0|0|1|0.6|0.83|6|0|274
+maker-NC_050202.1_RagTag-snap-gene-118.11-mRNA-1     -            162 72669                -            509     0.061   12.1   0.0   1   1     2e-05     0.075   11.8   0.0   263   326    63   125    49   131 0.90 protein AED:0.02 eAED:0.02 QI:0|0|0|1|1|1|2|0|162
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/72669at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/72669at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/72669at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:15:18 2026
+# [ok]

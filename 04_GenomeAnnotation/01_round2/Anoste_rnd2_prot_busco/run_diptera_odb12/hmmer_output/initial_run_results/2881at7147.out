@@ -1,0 +1,20 @@
+#                                                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050203.1_RagTag-snap-gene-11.10-mRNA-1      -            180 2881                 -            172   4.9e-58  195.9   5.4   1   1   1.7e-61   5.3e-58  195.8   5.4     6   172    12   180     1   180 0.89 protein AED:0.01 eAED:0.33 QI:0|0|0|1|1|1|3|0|180
+maker-NC_050203.1_RagTag-snap-gene-763.64-mRNA-1     -            177 2881                 -            172   8.3e-48  162.6   1.0   1   1     3e-51   9.3e-48  162.4   1.0     1   172     1   177     1   177 0.92 protein AED:0.00 eAED:0.05 QI:0|0|0|1|1|1|2|0|177
+maker-NC_050203.1_RagTag-augustus-gene-282.10-mRNA-1 -            207 2881                 -            172   2.3e-19   70.0   0.2   1   1   1.3e-22   4.2e-19   69.2   0.2    65   170   104   205    91   207 0.88 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|5|0|207
+maker-NC_050203.1_RagTag-snap-gene-281.24-mRNA-1     -            219 2881                 -            172   1.4e-17   64.2   0.0   1   1   6.5e-21     2e-17   63.7   0.0    65   171   115   218   109   219 0.85 protein AED:0.01 eAED:0.27 QI:0|0|0|0.66|1|1|3|0|219
+snap-NC_050202.1_RagTag-processed-gene-415.65-mRNA-1 -            124 2881                 -            172   1.8e-07   31.3   0.4   1   1   4.1e-10   1.3e-06   28.5   0.4    62   167    25   119    18   123 0.89 protein AED:0.38 eAED:0.77 QI:0|0|0|1|1|1|2|0|124
+maker-NC_050202.1_RagTag-snap-gene-695.37-mRNA-1     -            319 2881                 -            172     0.012   15.6   0.8   1   2   3.9e-06     0.012   15.6   0.8    85   140    93   148    80   154 0.88 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|2|0|319
+maker-NC_050202.1_RagTag-snap-gene-695.37-mRNA-1     -            319 2881                 -            172     0.012   15.6   0.8   2   2       1.5   4.8e+03   -2.6   0.2    34    40   186   192   158   215 0.49 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|2|0|319
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/2881at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/2881at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/2881at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:08:12 2026
+# [ok]

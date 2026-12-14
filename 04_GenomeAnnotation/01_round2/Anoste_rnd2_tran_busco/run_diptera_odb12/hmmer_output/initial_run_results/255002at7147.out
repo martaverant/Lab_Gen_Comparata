@@ -1,0 +1,22 @@
+#                                                                                                                                               --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                                                           accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                                                   ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+255002at7147_30069_0:000b9e|maker-NC_050202.1_RagTag-snap-gene-563.62-mRNA-1:0-6710|+   -           2237 255002               -           1833         0 2851.3  11.3   1   5         0         0 1139.8   1.0     1   664     1   718     1   726 0.89 -
+255002at7147_30069_0:000b9e|maker-NC_050202.1_RagTag-snap-gene-563.62-mRNA-1:0-6710|+   -           2237 255002               -           1833         0 2851.3  11.3   2   5   1.3e-07   0.00027   16.8   0.7   638   721   771   855   755   875 0.68 -
+255002at7147_30069_0:000b9e|maker-NC_050202.1_RagTag-snap-gene-563.62-mRNA-1:0-6710|+   -           2237 255002               -           1833         0 2851.3  11.3   3   5         0         0 1065.1   0.0   730  1484   928  1762   890  1775 0.84 -
+255002at7147_30069_0:000b9e|maker-NC_050202.1_RagTag-snap-gene-563.62-mRNA-1:0-6710|+   -           2237 255002               -           1833         0 2851.3  11.3   4   5  1.3e-190  2.8e-187  623.6   0.0  1484  1768  1808  2092  1789  2158 0.93 -
+255002at7147_30069_0:000b9e|maker-NC_050202.1_RagTag-snap-gene-563.62-mRNA-1:0-6710|+   -           2237 255002               -           1833         0 2851.3  11.3   5   5     0.033        69   -1.1   0.0  1815  1833  2219  2237  2212  2237 0.86 -
+45005at7147_30069_0:002dc9|maker-NC_050203.1_RagTag-snap-gene-730.51-mRNA-1:12-2549|+   -            846 255002               -           1833   8.9e-23   78.1   0.0   1   1   6.3e-26   1.3e-22   77.6   0.0  1547  1748   272   482   264   490 0.87 -
+303297at7147_30069_0:0011e1|maker-NC_050202.1_RagTag-augustus-gene-71.1-mRNA-1:0-6770|+ -           2257 255002               -           1833   1.2e-17   61.1   0.0   1   2       1.8   3.7e+03   -6.8   6.8   611   664   946  1002   936  1028 0.41 -
+303297at7147_30069_0:0011e1|maker-NC_050202.1_RagTag-augustus-gene-71.1-mRNA-1:0-6770|+ -           2257 255002               -           1833   1.2e-17   61.1   0.0   2   2   5.7e-21   1.2e-17   61.1   0.0  1545  1750  1992  2208  1980  2248 0.81 -
+45005at7147_343691_0:000245|maker-NC_050202.1_RagTag-snap-gene-663.27-mRNA-1:6-1349|+   -            448 255002               -           1833   3.7e-15   52.9   0.0   1   1   2.3e-18   4.7e-15   52.5   0.0  1534  1724   228   429   225   447 0.76 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/255002at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker2_annotation.transcripts.fasta.modified.fas
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/hmmer_output/initial_run_results/255002at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/255002at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/initial_results/maker2_annotation.transcripts.fasta.modified.fas 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:14:57 2026
+# [ok]

@@ -1,0 +1,1204 @@
+# hmmsearch :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query HMM file:                  /usr/local/share/busco_databases/diptera_odb12/hmms/35253at7147.hmm
+# target sequence database:        /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/metaeuk_output/rerun_results/maker2_annotation.transcripts.fasta.modified.fas
+# per-dom hits tabular output:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_tran_busco/run_diptera_odb12/hmmer_output/rerun_results/35253at7147.out
+# number of worker threads:        1
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       35253  [M=399]
+Scores for complete sequences (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Sequence                                                                                               Description
+    ------- ------ -----    ------- ------ -----   ---- --  --------                                                                                               -----------
+   7.6e-153  505.7   0.0   8.6e-153  505.5   0.0    1.0  1  35253at7147_30069_0:001fc0|maker-NC_050203.1_RagTag-augustus-gene-708.24-mRNA-1:0-914|+                 
+    3.2e-63  210.5   0.0    3.6e-63  210.4   0.0    1.0  1  35253at7147_29031_0:002110|maker-NC_050203.1_RagTag-snap-gene-91.8-mRNA-1:123-953|+                     
+    3.3e-57  190.7   0.0    3.7e-57  190.6   0.0    1.0  1  35253at7147_190385_0:0042ab|maker-NC_050203.1_RagTag-snap-gene-14.97-mRNA-1:105-938|+                   
+    2.9e-56  187.6   0.0    3.3e-56  187.5   0.0    1.0  1  35253at7147_190385_0:0042ab|snap-NC_050203.1_RagTag-processed-gene-3.64-mRNA-1:534-1361|+               
+    4.1e-53  177.3   0.0    4.7e-53  177.1   0.0    1.0  1  35253at7147_190385_0:0042ab|maker-NC_050202.1_RagTag-snap-gene-142.29-mRNA-1:123-956|+                  
+      1e-46  156.2   0.0    1.2e-46  156.0   0.0    1.0  1  35253at7147_53552_0:001a07|snap-NC_050203.1_RagTag-processed-gene-158.41-mRNA-1:435-1217|+              
+    3.2e-42  141.4   0.0    3.6e-42  141.2   0.0    1.0  1  35253at7147_53552_0:001a07|maker-NC_050203.1_RagTag-snap-gene-158.26-mRNA-1:552-1415|+                  
+      9e-41  136.6   0.0      1e-40  136.4   0.0    1.0  1  35253at7147_7160_0:003333|maker-NC_050202.1_RagTag-snap-gene-334.1-mRNA-1:42-809|+                      
+      6e-36  120.7   0.0    7.4e-36  120.4   0.0    1.0  1  35253at7147_29031_0:002110|maker-NC_050201.1_RagTag-snap-gene-162.0-mRNA-1:0-1004|+                     
+    1.6e-34  116.0   0.0    1.9e-34  115.8   0.0    1.2  1  35253at7147_286459_0:000066|augustus_masked-NC_050202.1_RagTag-processed-gene-599.31-mRNA-1:108-1016|+  
+    6.2e-16   54.8   0.0      8e-16   54.5   0.0    1.1  1  222783at7147_329112_0:0029f2|maker-NC_050203.1_RagTag-snap-gene-825.32-mRNA-1:66-881|+                  
+    4.8e-15   51.9   0.1    6.6e-15   51.5   0.1    1.1  1  222783at7147_174621_0:00311e|maker-NC_050201.1_RagTag-augustus-gene-35.5-mRNA-1:141-980|+               
+    1.8e-14   50.0   0.0      2e-14   49.8   0.0    1.1  1  222783at7147_286459_0:000c2d|maker-NC_050203.1_RagTag-snap-gene-215.59-mRNA-1:129-704|+                 
+    2.1e-13   46.5   0.0    2.8e-13   46.1   0.0    1.1  1  222783at7147_43151_0:000714|augustus_masked-NC_050203.1_RagTag-processed-gene-279.12-mRNA-1:51-911|+    
+    5.1e-13   45.2   0.0    6.5e-13   44.9   0.0    1.1  1  222783at7147_7396_0:001ab7|maker-NC_050202.1_RagTag-augustus-gene-738.24-mRNA-1:693-1385|+              
+    5.2e-12   41.9   0.0    6.8e-12   41.5   0.0    1.2  1  222783at7147_265458_0:001577|maker-NC_050203.1_RagTag-snap-gene-848.52-mRNA-1:135-938|+                 
+      1e-11   40.9   0.0    1.3e-11   40.6   0.0    1.1  1  222783at7147_30069_0:001f3e|snap_masked-NC_050203.1_RagTag-processed-gene-441.35-mRNA-1:0-689|+         
+    1.7e-11   40.2   0.1    2.4e-11   39.7   0.1    1.1  1  222783at7147_139045_0:000463|maker-NC_050201.1_RagTag-snap-gene-35.21-mRNA-1:21-845|+                   
+    9.6e-11   37.7   0.0    3.4e-10   35.9   0.0    1.7  2  222783at7147_29031_0:0029c1|maker-NC_050203.1_RagTag-snap-gene-643.79-mRNA-1:9-602|+                    
+    1.5e-10   37.1   0.0    2.2e-10   36.5   0.0    1.1  1  222783at7147_174621_0:00311e|maker-NC_050203.1_RagTag-snap-gene-279.0-mRNA-1:111-1082|+                 
+    2.8e-10   36.2   0.1    5.8e-10   35.2   0.1    1.4  2  222783at7147_265458_0:001577|maker-NC_050202.1_RagTag-snap-gene-555.57-mRNA-1:3-722|+                   
+    5.1e-10   35.3   0.1    2.5e-09   33.1   0.0    1.8  2  35253at7147_53552_0:001509|maker-NC_050202.1_RagTag-snap-gene-820.55-mRNA-1:3-734|+                     
+    1.6e-09   33.7   0.4    4.9e-09   32.1   0.4    1.6  1  35253at7147_38358_0:0017fc|maker-NC_050202.1_RagTag-snap-gene-422.3-mRNA-1:138-812|+                    
+    1.9e-09   33.5   0.0    2.2e-09   33.2   0.0    1.1  1  222783at7147_2530218_0:00132c|maker-NC_050203.1_RagTag-snap-gene-640.3-mRNA-1:12-713|+                  
+    6.5e-09   31.7   0.1    7.4e-09   31.5   0.1    1.1  1  222783at7147_13632_0:0027b7|maker-NC_050202.1_RagTag-snap-gene-305.11-mRNA-1:90-692|+                   
+    7.2e-09   31.6   0.1    1.1e-08   31.0   0.1    1.3  1  222783at7147_263140_0:000808|maker-NC_050203.1_RagTag-snap-gene-201.11-mRNA-1:3-665|+                   
+    6.8e-08   28.4   0.1    8.8e-08   28.0   0.1    1.1  1  222783at7147_139045_0:000463|maker-NC_050202.1_RagTag-snap-gene-816.78-mRNA-1:138-926|+                 
+      1e-07   27.8   0.0    1.2e-07   27.6   0.0    1.0  1  222783at7147_139047_0:00145d|maker-NC_050203.1_RagTag-snap-gene-677.4-mRNA-1:30-668|+                   
+    1.1e-07   27.6   0.2    1.5e-07   27.2   0.2    1.2  1  222783at7147_42026_0:001c50|augustus_masked-NC_050203.1_RagTag-processed-gene-219.47-mRNA-1:21-674|+    
+    1.3e-07   27.4   0.4    1.8e-07   27.0   0.4    1.1  1  222783at7147_343691_0:000716|maker-NC_050203.1_RagTag-snap-gene-201.10-mRNA-1:21-716|+                  
+    3.7e-06   22.6   0.0      8e-06   21.5   0.0    1.5  2  222783at7147_174621_0:00311e|maker-NC_050203.1_RagTag-snap-gene-876.21-mRNA-1:135-791|+                 
+    1.2e-05   21.0   0.3    2.3e-05   20.0   0.0    1.5  2  343418at7147_2498891_0:002f79|augustus_masked-NC_050203.1_RagTag-processed-gene-81.7-mRNA-1:39-812|+    
+    1.3e-05   20.9   0.1    5.1e-05   18.9   0.1    1.9  1  222783at7147_29031_0:0029c1|maker-NC_050203.1_RagTag-snap-gene-876.23-mRNA-1:117-707|+                  
+    3.6e-05   19.4   0.3    4.2e-05   19.2   0.3    1.1  1  222783at7147_265458_0:001577|maker-NC_050202.1_RagTag-snap-gene-373.81-mRNA-1:99-821|+                  
+    0.00014   17.4   0.0    0.00081   14.9   0.0    1.9  1  222783at7147_343691_0:000716|augustus_masked-NC_050202.1_RagTag-processed-gene-638.24-mRNA-1:3-701|+    
+  ------ inclusion threshold ------
+      0.018   10.5   0.0       0.03    9.8   0.0    1.3  1  343418at7147_30069_0:002fad|augustus_masked-NC_050203.1_RagTag-processed-gene-81.6-mRNA-1:0-839|+       
+
+
+Domain annotation for each sequence (and alignments):
+>> 35253at7147_30069_0:001fc0|maker-NC_050203.1_RagTag-augustus-gene-708.24-mRNA-1:0-914|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  505.5   0.0  1.7e-154  8.6e-153       1     298 [.       5     305 .]       5     305 .] 0.98
+
+  Alignments for each domain:
+  == domain 1  score: 505.5 bits;  conditional E-value: 1.7e-154
+                                                                                    35253   1 lpdsdsedelppgweeratddglvlyvnkqtkttqwthPr 40 
+                                                                                              +p+sdsedelpp+weerat+dg+v+yvn+q+k+tqw hPr
+  35253at7147_30069_0:001fc0|maker-NC_050203.1_RagTag-augustus-gene-708.24-mRNA-1:0-914|+   5 MPESDSEDELPPAWEERATSDGFVYYVNHQSKSTQWRHPR 44 
+                                                                                              79************************************** PP
+
+                                                                                    35253  41 tgkskrvsgelPigwekkld.etkkviflnkktkqktyid 79 
+                                                                                              tgk+krvsgelP+gw+++++ et+kvif+++kt++k+y+d
+  35253at7147_30069_0:001fc0|maker-NC_050203.1_RagTag-augustus-gene-708.24-mRNA-1:0-914|+  45 TGKMKRVSGELPLGWTRHVEeETGKVIFVEEKTQRKSYTD 84 
+                                                                                              ******************972689**************** PP
+
+                                                                                    35253  80 Prlafaveeap.liaevrqrfdssttalqvlhgkdlsgkl 118
+                                                                                              Prlafa+ee p ++ e+rqrfds+t+alqvlhg+dl+g +
+  35253at7147_30069_0:001fc0|maker-NC_050203.1_RagTag-augustus-gene-708.24-mRNA-1:0-914|+  85 PRLAFAIEEVPeQVGELRQRFDSGTNALQVLHGRDLNGMV 124
+                                                                                              *********87479************************** PP
+
+                                                                                    35253 119 avitGanvGiGfetarslalhgcevilacrnrksteeaie 158
+                                                                                              a+itGan+GiGfetarslalhgc v++acr++k+t  aie
+  35253at7147_30069_0:001fc0|maker-NC_050203.1_RagTag-augustus-gene-708.24-mRNA-1:0-914|+ 125 ALITGANTGIGFETARSLALHGCSVVFACRDEKATMVAIE 164
+                                                                                              **************************************** PP
+
+                                                                                    35253 159 kiakeke.arkrlrfleldlaslksvkkfveevkksvkhi 197
+                                                                                              +i +eke a++r++f++ldlasl+s+k+++eevkk+ khi
+  35253at7147_30069_0:001fc0|maker-NC_050203.1_RagTag-augustus-gene-708.24-mRNA-1:0-914|+ 165 RIRSEKEaAGQRCSFVSLDLASLRSTKRAAEEVKKRHKHI 204
+                                                                                              *****972579***************************** PP
+
+                                                                                    35253 198 dylilnagvfalpytltedglettfqvshlshfyltlele 237
+                                                                                              ++lilnagvfalp+++tedg+e+tfqv+hl+hfylt+ l+
+  35253at7147_30069_0:001fc0|maker-NC_050203.1_RagTag-augustus-gene-708.24-mRNA-1:0-914|+ 205 NMLILNAGVFALPHSVTEDGFERTFQVNHLAHFYLTNLLS 244
+                                                                                              **************************************** PP
+
+                                                                                    35253 238 slldhksrivvvsseshrfanlpadnlteqklsppaekyw 277
+                                                                                              +l+dh++rivvvsseshr+++lpa  l+e++l+pp++k+w
+  35253at7147_30069_0:001fc0|maker-NC_050203.1_RagTag-augustus-gene-708.24-mRNA-1:0-914|+ 245 ELYDHTTRIVVVSSESHRMSTLPAGGLSESDLCPPQHKFW 284
+                                                                                              **************************************** PP
+
+                                                                                    35253 278 smmaynnaklcnvlfaaelak 298
+                                                                                              sm+aynn+klcnvlfa+elak
+  35253at7147_30069_0:001fc0|maker-NC_050203.1_RagTag-augustus-gene-708.24-mRNA-1:0-914|+ 285 SMIAYNNSKLCNVLFAMELAK 305
+                                                                                              *******************97 PP
+
+>> 35253at7147_29031_0:002110|maker-NC_050203.1_RagTag-snap-gene-91.8-mRNA-1:123-953|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  210.4   0.0   7.2e-65   3.6e-63     116     392 ..       1     277 []       1     277 [] 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 210.4 bits;  conditional E-value: 7.2e-65
+                                                                                35253 116 gklavitGanvGiGfetarslalhgcevilacrnrkstee 155
+                                                                                          gk+++itGan+GiG eta+ la  g++v +acr+ k++ee
+  35253at7147_29031_0:002110|maker-NC_050203.1_RagTag-snap-gene-91.8-mRNA-1:123-953|+   1 GKVVIITGANTGIGKETAHYLARRGAHVYMACRDMKKCEE 40 
+                                                                                          79************************************** PP
+
+                                                                                35253 156 aiekiakekearkrlrfleldlaslksvkkfveevkksvk 195
+                                                                                          a e+i+ + + +  +   e+dlas++s+++fv++ k++ +
+  35253at7147_29031_0:002110|maker-NC_050203.1_RagTag-snap-gene-91.8-mRNA-1:123-953|+  41 AREEIVLDTR-NPLVYCRECDLASMQSIRQFVKQFKSEQQ 79 
+                                                                                          *****99865.44566779********************* PP
+
+                                                                                35253 196 hidylilnagvfalpytltedglettfqvshlshfyltle 235
+                                                                                          ++d+li nagv+  p tlt++g+e ++ v+h+ hf lt+ 
+  35253at7147_29031_0:002110|maker-NC_050203.1_RagTag-snap-gene-91.8-mRNA-1:123-953|+  80 RLDILINNAGVMRCPRTLTKEGIELQLGVNHMGHFLLTNL 119
+                                                                                          ***************************************9 PP
+
+                                                                                35253 236 leslld..hksrivvvsseshrfanlpadnlteqklsppa 273
+                                                                                          l ++l+    srivvvss +h   ++  d+l+++      
+  35253at7147_29031_0:002110|maker-NC_050203.1_RagTag-snap-gene-91.8-mRNA-1:123-953|+ 120 LLDTLKlsAPSRIVVVSSLAHTRGQIALDDLNST------ 153
+                                                                                          98877611579******************99865...... PP
+
+                                                                                35253 274 ekywsmmaynnaklcnvlfaaelakrwkergisvfslhPG 313
+                                                                                          + y    ay+++kl nvlf++ela+r++  g++v +lhPG
+  35253at7147_29031_0:002110|maker-NC_050203.1_RagTag-snap-gene-91.8-mRNA-1:123-953|+ 154 KSYDEAKAYEQSKLANVLFTRELARRLEGTGVTVNALHPG 193
+                                                                                          789999*********************************9 PP
+
+                                                                                35253 314 nlvstklsrnwWfyrllfa......lvrPftkslqqaaat 347
+                                                                                           +v t+l r+  ++   f+      +v Pf ks   +a t
+  35253at7147_29031_0:002110|maker-NC_050203.1_RagTag-snap-gene-91.8-mRNA-1:123-953|+ 194 -IVDTELMRHMGIFNSWFSglfvrpFVWPFLKSPLYGAQT 232
+                                                                                          .89*****97655554443221113677889********* PP
+
+                                                                                35253 348 tiycataneltgltglyfnncyfcepsklsqneklqeqlw 387
+                                                                                          t+y+a   +l  ++g+yf +c   e +++++++++++ lw
+  35253at7147_29031_0:002110|maker-NC_050203.1_RagTag-snap-gene-91.8-mRNA-1:123-953|+ 233 TVYAALDPDLEKVSGQYFSDCAPKEVAEQAKDDRVAKWLW 272
+                                                                                          **************************************** PP
+
+                                                                                35253 388 elsee 392
+                                                                                          ++se+
+  35253at7147_29031_0:002110|maker-NC_050203.1_RagTag-snap-gene-91.8-mRNA-1:123-953|+ 273 AVSEK 277
+                                                                                          ***96 PP
+
+>> 35253at7147_190385_0:0042ab|maker-NC_050203.1_RagTag-snap-gene-14.97-mRNA-1:105-938|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  190.6   0.0   7.3e-59   3.7e-57     116     393 ..       1     278 []       1     278 [] 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 190.6 bits;  conditional E-value: 7.3e-59
+                                                                                  35253 116 gklavitGanvGiGfetarslalhgcevilacrnrkstee 155
+                                                                                            gk+ +itGan+GiG etar l   g +v +acr+ + ++e
+  35253at7147_190385_0:0042ab|maker-NC_050203.1_RagTag-snap-gene-14.97-mRNA-1:105-938|+   1 GKVILITGANTGIGKETARELLKRGGKVYIACRSLERANE 40 
+                                                                                            799************************************* PP
+
+                                                                                  35253 156 aiekiakekearkrlrfleldlaslksvkkfveevkksvk 195
+                                                                                            a + i+++      ++  +ldl+s+ s++kf++   k+ +
+  35253at7147_190385_0:0042ab|maker-NC_050203.1_RagTag-snap-gene-14.97-mRNA-1:105-938|+  41 ARSDIIAQTG-LGDIHVRQLDLSSMDSIRKFATGFLKEEQ 79 
+                                                                                            *****98765.55799************************ PP
+
+                                                                                  35253 196 hidylilnagvfalpytltedglettfqvshlshfyltle 235
+                                                                                            ++d+li nagv+a p +lt+dg+e+++ v+hl hf lt+ 
+  35253at7147_190385_0:0042ab|maker-NC_050203.1_RagTag-snap-gene-14.97-mRNA-1:105-938|+  80 RLDLLINNAGVMACPKALTKDGFEQQLGVNHLGHFLLTNL 119
+                                                                                            **************************************99 PP
+
+                                                                                  35253 236 leslldhk..srivvvsseshrfanlpadnlteqklsppa 273
+                                                                                            l + l+++  sri+ +ss +h++ +++ ++l+++      
+  35253at7147_190385_0:0042ab|maker-NC_050203.1_RagTag-snap-gene-14.97-mRNA-1:105-938|+ 120 LLDRLKESapSRIINLSSLAHKYGKINRKDLNSE------ 153
+                                                                                            98887764349******************99876...... PP
+
+                                                                                  35253 274 ekywsmmaynnaklcnvlfaaelakrwkergisvfslhPG 313
+                                                                                            + y  ++ay ++kl nv+f++elakr++  g++ +++hPG
+  35253at7147_190385_0:0042ab|maker-NC_050203.1_RagTag-snap-gene-14.97-mRNA-1:105-938|+ 154 HSYNQVTAYCQSKLANVMFTRELAKRLQGTGVTAYAVHPG 193
+                                                                                            68************************************** PP
+
+                                                                                  35253 314 nlvstklsrnwWfyrllf..alvrPft....kslqqaaat 347
+                                                                                              v t+l r+     +lf   lv+P+     k+   +a t
+  35253at7147_190385_0:0042ab|maker-NC_050203.1_RagTag-snap-gene-14.97-mRNA-1:105-938|+ 194 T-VDTDLPRHMGSLFFLFdhKLVKPLLrvafKTPLSGAQT 232
+                                                                                            6.89*****98766666633688887521225556789** PP
+
+                                                                                  35253 348 tiycataneltgltglyfnncyfcepsklsqneklqeqlw 387
+                                                                                            t+y+a  ++l+  +g y+ +c   + sk ++n++++  lw
+  35253at7147_190385_0:0042ab|maker-NC_050203.1_RagTag-snap-gene-14.97-mRNA-1:105-938|+ 233 TLYTALDEDLAEESGKYYADCREQKLSKYARNDEVAAWLW 272
+                                                                                            **************************************** PP
+
+                                                                                  35253 388 elseel 393
+                                                                                            e s ++
+  35253at7147_190385_0:0042ab|maker-NC_050203.1_RagTag-snap-gene-14.97-mRNA-1:105-938|+ 273 EESARM 278
+                                                                                            *99876 PP
+
+>> 35253at7147_190385_0:0042ab|snap-NC_050203.1_RagTag-processed-gene-3.64-mRNA-1:534-1361|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  187.5   0.0   6.6e-58   3.3e-56     114     393 ..       1     276 []       1     276 [] 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 187.5 bits;  conditional E-value: 6.6e-58
+                                                                                      35253 114 lsgklavitGanvGiGfetarslalhgcevilacrnrkst 153
+                                                                                                l++k+++itGan+GiG e+a   a  g+ v + cr+    
+  35253at7147_190385_0:0042ab|snap-NC_050203.1_RagTag-processed-gene-3.64-mRNA-1:534-1361|+   1 LDAKVVIITGANAGIGKEAAIECAKRGARVYMGCRDPGRM 40 
+                                                                                                6789************************************ PP
+
+                                                                                      35253 154 eeaiekiakekearkrlrfleldlaslksvkkfveevkks 193
+                                                                                                e+a ++i + k+ ++++  leldlas++s+++fv++  + 
+  35253at7147_190385_0:0042ab|snap-NC_050203.1_RagTag-processed-gene-3.64-mRNA-1:534-1361|+  41 EKARQEILD-KSGSQNVFGLELDLASFESIRSFVKTFLSM 79 
+                                                                                                ******985.777788889********************* PP
+
+                                                                                      35253 194 vkhidylilnagvfalpytltedglettfqvshlshfylt 233
+                                                                                                 +++++li nagv+a p + t++g+e++f  +hl hf lt
+  35253at7147_190385_0:0042ab|snap-NC_050203.1_RagTag-processed-gene-3.64-mRNA-1:534-1361|+  80 ERRLHVLINNAGVMACPKAYTKEGFEMHFGTNHLGHFLLT 119
+                                                                                                **************************************** PP
+
+                                                                                      35253 234 leleslldhk..srivvvsseshrfanlpadnlteqklsp 271
+                                                                                                + l ++l+++  sriv vss  h++ ++++d+++ +    
+  35253at7147_190385_0:0042ab|snap-NC_050203.1_RagTag-processed-gene-3.64-mRNA-1:534-1361|+ 120 NLLLDVLKRSapSRIVTVSSLGHKWGRINKDDINAE---- 155
+                                                                                                *****99875448******************99865.... PP
+
+                                                                                      35253 272 paekywsmmaynnaklcnvlfaaelakrwkergisvfslh 311
+                                                                                                  + y    ay ++klcn+lf+++lakr++  g+  ++lh
+  35253at7147_190385_0:0042ab|snap-NC_050203.1_RagTag-processed-gene-3.64-mRNA-1:534-1361|+ 156 --KDYREWDAYMQSKLCNILFSRHLAKRLRGTGVNTYALH 193
+                                                                                                ..789999******************************** PP
+
+                                                                                      35253 312 PGnlvstklsrnwW.fyrll.falvrPftkslqqaaatti 349
+                                                                                                PG  + t+l r+     r +   l   f k+ + ++ tt+
+  35253at7147_190385_0:0042ab|snap-NC_050203.1_RagTag-processed-gene-3.64-mRNA-1:534-1361|+ 194 PGA-INTELMRHLNpCIRTMaKPLFWVFFKTPKSGSQTTL 232
+                                                                                                **8.6889998764234444134667799*********** PP
+
+                                                                                      35253 350 ycataneltgltglyfnncyfcepsklsqneklqeqlwel 389
+                                                                                                yca    ++  tgly+ +c + ep   +q+++++e lw+l
+  35253at7147_190385_0:0042ab|snap-NC_050203.1_RagTag-processed-gene-3.64-mRNA-1:534-1361|+ 233 YCAMEPSIASHTGLYYSDCKLKEPEPHAQDDSMAEWLWNL 272
+                                                                                                **************************************** PP
+
+                                                                                      35253 390 seel 393
+                                                                                                se+l
+  35253at7147_190385_0:0042ab|snap-NC_050203.1_RagTag-processed-gene-3.64-mRNA-1:534-1361|+ 273 SERL 276
+                                                                                                *975 PP
+
+>> 35253at7147_190385_0:0042ab|maker-NC_050202.1_RagTag-snap-gene-142.29-mRNA-1:123-956|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  177.1   0.0   9.4e-55   4.7e-53     112     394 ..       1     278 []       1     278 [] 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 177.1 bits;  conditional E-value: 9.4e-55
+                                                                                   35253 112 kdlsgklavitGanvGiGfetarslalhgcevilacrnrk 151
+                                                                                             ++++gk+++itGan+GiG etar la  g+ vi+acrn +
+  35253at7147_190385_0:0042ab|maker-NC_050202.1_RagTag-snap-gene-142.29-mRNA-1:123-956|+   1 RNMEGKTVLITGANSGIGKETARDLAKRGARVIMACRNMA 40 
+                                                                                             5789************************************ PP
+
+                                                                                   35253 152 steeaiekiakekearkrlrfleldlaslksvkkfveevk 191
+                                                                                             +++ea ++i+ke   ++++  l+ldl+s  sv++++ ev 
+  35253at7147_190385_0:0042ab|maker-NC_050202.1_RagTag-snap-gene-142.29-mRNA-1:123-956|+  41 TAKEAQDEIVKETG-NQNVTVLQLDLSSQASVRELAAEVL 79 
+                                                                                             ***********976.67899******************** PP
+
+                                                                                   35253 192 ksvkhidylilnagvf.alpytltedglettfqvshlshf 230
+                                                                                             ++ +++d+li nag   ++  +++ dg+e t+  +h+  f
+  35253at7147_190385_0:0042ab|maker-NC_050202.1_RagTag-snap-gene-142.29-mRNA-1:123-956|+  80 RTERKLDVLIHNAGFAeTFRKSKSVDGIEFTMATNHYGPF 119
+                                                                                             **************65246778999*************** PP
+
+                                                                                   35253 231 yltleleslldhk..srivvvsseshrfanlpadnlteqk 268
+                                                                                              lt  l +ll+++  srivvv+se  rfa+++ dnl+   
+  35253at7147_190385_0:0042ab|maker-NC_050202.1_RagTag-snap-gene-142.29-mRNA-1:123-956|+ 120 LLTHLLIDLLKRSgpSRIVVVASELYRFASVNLDNLNPVG 159
+                                                                                             **********986559********************9886 PP
+
+                                                                                   35253 269 lsppaekywsmmaynnaklcnvlfaaelakrwkergisvf 308
+                                                                                               p+         y  +k  n++f++ela+r++   ++  
+  35253at7147_190385_0:0042ab|maker-NC_050202.1_RagTag-snap-gene-142.29-mRNA-1:123-956|+ 160 SLPAY-------LYYVSKCANIMFTRELARRLEGTSVTAN 192
+                                                                                             55543.......45678999******************** PP
+
+                                                                                   35253 309 slhPGnlvstklsrnwWf.yrllfalvrPftkslqqaaat 347
+                                                                                             +lhPG ++ + + rn  f   l + +++ f k+   +a t
+  35253at7147_190385_0:0042ab|maker-NC_050202.1_RagTag-snap-gene-142.29-mRNA-1:123-956|+ 193 CLHPG-MIDSGIWRNVPFpLTLPMRVIKSFFKTTVEGAQT 231
+                                                                                             ****9.999******98834556899************** PP
+
+                                                                                   35253 348 tiycataneltgltglyfnncyfcepsklsqneklqeqlw 387
+                                                                                             ++y a ++e++g+tg yf +c   + s    + + +++lw
+  35253at7147_190385_0:0042ab|maker-NC_050202.1_RagTag-snap-gene-142.29-mRNA-1:123-956|+ 232 SLYLACSEEVQGVTGKYFMDCKEATLSASISDMERARKLW 271
+                                                                                             **********************99999999999999**** PP
+
+                                                                                   35253 388 elseeli 394
+                                                                                             e s +++
+  35253at7147_190385_0:0042ab|maker-NC_050202.1_RagTag-snap-gene-142.29-mRNA-1:123-956|+ 272 EESAKIV 278
+                                                                                             *999875 PP
+
+>> 35253at7147_53552_0:001a07|snap-NC_050203.1_RagTag-processed-gene-158.41-mRNA-1:435-1217|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  156.0   0.0   2.4e-48   1.2e-46     114     355 ..       7     245 ..       2     261 .] 0.90
+
+  Alignments for each domain:
+  == domain 1  score: 156.0 bits;  conditional E-value: 2.4e-48
+                                                                                       35253 114 lsgklavitGanvGiGfetarslalhgcevilacrnrkst 153
+                                                                                                 l+gk+ +itGan+G+G+eta +la   ++vi+acr+ + +
+  35253at7147_53552_0:001a07|snap-NC_050203.1_RagTag-processed-gene-158.41-mRNA-1:435-1217|+   7 LRGKVFIITGANTGLGYETALALATRQATVIMACRSMDRA 46 
+                                                                                                 89************************************** PP
+
+                                                                                       35253 154 eeaiekiakekearkrlrfleldlaslksvkkfveevkks 193
+                                                                                                  eai++i +  + ++    +eldlas+ s+++f e +k++
+  35253at7147_53552_0:001a07|snap-NC_050203.1_RagTag-processed-gene-158.41-mRNA-1:435-1217|+  47 GEAIRRIRQSTPDGEL-IPIELDLASFASIRDFSEAIKSR 85 
+                                                                                                 *********9998765.569******************** PP
+
+                                                                                       35253 194 vkhidylilnagvfalpytltedglettfqvshlshfylt 233
+                                                                                                 +   d li nag+     t t++++e +f v+hl h  l+
+  35253at7147_53552_0:001a07|snap-NC_050203.1_RagTag-processed-gene-158.41-mRNA-1:435-1217|+  86 YPSFDCLINNAGLAVQEPTFTKENYEVHFGVNHLGHVLLV 125
+                                                                                                 **************************************** PP
+
+                                                                                       35253 234 lelesll.dhksrivvvsseshrfanlpadnlteqklspp 272
+                                                                                                   l++ +  +++riv+vss+ h  a+++ dnl +      
+  35253at7147_53552_0:001a07|snap-NC_050203.1_RagTag-processed-gene-158.41-mRNA-1:435-1217|+ 126 DLLKDNIrANAARIVIVSSKMHERAKIDFDNLGQWVERGR 165
+                                                                                                 999876615678**********************999999 PP
+
+                                                                                       35253 273 aekywsmmaynnaklcnvlfaaelakrwkergisvfslhP 312
+                                                                                                  +++  +  ynn+kl+n  +a+el k    +g  v++l P
+  35253at7147_53552_0:001a07|snap-NC_050203.1_RagTag-processed-gene-158.41-mRNA-1:435-1217|+ 166 GDRFNNL--YNNSKLMNFYYARELYK----QGYNVHVLCP 199
+                                                                                                 99*9976..**************987....899******* PP
+
+                                                                                       35253 313 Gnlvstklsrnw...Wfyrllfa.lvrPftkslqqaaatt 348
+                                                                                                 G l  t++ r +   W++ ++fa +v  f +s +q+a   
+  35253at7147_53552_0:001a07|snap-NC_050203.1_RagTag-processed-gene-158.41-mRNA-1:435-1217|+ 200 G-LCHTDFFRSYnprWYHYVMFApVVLLFLRSARQGAQNI 238
+                                                                                                 9.78999999877778888888758899************ PP
+
+                                                                                       35253 349 iycatan 355
+                                                                                                 i+cat n
+  35253at7147_53552_0:001a07|snap-NC_050203.1_RagTag-processed-gene-158.41-mRNA-1:435-1217|+ 239 IHCATDN 245
+                                                                                                 ****975 PP
+
+>> 35253at7147_53552_0:001a07|maker-NC_050203.1_RagTag-snap-gene-158.26-mRNA-1:552-1415|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  141.2   0.0   7.3e-44   3.6e-42     114     395 ..       1     284 [.       1     288 [] 0.86
+
+  Alignments for each domain:
+  == domain 1  score: 141.2 bits;  conditional E-value: 7.3e-44
+                                                                                   35253 114 lsgklavitGanvGiGfetarslalhgcevilacrnrkst 153
+                                                                                             l+gk+ vitGan+G+G+et+++l+   +++++acrn +++
+  35253at7147_53552_0:001a07|maker-NC_050203.1_RagTag-snap-gene-158.26-mRNA-1:552-1415|+   1 LQGKTFVITGANTGLGYETTKALVRRQATIVMACRNLTKA 40 
+                                                                                             799************************************* PP
+
+                                                                                   35253 154 eeaiekiakekear..krlrfleldlaslksvkkfveevk 191
+                                                                                             +eai k+ +e   +    l  +eldlas++s+++f++e+k
+  35253at7147_53552_0:001a07|maker-NC_050203.1_RagTag-snap-gene-158.26-mRNA-1:552-1415|+  41 NEAIGKMRTELGGTipGALIPMELDLASFRSIRSFTSELK 80 
+                                                                                             **********876522578889****************** PP
+
+                                                                                   35253 192 ksvkhidylilnagvfalpytltedglettfqvshlshfy 231
+                                                                                             ++v ++  l+ nag+       t +++e +f v+hl +f 
+  35253at7147_53552_0:001a07|maker-NC_050203.1_RagTag-snap-gene-158.26-mRNA-1:552-1415|+  81 RTVPQLYCLVNNAGLAVREPEFTAEKYEVHFGVNHLGQFL 120
+                                                                                             ***************99999******************** PP
+
+                                                                                   35253 232 ltlel.eslldhksrivvvsseshrf.anlpadnlteqkl 269
+                                                                                             l+  l ++ll++++r+vvvss+ h + a+++ +nl +   
+  35253at7147_53552_0:001a07|maker-NC_050203.1_RagTag-snap-gene-158.26-mRNA-1:552-1415|+ 121 LVDLLkQQLLEQRTRVVVVSSRMHEIeAEIDFTNLGRW-- 158
+                                                                                             *988725799*************997245566666544.. PP
+
+                                                                                   35253 270 sppaekywsmmaynnaklcnvlfaaelakrwkergisvfs 309
+                                                                                                +        ynn+kl+n  +a+el k    rg  v++
+  35253at7147_53552_0:001a07|maker-NC_050203.1_RagTag-snap-gene-158.26-mRNA-1:552-1415|+ 159 VEYR--SRLNRLYNNSKLMNFYYARELYK----RGFNVHV 192
+                                                                                             2222..223357**************977....9****** PP
+
+                                                                                   35253 310 lhPGnlvstklsrnw...Wfyrllfa.lvrPftkslqqaa 345
+                                                                                             l PG l  t++ r++   W++ l+f+ +v  + +s +q+a
+  35253at7147_53552_0:001a07|maker-NC_050203.1_RagTag-snap-gene-158.26-mRNA-1:552-1415|+ 193 LCPG-LCHTDFFRHYepkWYHYLVFSpIVWLMLRSGEQGA 231
+                                                                                             ***9.88999999877778888888659999********* PP
+
+                                                                                   35253 346 attiycat....aneltgltglyfnncyfcepsklsqnek 381
+                                                                                                iy+at    + e + +tg +  n  +   sk   +e+
+  35253at7147_53552_0:001a07|maker-NC_050203.1_RagTag-snap-gene-158.26-mRNA-1:552-1415|+ 232 QNIIYAATesvtTPERNPVTGYFISNVKM-RRSKFHFDEE 270
+                                                                                             ******97222256888999999988766.6789999999 PP
+
+                                                                                   35253 382 lqeqlwelseelik 395
+                                                                                              + +lw+ s + i+
+  35253at7147_53552_0:001a07|maker-NC_050203.1_RagTag-snap-gene-158.26-mRNA-1:552-1415|+ 271 TSVRLWDESVRAIA 284
+                                                                                             99999988876665 PP
+
+>> 35253at7147_7160_0:003333|maker-NC_050202.1_RagTag-snap-gene-334.1-mRNA-1:42-809|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  136.4   0.0   2.1e-42     1e-40     116     368 ..       1     256 []       1     256 [] 0.86
+
+  Alignments for each domain:
+  == domain 1  score: 136.4 bits;  conditional E-value: 2.1e-42
+                                                                               35253 116 gklavitGanvGiGfetarslalhgcevilacrnrkstee 155
+                                                                                         gk+a+itG n GiG+   + l+    evil  rn   +++
+  35253at7147_7160_0:003333|maker-NC_050202.1_RagTag-snap-gene-334.1-mRNA-1:42-809|+   1 GKIALITGGNRGIGLRIVKKLVECEIEVILGVRNPIDSRK 40 
+                                                                                         89*************************************9 PP
+
+                                                                               35253 156 aiekiakeke...arkrlrfleldlaslksvkkfveevkk 192
+                                                                                         a+e   +  +   ++ +l+f +ld++++ksv++f+ ++k+
+  35253at7147_7160_0:003333|maker-NC_050202.1_RagTag-snap-gene-334.1-mRNA-1:42-809|+  41 AVEAYLEHANiplSSCKLHFEQLDIGNMKSVREFAAKIKT 80 
+                                                                                         9998877654333789************************ PP
+
+                                                                               35253 193 svkhidylilnagvfalpytltedglettfqvshlshfyl 232
+                                                                                         ++ +i++li nagv+++p+ lt +g+e+++ ++++ hf l
+  35253at7147_7160_0:003333|maker-NC_050202.1_RagTag-snap-gene-334.1-mRNA-1:42-809|+  81 KFDKIHLLINNAGVMSVPFKLTAEGFESHMAINYYGHFLL 120
+                                                                                         **************************************** PP
+
+                                                                               35253 233 tlel......eslldhksrivvvsseshrfanlpadnlte 266
+                                                                                         t  l        + + k+riv vss  h++ +++ +++++
+  35253at7147_7160_0:003333|maker-NC_050202.1_RagTag-snap-gene-334.1-mRNA-1:42-809|+ 121 THLLlpqlraAGTAECKARIVNVSSCVHKIGEIDYKDINK 160
+                                                                                         986522111133567899*****************99987 PP
+
+                                                                               35253 267 qklsppaekywsmmaynnaklcnvlfaaelakrwkergis 306
+                                                                                                ++y+   ayn++kl +vlfa+ l+  ++e g+ 
+  35253at7147_7160_0:003333|maker-NC_050202.1_RagTag-snap-gene-334.1-mRNA-1:42-809|+ 161 V------KNYYPADAYNQSKLAQVLFAKYLTLIFEEEGMP 194
+                                                                                         5......789999*************************87 PP
+
+                                                                               35253 307 v..fslhPGnlvstkl....srnw..WfyrllfalvrPft 338
+                                                                                         +   slhPG +v t+l    s n+  W+  ll        
+  35253at7147_7160_0:003333|maker-NC_050202.1_RagTag-snap-gene-334.1-mRNA-1:42-809|+ 195 IlsNSLHPG-VVNTDLfehsSTNYipWVRALL-------F 226
+                                                                                         72258****.5777772222344433444444.......4 PP
+
+                                                                               35253 339 kslqqaaattiycataneltgltglyfnnc 368
+                                                                                         k  + ++ t +y+a +  l   +g y+ nc
+  35253at7147_7160_0:003333|maker-NC_050202.1_RagTag-snap-gene-334.1-mRNA-1:42-809|+ 227 KNPEEGSRTVVYAAISPKLETRSGCYLSNC 256
+                                                                                         88899************************* PP
+
+>> 35253at7147_29031_0:002110|maker-NC_050201.1_RagTag-snap-gene-162.0-mRNA-1:0-1004|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  120.4   0.0   1.5e-37   7.4e-36     111     389 ..      44     330 ..      42     335 .] 0.86
+
+  Alignments for each domain:
+  == domain 1  score: 120.4 bits;  conditional E-value: 1.5e-37
+                                                                                35253 111 gkdlsgklavitGanvGiGfetarslalhgce.vilacrn 149
+                                                                                          g+ + +++ v+tGa  GiG e +r l+   +  ++lacr 
+  35253at7147_29031_0:002110|maker-NC_050201.1_RagTag-snap-gene-162.0-mRNA-1:0-1004|+  44 GNTIPDRVIVVTGAAGGIGREVCRELTRRKAGcLVLACRT 83 
+                                                                                          5667789*******************9865431689***9 PP
+
+                                                                                35253 150 rksteeaiekiakekearkrlrfleldlaslksvkkfvee 189
+                                                                                           ++ + +++++ +   ++  ++ l ldl s+ sv++fv++
+  35253at7147_29031_0:002110|maker-NC_050201.1_RagTag-snap-gene-162.0-mRNA-1:0-1004|+  84 TEQGD-TLRELLRREGTECTVEVLVLDLRSFDSVRRFVRQ 122
+                                                                                          88765.6777888888899********************* PP
+
+                                                                                35253 190 vkksvkhidylilnagvfalpytltedglettfqvshlsh 229
+                                                                                          v+++   +d l+  agv+  p   t dg+e+++q ++lsh
+  35253at7147_29031_0:002110|maker-NC_050201.1_RagTag-snap-gene-162.0-mRNA-1:0-1004|+ 123 VQANHPTVDALVNCAGVIFQPGGRTVDGYEQHLQCNFLSH 162
+                                                                                          **************************************** PP
+
+                                                                                35253 230 fyltlelesll...dhksrivvvsseshrfanlp..adnl 264
+                                                                                          f lt+ l   l   +h  r+v vs++    a++   ad l
+  35253at7147_29031_0:002110|maker-NC_050201.1_RagTag-snap-gene-162.0-mRNA-1:0-1004|+ 163 FLLTQLLLPQLarsQHGGRVVNVSAHGYTAAKIVdrADPL 202
+                                                                                          ****98754331227889******9999888875113445 PP
+
+                                                                                35253 265 teqklsppaekywsmmaynnaklcnvlfaaelakrwkerg 304
+                                                                                          + ++l+          a+  +kl  vl ++ la+++k  g
+  35253at7147_29031_0:002110|maker-NC_050201.1_RagTag-snap-gene-162.0-mRNA-1:0-1004|+ 203 NLRQLTQ-----SGRDAFAHSKLAIVLASKVLARKLKADG 237
+                                                                                          5555544.....456799*******************988 PP
+
+                                                                                35253 305 ..isvfslhPGnlvstklsrnwWfyrllfalvrP...... 336
+                                                                                             +v ++ PG +  t   r+  +++ lfa v        
+  35253at7147_29031_0:002110|maker-NC_050201.1_RagTag-snap-gene-162.0-mRNA-1:0-1004|+ 238 hrTTVNCCSPGLVRGTGHLRHSPIMKALFAKVLTfpwmwl 277
+                                                                                          44689******99999999999999999997754124444 PP
+
+                                                                                35253 337 ftkslqqaaattiycataneltgltglyfnncyfcepskl 376
+                                                                                          f ks  q+a t i   t  el+  +g +fn+c   e s+l
+  35253at7147_29031_0:002110|maker-NC_050201.1_RagTag-snap-gene-162.0-mRNA-1:0-1004|+ 278 FMKSPAQGAHTIIRLVTDPELASCSGDFFNDCERVEVSEL 317
+                                                                                          79************************************** PP
+
+                                                                                35253 377 sqneklqeqlwel 389
+                                                                                          +++++l+e+l++ 
+  35253at7147_29031_0:002110|maker-NC_050201.1_RagTag-snap-gene-162.0-mRNA-1:0-1004|+ 318 AKDDELAERLYRA 330
+                                                                                          **********986 PP
+
+>> 35253at7147_286459_0:000066|augustus_masked-NC_050202.1_RagTag-processed-gene-599.31-mRNA-1:108-1016|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  115.8   0.0   3.8e-36   1.9e-34     116     338 ..       2     233 ..       1     299 [. 0.85
+
+  Alignments for each domain:
+  == domain 1  score: 115.8 bits;  conditional E-value: 3.8e-36
+                                                                                                   35253 116 gklavitGanvGiGfetarslalhgcevilacrnrkstee 155
+                                                                                                             g+l v+tGan+GiG+et   la  gc++++ +r+ ++ ++
+  35253at7147_286459_0:000066|augustus_masked-NC_050202.1_RagTag-processed-gene-599.31-mRNA-1:108-1016|+   2 GELIVLTGANSGIGLETLLELAGRGCHLVIGTRSATTGQT 41 
+                                                                                                             8999*****************************9887766 PP
+
+                                                                                                   35253 156 aiekiakekearkrlrfleldlaslksvkkfveevkksvk 195
+                                                                                                               +++ ++   ++ +  + l+l sl sv +f e+v++  k
+  35253at7147_286459_0:000066|augustus_masked-NC_050202.1_RagTag-processed-gene-599.31-mRNA-1:108-1016|+  42 IRDRVLQQ-YPGATVDAFVLQLESLASVVEFSENVRNLNK 80 
+                                                                                                             66666665.5577888889********************* PP
+
+                                                                                                   35253 196 hidylilnagvfalpytltedglettfqvshlshfyltle 235
+                                                                                                              +  li nagvf  p +ltedgle  +qv++l+hf ltl+
+  35253at7147_286459_0:000066|augustus_masked-NC_050202.1_RagTag-processed-gene-599.31-mRNA-1:108-1016|+  81 PLYALINNAGVFYAPPSLTEDGLEYLYQVNYLAHFLLTLR 120
+                                                                                                             **************************************99 PP
+
+                                                                                                   35253 236 leslldhk......srivvvsseshrf.anlpadnlteqk 268
+                                                                                                             l   l+++      sriv v s++hr  +++p+d      
+  35253at7147_286459_0:000066|augustus_masked-NC_050202.1_RagTag-processed-gene-599.31-mRNA-1:108-1016|+ 121 LLPALKQQqpdagdSRIVNVVSQAHRSvTEIPSDGSFCGP 160
+                                                                                                             876665432333339***9999999962578888877777 PP
+
+                                                                                                   35253 269 lsppaekywsmmaynnaklcnvlfaaelakrwkergi... 305
+                                                                                                             l p +       ay+ +klc v f+ +l++ + ++     
+  35253at7147_286459_0:000066|augustus_masked-NC_050202.1_RagTag-processed-gene-599.31-mRNA-1:108-1016|+ 161 LFPDT-AANRFRAYQCSKLCLVQFSYRLSQLLATNPAgnp 199
+                                                                                                             77655.567899******************9988644234 PP
+
+                                                                                                   35253 306 svfslhPGnlvstklsrnw..WfyrllfalvrPft 338
+                                                                                                             sv+++ PGn v t + r++     r+lf l +P+ 
+  35253at7147_286459_0:000066|augustus_masked-NC_050202.1_RagTag-processed-gene-599.31-mRNA-1:108-1016|+ 200 SVHCIDPGN-VETAIYRHFppLANRVLFCLQKPLR 233
+                                                                                                             999999***.799*****944468******99974 PP
+
+>> 222783at7147_329112_0:0029f2|maker-NC_050203.1_RagTag-snap-gene-825.32-mRNA-1:66-881|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   54.5   0.0   1.6e-17     8e-16     112     251 ..      30     170 ..      21     189 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 54.5 bits;  conditional E-value: 1.6e-17
+                                                                                   35253 112 kdlsgklavitGanvGiGfetarslalhgcevilacrnrk 151
+                                                                                             kd+ g++++itG   G+G + a  +a   + v++   n++
+  222783at7147_329112_0:0029f2|maker-NC_050203.1_RagTag-snap-gene-825.32-mRNA-1:66-881|+  30 KDVAGQVVLITGGGGGVGRQVALNFARLRARVVIWDINKD 69 
+                                                                                             9*************************************** PP
+
+                                                                                   35253 152 steeaiekiakekearkrlrfleldlaslksvkkfveevk 191
+                                                                                             + + +++ + +e   + r+r + +d++  + v +++++vk
+  222783at7147_329112_0:0029f2|maker-NC_050203.1_RagTag-snap-gene-825.32-mRNA-1:66-881|+  70 ALQGTVDALEAE---GYRCRAYLVDISERERVYEAAKKVK 106
+                                                                                             *****9999877...67*********************** PP
+
+                                                                                   35253 192 ksvkhidylilnagvfalp..ytltedglettfqvshlsh 229
+                                                                                             ++v ++++li nag++a    + lt+  +e+t+ v+ lsh
+  222783at7147_329112_0:0029f2|maker-NC_050203.1_RagTag-snap-gene-825.32-mRNA-1:66-881|+ 107 QEVGNVEVLINNAGIVACRtlWDLTDKAIESTYAVNILSH 146
+                                                                                             ****************97533789**************** PP
+
+                                                                                   35253 230 fyltle.leslldhks.rivvvss 251
+                                                                                             ++ t   l ++++ +s +iv v s
+  222783at7147_329112_0:0029f2|maker-NC_050203.1_RagTag-snap-gene-825.32-mRNA-1:66-881|+ 147 YWTTRAfLPEMMNANSgHIVTVGS 170
+                                                                                             ***986366777777625665555 PP
+
+>> 222783at7147_174621_0:00311e|maker-NC_050201.1_RagTag-augustus-gene-35.5-mRNA-1:141-980|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   51.5   0.1   1.3e-16   6.6e-15     111     252 ..      44     186 ..      37     192 .. 0.87
+
+  Alignments for each domain:
+  == domain 1  score: 51.5 bits;  conditional E-value: 1.3e-16
+                                                                                      35253 111 gkdlsgklavitGanvGiGfetarslalhgcevilacrnr 150
+                                                                                                ++d+sg +++itGa  G+G + +   a  g +v+    n+
+  222783at7147_174621_0:00311e|maker-NC_050201.1_RagTag-augustus-gene-35.5-mRNA-1:141-980|+  44 ARDVSGDIVLITGAGHGMGKNLSLQYAALGTTVVCVDVNE 83 
+                                                                                                69************************************** PP
+
+                                                                                      35253 151 ksteeaiekiakekearkrlrfleldlaslksvkkfveev 190
+                                                                                                k+ +e+++ i+    ++ +   +++d+++ + v + ++++
+  222783at7147_174621_0:00311e|maker-NC_050201.1_RagTag-augustus-gene-35.5-mRNA-1:141-980|+  84 KTNQETVTAIKG---KGGKAFGYTCDVTNRQQVVDTCKKI 120
+                                                                                                *****9999854...4566667789*************** PP
+
+                                                                                      35253 191 kksvkhidylilnagvfalp..ytltedglettfqvshls 228
+                                                                                                +++v  + +li nag++      ++te+++ +tf ++ l+
+  222783at7147_174621_0:00311e|maker-NC_050201.1_RagTag-augustus-gene-35.5-mRNA-1:141-980|+ 121 RDQVGVVSILINNAGIMPTHslLQQTENEIRKTFDINVLA 160
+                                                                                                ****************987522468*************** PP
+
+                                                                                      35253 229 hfyltlel.esll.dhksrivvvsse 252
+                                                                                                hf+++++l  +++ +++ +ivv+ss 
+  222783at7147_174621_0:00311e|maker-NC_050201.1_RagTag-augustus-gene-35.5-mRNA-1:141-980|+ 161 HFWFIQSLlPDMIkQNRGHIVVLSSI 186
+                                                                                                **98877634555156689****996 PP
+
+>> 222783at7147_286459_0:000c2d|maker-NC_050203.1_RagTag-snap-gene-215.59-mRNA-1:129-704|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   49.8   0.0     4e-16     2e-14     112     260 ..       1     155 [.       1     189 [. 0.79
+
+  Alignments for each domain:
+  == domain 1  score: 49.8 bits;  conditional E-value: 4e-16
+                                                                                    35253 112 kdlsgklavitGanvGiGfetarslalhgcevilacrnrk 151
+                                                                                              ++l+gk+++itGa++G+G   a+s+ l gc+v+la+r ++
+  222783at7147_286459_0:000c2d|maker-NC_050203.1_RagTag-snap-gene-215.59-mRNA-1:129-704|+   1 RNLNGKVVLITGASSGLGEALAHSFYLAGCKVVLAARRKE 40 
+                                                                                              689************************************9 PP
+
+                                                                                    35253 152 steeaiekiakekear..krlrfleldlaslksvkkfvee 189
+                                                                                                e+  + + + +++   +    l ldl+ l+s++  v++
+  222783at7147_286459_0:000c2d|maker-NC_050203.1_RagTag-snap-gene-215.59-mRNA-1:129-704|+  41 ELERVRKDLLELHATVptHPPIILPLDLSDLNSITGKVQS 80 
+                                                                                              9999888887766654113445889*************** PP
+
+                                                                                    35253 190 vkksvkhidylilnagvfalpy..tltedglettfqvshl 227
+                                                                                              v +    id+l+ n g+       +++ d   + + v+++
+  222783at7147_286459_0:000c2d|maker-NC_050203.1_RagTag-snap-gene-215.59-mRNA-1:129-704|+  81 VLEIHGAIDILVNNGGISVRGDalSTAIDVDIRIMLVNYF 120
+                                                                                              **************99865544004444444455678888 PP
+
+                                                                                    35253 228 shfyltlel..eslldhksrivvvsseshrfanlp 260
+                                                                                               +  +t+    + +  ++ riv vss   +fa  +
+  222783at7147_286459_0:000c2d|maker-NC_050203.1_RagTag-snap-gene-215.59-mRNA-1:129-704|+ 121 GTVAMTKAClpSMIARKEGRIVCVSSVQGKFAIPH 155
+                                                                                              8888887642244567889********99998654 PP
+
+>> 222783at7147_43151_0:000714|augustus_masked-NC_050203.1_RagTag-processed-gene-279.12-mRNA-1:51-911|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   46.1   0.0   5.6e-15   2.8e-13     112     251 ..      52     192 ..      48     209 .. 0.83
+
+  Alignments for each domain:
+  == domain 1  score: 46.1 bits;  conditional E-value: 5.6e-15
+                                                                                                 35253 112 kdlsgklavitGanvGiGfetarslalhgcevilacrnrk 151
+                                                                                                           k++sg +a++tG   G+G + +  la  gc++ +   +  
+  222783at7147_43151_0:000714|augustus_masked-NC_050203.1_RagTag-processed-gene-279.12-mRNA-1:51-911|+  52 KNISGWTALVTGGANGLGRDICLQLAETGCHIAVVDLDDV 91 
+                                                                                                           8999****************************99988888 PP
+
+                                                                                                 35253 152 steeaiekiakekearkrlrfleldlaslksvkkfveevk 191
+                                                                                                           +  ++++ i   ++ + + +f++ d++s+++v ++ +ev 
+  222783at7147_43151_0:000714|augustus_masked-NC_050203.1_RagTag-processed-gene-279.12-mRNA-1:51-911|+  92 NGAQTVADI---RKLGVKAQFFKADVSSFEAVASLKREVS 128
+                                                                                                           877777766...77899*********************** PP
+
+                                                                                                 35253 192 ksvkhidylilnagvfalpy..tltedglettfqvshlsh 229
+                                                                                                           +++  id+l+ nagv+ l      t ++l++ ++++ lsh
+  222783at7147_43151_0:000714|augustus_masked-NC_050203.1_RagTag-processed-gene-279.12-mRNA-1:51-911|+ 129 SKLGPIDILVNNAGVLPLMSlrEGTPEDLKKVIEINLLSH 168
+                                                                                                           ****************99752256899************* PP
+
+                                                                                                 35253 230 fyltlel.eslld.hksrivvvss 251
+                                                                                                            +      +++++ ++ +iv ++s
+  222783at7147_43151_0:000714|augustus_masked-NC_050203.1_RagTag-processed-gene-279.12-mRNA-1:51-911|+ 169 LWTLRLFtDDMIQrKRGHIVAIAS 192
+                                                                                                           986554414444413455666655 PP
+
+>> 222783at7147_7396_0:001ab7|maker-NC_050202.1_RagTag-augustus-gene-738.24-mRNA-1:693-1385|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   44.9   0.0   1.3e-14   6.5e-13     111     252 ..      42     184 ..      31     198 .. 0.84
+
+  Alignments for each domain:
+  == domain 1  score: 44.9 bits;  conditional E-value: 1.3e-14
+                                                                                       35253 111 gkdlsgklavitGanvGiGfetarslalhgcevilacrnr 150
+                                                                                                  k +sg++a++tG   G+G   a +la  gc+v +   ++
+  222783at7147_7396_0:001ab7|maker-NC_050202.1_RagTag-augustus-gene-738.24-mRNA-1:693-1385|+  42 EKTISGQTALVTGGANGLGQAIAIALAREGCNVAVVDVDE 81 
+                                                                                                 5889********************************9999 PP
+
+                                                                                       35253 151 ksteeaiekiakekearkrlrfleldlaslksvkkfveev 190
+                                                                                                 ++ +e+++k+ +    +   + +++d++  ++v+++ ++v
+  222783at7147_7396_0:001ab7|maker-NC_050202.1_RagTag-augustus-gene-738.24-mRNA-1:693-1385|+  82 TNGRETVAKLRRY---NVSAEAYKVDVSDYEAVRQLGRDV 118
+                                                                                                 9999999888655...55567789**************** PP
+
+                                                                                       35253 191 kksvkhidylilnagvfalpytlte..dglettfqvshls 228
+                                                                                                  +++  +d+l+ nag++  ++++       ++ ++v+ ls
+  222783at7147_7396_0:001ab7|maker-NC_050202.1_RagTag-augustus-gene-738.24-mRNA-1:693-1385|+ 119 ERDLGPVDILVNNAGILPSSFSVDAlpSHAKRSMEVNVLS 158
+                                                                                                 ****************877777654225667899****** PP
+
+                                                                                       35253 229 hfyltleles.ll.dhksrivvvsse 252
+                                                                                                  f+ t++  + ++  +k +iv +ss 
+  222783at7147_7396_0:001ab7|maker-NC_050202.1_RagTag-augustus-gene-738.24-mRNA-1:693-1385|+ 159 SFWTTQTFIDsMIrRRKGHIVAISSI 184
+                                                                                                 ****9986441331567788888886 PP
+
+>> 222783at7147_265458_0:001577|maker-NC_050203.1_RagTag-snap-gene-848.52-mRNA-1:135-938|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   41.5   0.0   1.4e-13   6.8e-12     112     255 ..      34     180 ..      31     213 .. 0.85
+
+  Alignments for each domain:
+  == domain 1  score: 41.5 bits;  conditional E-value: 1.4e-13
+                                                                                    35253 112 kdlsgklavitGanvGiGfetarslalhgcevilacrnrk 151
+                                                                                              kd++g+++++tG   G+G   a+ la  gc+++l   + +
+  222783at7147_265458_0:001577|maker-NC_050203.1_RagTag-snap-gene-848.52-mRNA-1:135-938|+  34 KDVRGQVVLVTGGGNGLGRAMAQLLAARGCHLVLVDIDLA 73 
+                                                                                              9*************************************** PP
+
+                                                                                    35253 152 steeaiekiakekearkrlrfleldlaslksvkkfveevk 191
+                                                                                              ++e++ e+i+++       r +++d++    +++++ ++ 
+  222783at7147_265458_0:001577|maker-NC_050203.1_RagTag-snap-gene-848.52-mRNA-1:135-938|+  74 AAERTAEEIKQQYG--VSTRAYRVDVSKYDQCHQLAASIE 111
+                                                                                              *********98665..5667899****************8 PP
+
+                                                                                    35253 192 ks.vkhidylilnagvfalpytlted..glettfqvshls 228
+                                                                                              ++    +d+li nag++ +++   +d    ++ + v+  s
+  222783at7147_265458_0:001577|maker-NC_050203.1_RagTag-snap-gene-848.52-mRNA-1:135-938|+ 112 RDgAGPVDILINNAGLIMFAFINDSDveRANSVMDVNMKS 151
+                                                                                              872568*********87777765544216788999***** PP
+
+                                                                                    35253 229 hfyltlel.eslld.hksrivvvsseshr 255
+                                                                                              h ++t+   + +++ ++ +iv +ss s  
+  222783at7147_265458_0:001577|maker-NC_050203.1_RagTag-snap-gene-848.52-mRNA-1:135-938|+ 152 HIWMTKVFlDGMIKrKRGHIVGISSMSGM 180
+                                                                                              *****875144544145678888888865 PP
+
+>> 222783at7147_30069_0:001f3e|snap_masked-NC_050203.1_RagTag-processed-gene-441.35-mRNA-1:0-689|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   40.6   0.0   2.6e-13   1.3e-11     111     251 ..      28     169 ..      21     187 .. 0.85
+
+  Alignments for each domain:
+  == domain 1  score: 40.6 bits;  conditional E-value: 2.6e-13
+                                                                                            35253 111 gkdlsgklavitGanvGiGfetarslalhgcevilacrnr 150
+                                                                                                       kdl+g++a++tG   G+G   a  l   g++v+l   n+
+  222783at7147_30069_0:001f3e|snap_masked-NC_050203.1_RagTag-processed-gene-441.35-mRNA-1:0-689|+  28 KKDLNGEIALVTGGGGGLGRLLALRLIKLGAKVVLWDINQ 67 
+                                                                                                      59************************************** PP
+
+                                                                                            35253 151 ksteeaiekiakekearkrlrfleldlaslksvkkfveev 190
+                                                                                                      +  +++++ i+   + +  ++ +++d+++ + v k+++ +
+  222783at7147_30069_0:001f3e|snap_masked-NC_050203.1_RagTag-processed-gene-441.35-mRNA-1:0-689|+  68 EGLDDSVKLIQ---SLGGLCKGYKVDISNKEEVYKYAKII 104
+                                                                                                      *******9996...57899********************* PP
+
+                                                                                            35253 191 kksvkhidylilnagvfa.lpytltedg.lettfqvshls 228
+                                                                                                      ++++  + +l  nagv++  +   t d  +e+ f v+ l+
+  222783at7147_30069_0:001f3e|snap_masked-NC_050203.1_RagTag-processed-gene-441.35-mRNA-1:0-689|+ 105 QEDIGDVTLLFNNAGVVSgRALLDTPDHlIERSFSVNVLA 144
+                                                                                                      ***************986245556666537********** PP
+
+                                                                                            35253 229 hfyltlel..eslldhksrivvvss 251
+                                                                                                      hf+ t+      l + + +i+ ++s
+  222783at7147_30069_0:001f3e|snap_masked-NC_050203.1_RagTag-processed-gene-441.35-mRNA-1:0-689|+ 145 HFWTTKAFlpAMLKNDHGHIITIAS 169
+                                                                                                      ****987522234455566666655 PP
+
+>> 222783at7147_139045_0:000463|maker-NC_050201.1_RagTag-snap-gene-35.21-mRNA-1:21-845|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   39.7   0.1   4.7e-13   2.4e-11     114     251 ..      31     169 ..      26     177 .. 0.85
+
+  Alignments for each domain:
+  == domain 1  score: 39.7 bits;  conditional E-value: 4.7e-13
+                                                                                  35253 114 lsgklavitGanvGiGfetarslalhgcevilacrnrkst 153
+                                                                                            +++ +++itGa  G+G   a   a  g++v+    n+k  
+  222783at7147_139045_0:000463|maker-NC_050201.1_RagTag-snap-gene-35.21-mRNA-1:21-845|+  31 VHNDIVLITGAGHGMGRCMALQYAQLGATVVCVDINEKMN 70 
+                                                                                            67899*********************************** PP
+
+                                                                                  35253 154 eeaiekiakekearkrlrfleldlaslksvkkfveevkks 193
+                                                                                             +++++i +++ +     +  +d+++ + + + +++++++
+  222783at7147_139045_0:000463|maker-NC_050201.1_RagTag-snap-gene-35.21-mRNA-1:21-845|+  71 ADTVATIRQQRGN--AFGY-ICDVTNRQQIIETAKQIQQE 107
+                                                                                            *******998864..4455.48****************** PP
+
+                                                                                  35253 194 vkhidylilnagvfal.p.ytltedglettfqvshlshfy 231
+                                                                                            v  + +l+ nag++   p  ++te ++ +tf+++ ++hf+
+  222783at7147_139045_0:000463|maker-NC_050201.1_RagTag-snap-gene-35.21-mRNA-1:21-845|+ 108 VGTVTILVNNAGIMPThPlLQQTETEIRKTFEINVMAHFW 147
+                                                                                            *************97624357899**************** PP
+
+                                                                                  35253 232 ltle.leslldhk.srivvvss 251
+                                                                                            l ++ l  +l+++  +iv +ss
+  222783at7147_139045_0:000463|maker-NC_050201.1_RagTag-snap-gene-35.21-mRNA-1:21-845|+ 148 LLQSyLPGMLEKNrGYIVAMSS 169
+                                                                                            9876255555554156666666 PP
+
+>> 222783at7147_29031_0:0029c1|maker-NC_050203.1_RagTag-snap-gene-643.79-mRNA-1:9-602|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   35.9   0.0   6.8e-12   3.4e-10     114     252 ..       2     131 ..       1     140 [. 0.87
+   2 ?   -0.9   0.0         1        52     281     325 ..     142     185 ..     137     186 .. 0.77
+
+  Alignments for each domain:
+  == domain 1  score: 35.9 bits;  conditional E-value: 6.8e-12
+                                                                                 35253 114 lsgklavitGanvGiGfetarslalhgcevilacrnrkst 153
+                                                                                           ++gk+ v+tGa  GiG e +r+l   g++vi  +r+ +  
+  222783at7147_29031_0:0029c1|maker-NC_050203.1_RagTag-snap-gene-643.79-mRNA-1:9-602|+   2 VQGKTIVVTGAGQGIGNELCRTLDRLGAKVIAVSRSPAP- 40 
+                                                                                           589****************************99998754. PP
+
+                                                                                 35253 154 eeaiekiakekearkrlrfleldlaslksvkkfveevkks 193
+                                                                                              +e++   k    r++ +++dl+  + +k++ +     
+  222783at7147_29031_0:0029c1|maker-NC_050203.1_RagTag-snap-gene-643.79-mRNA-1:9-602|+  41 ---LEEL---KGDCPRIEKIQVDLSDWERTKSALSP---- 70 
+                                                                                           ...4445...4556689999*******999988876.... PP
+
+                                                                                 35253 194 vkhidylilnagvfal.py.tltedglettfqvshlshfy 231
+                                                                                           ++ +d l+ nagv  + p+  lte+++++tf+v+  + f+
+  222783at7147_29031_0:0029c1|maker-NC_050203.1_RagTag-snap-gene-643.79-mRNA-1:9-602|+  71 LETVDGLVNNAGVAVIkPFlELTEEDYDRTFNVNVKAAFH 110
+                                                                                           5689*********887455368****************** PP
+
+                                                                                 35253 232 ltleleslldhksrivvvsse 252
+                                                                                           +++ l   ++  s iv vss 
+  222783at7147_29031_0:0029c1|maker-NC_050203.1_RagTag-snap-gene-643.79-mRNA-1:9-602|+ 111 VAQLLVPKMQPGSSIVNVSSL 131
+                                                                                           ****************99985 PP
+
+  == domain 2  score: -0.9 bits;  conditional E-value: 1
+                                                                                 35253 281 aynnaklcnvlfaaelakrwkergisvfslhPGnlvstkl 320
+                                                                                           ay+ +k     ++++la ++  r i v s+ P  ++ t++
+  222783at7147_29031_0:0029c1|maker-NC_050203.1_RagTag-snap-gene-643.79-mRNA-1:9-602|+ 142 AYSMSKAAIDGLTKNLALELGPRKIRVNSVNPT-VILTRM 180
+                                                                                           6666666666678899999999*********97.556777 PP
+
+                                                                                 35253 321 srnwW 325
+                                                                                            r+ W
+  222783at7147_29031_0:0029c1|maker-NC_050203.1_RagTag-snap-gene-643.79-mRNA-1:9-602|+ 181 GRDNW 185
+                                                                                           77777 PP
+
+>> 222783at7147_174621_0:00311e|maker-NC_050203.1_RagTag-snap-gene-279.0-mRNA-1:111-1082|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   36.5   0.0   4.4e-12   2.2e-10     112     251 ..      33     173 ..      27     190 .. 0.85
+
+  Alignments for each domain:
+  == domain 1  score: 36.5 bits;  conditional E-value: 4.4e-12
+                                                                                    35253 112 kdlsgklavitGanvGiGfetarslalhgcevilacrnrk 151
+                                                                                              k ++g++a++tG   G+G   +  la  gc+v +   + +
+  222783at7147_174621_0:00311e|maker-NC_050203.1_RagTag-snap-gene-279.0-mRNA-1:111-1082|+  33 KSIHGHTALVTGGANGLGRALCLRLAQEGCHVAVVDIDLA 72 
+                                                                                              789*******************************999999 PP
+
+                                                                                    35253 152 steeaiekiakekearkrlrfleldlaslksvkkfveevk 191
+                                                                                               +++++e +   +  + + + +  d+a+ ++v ++  ev 
+  222783at7147_174621_0:00311e|maker-NC_050203.1_RagTag-snap-gene-279.0-mRNA-1:111-1082|+  73 GAQRTVEDV---RLLGVKSEAFLADIANYEAVDRLRLEVE 109
+                                                                                              999988877...778889999999**************** PP
+
+                                                                                    35253 192 ksvkhidylilnagvfal.pytlt.edglettfqvshlsh 229
+                                                                                              +++  +d+l+ nag++a+ + +     +le+ ++v+ lsh
+  222783at7147_174621_0:00311e|maker-NC_050203.1_RagTag-snap-gene-279.0-mRNA-1:111-1082|+ 110 SKLGPVDVLVNNAGLLAVlSLSEGkATDLERIINVNLLSH 149
+                                                                                              **************99851444431468************ PP
+
+                                                                                    35253 230 fyltlele..slldhksrivvvss 251
+                                                                                              f+ +       +  h+ +iv ++s
+  222783at7147_174621_0:00311e|maker-NC_050203.1_RagTag-snap-gene-279.0-mRNA-1:111-1082|+ 150 FWTIRAFMpgMITRHRGHIVGIAS 173
+                                                                                              *98776542245566666666655 PP
+
+>> 222783at7147_265458_0:001577|maker-NC_050202.1_RagTag-snap-gene-555.57-mRNA-1:3-722|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   35.2   0.1   1.1e-11   5.8e-10     116     244 ..       5     132 ..       2     152 .. 0.77
+   2 ?   -2.4   0.0         3   1.5e+02     302     321 ..     180     198 ..     156     201 .. 0.70
+
+  Alignments for each domain:
+  == domain 1  score: 35.2 bits;  conditional E-value: 1.1e-11
+                                                                                  35253 116 gklavitGanvGiGfetarslalhgcevilacrnrkstee 155
+                                                                                            gk+a++tGa++GiG + a +la  g  v+  +r      e
+  222783at7147_265458_0:001577|maker-NC_050202.1_RagTag-snap-gene-555.57-mRNA-1:3-722|+   5 GKVALVTGASTGIGQDVALALANAGMIVVGIARRA----E 40 
+                                                                                            9*****************99999998877555543....4 PP
+
+                                                                                  35253 156 aiekiakekearkrlrfleldlaslksvkkfveevkksvk 195
+                                                                                             ++ ++++ +   ++   ++d++s + + +  + +++++ 
+  222783at7147_265458_0:001577|maker-NC_050202.1_RagTag-snap-gene-555.57-mRNA-1:3-722|+  41 LVTVLSTQVTGPGKIYAKKCDVSSETEIMETLSWIRREFG 80 
+                                                                                            45566677777888999999******************** PP
+
+                                                                                  35253 196 hidylilnagvfalpytlte..dglettfqvshlshfylt 233
+                                                                                             +d+li nag++   + + +   ++  tf+v+ l+   ++
+  222783at7147_265458_0:001577|maker-NC_050202.1_RagTag-snap-gene-555.57-mRNA-1:3-722|+  81 GVDVLINNAGIYRYHFITQSetSDFRDTFNVNVLAACIFI 120
+                                                                                            ************988755431157899******9876555 PP
+
+                                                                                  35253 234 lel.eslldhks 244
+                                                                                             e+ +++  ++s
+  222783at7147_265458_0:001577|maker-NC_050202.1_RagTag-snap-gene-555.57-mRNA-1:3-722|+ 121 REIvNDMKTRES 132
+                                                                                            544144444443 PP
+
+  == domain 2  score: -2.4 bits;  conditional E-value: 3
+                                                                                  35253 302 ergisvfslhPGnlvstkls 321
+                                                                                            +  i v  +hPG +v t++ 
+  222783at7147_265458_0:001577|maker-NC_050202.1_RagTag-snap-gene-555.57-mRNA-1:3-722|+ 180 KLPIKVTNVHPG-MVETDMI 198
+                                                                                            456889999999.7777765 PP
+
+>> 35253at7147_53552_0:001509|maker-NC_050202.1_RagTag-snap-gene-820.55-mRNA-1:3-734|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   33.1   0.0     5e-11   2.5e-09     114     252 ..       2     141 ..       1     149 [. 0.80
+   2 ?    0.9   0.0      0.29        15     273     317 ..     144     188 ..     131     194 .. 0.84
+
+  Alignments for each domain:
+  == domain 1  score: 33.1 bits;  conditional E-value: 5e-11
+                                                                                35253 114 lsgklavitGanvGiGfetarslalhgcevilacrnrkst 153
+                                                                                          ++gk+++itGa++GiG  ta  +a  g+ + l+ rn+++ 
+  35253at7147_53552_0:001509|maker-NC_050202.1_RagTag-snap-gene-820.55-mRNA-1:3-734|+   2 FTGKVVLITGASSGIGEGTAIYFAKLGASLALTGRNEANL 41 
+                                                                                          689*********************************9877 PP
+
+                                                                                35253 154 eeaiekiakekearkrlrfleldlaslksvkkfveevkks 193
+                                                                                          ++       e +++++   +  d++  +  k++ +e+ ++
+  35253at7147_53552_0:001509|maker-NC_050202.1_RagTag-snap-gene-820.55-mRNA-1:3-734|+  42 KKV-GDAC-EEASKNKPLLIVADVTKEEDNKRVLDEIVAK 79 
+                                                                                          665.4444.4566777778899****************** PP
+
+                                                                                35253 194 vkhidylilnagvfalpy..tltedglettfqvshlshfy 231
+                                                                                          + ++d+l+ nag+++      ++ ++++  ++ +    ++
+  35253at7147_53552_0:001509|maker-NC_050202.1_RagTag-snap-gene-820.55-mRNA-1:3-734|+  80 YGKLDVLVNNAGILGNGSieNTSLQQYDELMNTNVRGVYH 119
+                                                                                          **************86541144556777788888888888 PP
+
+                                                                                35253 232 ltleles.lldhksrivvvsse 252
+                                                                                          lt+     l+ +k  iv +ss 
+  35253at7147_53552_0:001509|maker-NC_050202.1_RagTag-snap-gene-820.55-mRNA-1:3-734|+ 120 LTMLAVPlLIATKGNIVNLSSV 141
+                                                                                          8876544155667777777775 PP
+
+  == domain 2  score: 0.9 bits;  conditional E-value: 0.29
+                                                                                35253 273 aekywsmmaynnaklcnvlfaaelakrwkergisvfslhP 312
+                                                                                          ++ +  ++ay+ +k     f++  a ++  + + v ++ P
+  35253at7147_53552_0:001509|maker-NC_050202.1_RagTag-snap-gene-820.55-mRNA-1:3-734|+ 144 NRSFPGILAYSMSKAAIDQFTRCTALELAPKQVRVNAVNP 183
+                                                                                          566778999*****99999********************* PP
+
+                                                                                35253 313 Gnlvs 317
+                                                                                          G +++
+  35253at7147_53552_0:001509|maker-NC_050202.1_RagTag-snap-gene-820.55-mRNA-1:3-734|+ 184 GVIIT 188
+                                                                                          *8875 PP
+
+>> 35253at7147_38358_0:0017fc|maker-NC_050202.1_RagTag-snap-gene-422.3-mRNA-1:138-812|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   32.1   0.4   9.9e-11   4.9e-09     116     325 ..       2     200 ..       1     204 [. 0.77
+
+  Alignments for each domain:
+  == domain 1  score: 32.1 bits;  conditional E-value: 9.9e-11
+                                                                                 35253 116 gklavitGanvGiGfetarslalhgcevilacrnrkstee 155
+                                                                                           g+ a+itGa  GiG   a++la  g ++il +r  ++   
+  35253at7147_38358_0:0017fc|maker-NC_050202.1_RagTag-snap-gene-422.3-mRNA-1:138-812|+   2 GEWALITGATDGIGKAYAQALARKGLNIILISRTLSK--- 38 
+                                                                                           788****************************997766... PP
+
+                                                                                 35253 156 aiekiakekearkrlrfleldlaslksvkkfveevkksvk 195
+                                                                                            ++ +ake e++ ++r + +  a ++s  ++ ++++++++
+  35253at7147_38358_0:0017fc|maker-NC_050202.1_RagTag-snap-gene-422.3-mRNA-1:138-812|+  39 -LQDVAKEIETEFKVRTMVI-AADFTSGGEIYDQIQRQIE 76 
+                                                                                           .5666666677777877766.488999************* PP
+
+                                                                                 35253 196 hidylilnagvfalpytltedglettfqvshlshfyltle 235
+                                                                                           ++++ +l   v +++y+  e  le + +  +l +  l+ +
+  35253at7147_38358_0:0017fc|maker-NC_050202.1_RagTag-snap-gene-422.3-mRNA-1:138-812|+  77 NMEIGVLVNNV-GMSYANPEYLLELQDN-EKLIKNLLSCN 114
+                                                                                           99998887765.8999999999998754.56777778888 PP
+
+                                                                                 35253 236 leslldhksrivvvsseshrfanlpadnlteqklsppaek 275
+                                                                                           + s+      ++    + h    ++ ++l+    +p    
+  35253at7147_38358_0:0017fc|maker-NC_050202.1_RagTag-snap-gene-422.3-mRNA-1:138-812|+ 115 ILSVTRMCQLVMPGMVKRHTGVVINISSLSAVIPAPL--- 151
+                                                                                           8888777766665566666666667776666555554... PP
+
+                                                                                 35253 276 ywsmmaynnaklcnvlfaaelakrwkergisvfslhPGnl 315
+                                                                                              +++y+ +k     f+++la ++ ++ i v s+ PG +
+  35253at7147_38358_0:0017fc|maker-NC_050202.1_RagTag-snap-gene-422.3-mRNA-1:138-812|+ 152 ---LTVYSASKAYMDKFSEDLASEYAKHNIVVQSVLPGPV 188
+                                                                                           ...55566666666679*********************86 PP
+
+                                                                                 35253 316 vs..tklsrnwW 325
+                                                                                            +  +k+ +  W
+  35253at7147_38358_0:0017fc|maker-NC_050202.1_RagTag-snap-gene-422.3-mRNA-1:138-812|+ 189 ATnmSKIRKSTW 200
+                                                                                           532245666666 PP
+
+>> 222783at7147_2530218_0:00132c|maker-NC_050203.1_RagTag-snap-gene-640.3-mRNA-1:12-713|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   33.2   0.0   4.5e-11   2.2e-09     114     265 ..       1     154 [.       1     168 [. 0.79
+
+  Alignments for each domain:
+  == domain 1  score: 33.2 bits;  conditional E-value: 4.5e-11
+                                                                                   35253 114 lsgklavitGanvGiGfetarslalhgcevilacrnrkst 153
+                                                                                             l gkla++tGa +GiG  t++ la  g+ v+   rn +++
+  222783at7147_2530218_0:00132c|maker-NC_050203.1_RagTag-snap-gene-640.3-mRNA-1:12-713|+   1 LAGKLALVTGAGSGIGRATSKLLARDGAIVVAVDRNVQAA 40 
+                                                                                             78************************************** PP
+
+                                                                                   35253 154 eeaiekiakekearkrlrfleldlaslksvkkfveevkks 193
+                                                                                             +e+++++a+  +++     +e+d++s +s+ ++ + v ++
+  222783at7147_2530218_0:00132c|maker-NC_050203.1_RagTag-snap-gene-640.3-mRNA-1:12-713|+  41 QETVSSLAATGDNG----AYEMDVSSGESIDEVLKAVVAR 76 
+                                                                                             *******9877765....479******************* PP
+
+                                                                                   35253 194 vkhidyliln.agvfalpy..tltedglettfqvshlshf 230
+                                                                                             +k+   +++n ag+    +   + e ++++ ++v+   ++
+  222783at7147_2530218_0:00132c|maker-NC_050203.1_RagTag-snap-gene-640.3-mRNA-1:12-713|+  77 YKKPPTIVVNsAGITRDNFllKMPESDFDAVINVNLKGTW 116
+                                                                                             ***9999998456654444115678888888888766665 PP
+
+                                                                                   35253 231 yltlel.eslldhk..srivvvsseshrfanlpadnlt 265
+                                                                                              + ++  +++++h+    +v vss   r  n+ ++n +
+  222783at7147_2530218_0:00132c|maker-NC_050203.1_RagTag-snap-gene-640.3-mRNA-1:12-713|+ 117 LVLQRFgRAMIEHElaGSMVNVSSIVARTGNIGQSNYS 154
+                                                                                             55554424566664225688888888888888777665 PP
+
+>> 222783at7147_13632_0:0027b7|maker-NC_050202.1_RagTag-snap-gene-305.11-mRNA-1:90-692|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   31.5   0.1   1.5e-10   7.4e-09     113     205 ..      14     109 ..      10     164 .. 0.82
+
+  Alignments for each domain:
+  == domain 1  score: 31.5 bits;  conditional E-value: 1.5e-10
+                                                                                  35253 113 dlsgklavitGanvGiGfetarslalhgcevilacrnrks 152
+                                                                                             l+gk++ itGa++GiG + a +la hg+++ +++rn + 
+  222783at7147_13632_0:0027b7|maker-NC_050202.1_RagTag-snap-gene-305.11-mRNA-1:90-692|+  14 SLRGKVVWITGASSGIGRDLAIALARHGVKLCISARNISE 53 
+                                                                                            599**********************************987 PP
+
+                                                                                  35253 153 teeaiek...iakekearkrlrfleldlaslksvkkfvee 189
+                                                                                              +  +     ++     + +  le+d+  l+  +++ + 
+  222783at7147_13632_0:0027b7|maker-NC_050202.1_RagTag-snap-gene-305.11-mRNA-1:90-692|+  54 LLKVKQAciaQSNGSLGPNDVYVLEMDMLHLNHHNDYFNM 93 
+                                                                                            55444331003444455689999***************** PP
+
+                                                                                  35253 190 vkksvkhidylilnag 205
+                                                                                            v +++k +d+l+ nag
+  222783at7147_13632_0:0027b7|maker-NC_050202.1_RagTag-snap-gene-305.11-mRNA-1:90-692|+  94 VLDHFKTVDILVNNAG 109
+                                                                                            ***************9 PP
+
+>> 222783at7147_263140_0:000808|maker-NC_050203.1_RagTag-snap-gene-201.11-mRNA-1:3-665|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   31.0   0.1   2.1e-10   1.1e-08     115     208 ..       4      95 ..       1     114 [. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 31.0 bits;  conditional E-value: 2.1e-10
+                                                                                  35253 115 sgklavitGanvGiGfetarslalhgcevilacrnrkste 154
+                                                                                            +gk+av+tGa++GiG    + la  g   i  +r  +  e
+  222783at7147_263140_0:000808|maker-NC_050203.1_RagTag-snap-gene-201.11-mRNA-1:3-665|+   4 NGKVAVVTGASSGIGAAIVKDLAKAGMITIGLARRVERVE 43 
+                                                                                            79***********************987776667666666 PP
+
+                                                                                  35253 155 eaiekiakekearkrlrfleldlaslksvkkfveevkksv 194
+                                                                                            +  + + k  ea +rl  +++d++  + +++  ++++++ 
+  222783at7147_263140_0:000808|maker-NC_050203.1_RagTag-snap-gene-201.11-mRNA-1:3-665|+  44 QLKKDLPK--EAAARLYAMKCDVSVETDIERTFQRIHDTH 81 
+                                                                                            66666655..567899************************ PP
+
+                                                                                  35253 195 khidylilnagvfa 208
+                                                                                              +d+l+ nag++ 
+  222783at7147_263140_0:000808|maker-NC_050203.1_RagTag-snap-gene-201.11-mRNA-1:3-665|+  82 GGVDVLVNNAGILR 95 
+                                                                                            ***********985 PP
+
+>> 222783at7147_139045_0:000463|maker-NC_050202.1_RagTag-snap-gene-816.78-mRNA-1:138-926|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   28.0   0.1   1.8e-09   8.8e-08     111     242 ..      26     155 ..      15     188 .. 0.82
+
+  Alignments for each domain:
+  == domain 1  score: 28.0 bits;  conditional E-value: 1.8e-09
+                                                                                    35253 111 gkdlsgklavitGanvGiGfetarslalhgcevilacrnr 150
+                                                                                              +k l+g++a + G+  G+G++ a  la  g++v  ac + 
+  222783at7147_139045_0:000463|maker-NC_050202.1_RagTag-snap-gene-816.78-mRNA-1:138-926|+  26 AKSLTGEVAAVVGSGRGVGYDLAIQLAELGVKV--ACIDV 63 
+                                                                                              799************************999776..9*999 PP
+
+                                                                                    35253 151 ksteeaiekiakekearkrlrfleldlaslksvkkfveev 190
+                                                                                              k+t++ +  ++k ++a+     +e+d++    +++ v  +
+  222783at7147_139045_0:000463|maker-NC_050202.1_RagTag-snap-gene-816.78-mRNA-1:138-926|+  64 KTTDNDLL-VKKIQSAGGVACAYECDVTKQAEINRTVAAI 102
+                                                                                              99999875.444455555555669**************** PP
+
+                                                                                    35253 191 kksvkhidylilnagvfalpytlted.glettfqvshlsh 229
+                                                                                               +s+  i +l     v +    +te   +e t++v  +sh
+  222783at7147_139045_0:000463|maker-NC_050202.1_RagTag-snap-gene-816.78-mRNA-1:138-926|+ 103 ESSLGTISMLFHSCNVPSARSLVTEPpPIEVTLNVGVVSH 142
+                                                                                              ****************999999998637************ PP
+
+                                                                                    35253 230 fyltleleslldh 242
+                                                                                              f l   +   +++
+  222783at7147_139045_0:000463|maker-NC_050202.1_RagTag-snap-gene-816.78-mRNA-1:138-926|+ 143 FLLLEAILPKMKK 155
+                                                                                              *998776544443 PP
+
+>> 222783at7147_139047_0:00145d|maker-NC_050203.1_RagTag-snap-gene-677.4-mRNA-1:30-668|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   27.6   0.0   2.3e-09   1.2e-07     116     291 ..       2     184 ..       1     196 [. 0.75
+
+  Alignments for each domain:
+  == domain 1  score: 27.6 bits;  conditional E-value: 2.3e-09
+                                                                                  35253 116 gklavitGanvGiGfetarslalhgcevila....crnrk 151
+                                                                                            g+++v+tGa +G+G e a  +a  g++v++       + +
+  222783at7147_139047_0:00145d|maker-NC_050203.1_RagTag-snap-gene-677.4-mRNA-1:30-668|+   2 GRVVVVTGAGAGLGREYALLFASRGAKVVVNdlggNFHGQ 41 
+                                                                                            99***************************96222234567 PP
+
+                                                                                  35253 152 steeaiekiakekearkrlrfleldlaslksvkkfveevk 191
+                                                                                              ++a +k+++e +a   +     d  s+    k++++  
+  222783at7147_139047_0:00145d|maker-NC_050203.1_RagTag-snap-gene-677.4-mRNA-1:30-668|+  42 GKSNAADKVVEEIRAAGGVA--VADYNSVVEGDKIIQTAL 79 
+                                                                                            78899999999988877665..568899999********* PP
+
+                                                                                  35253 192 ksvkhidylilnagvfalpy.tltedglettfqvshlshf 230
+                                                                                            +s+ +id+l+ nag++     +  +d+  + +   hl+  
+  222783at7147_139047_0:00145d|maker-NC_050203.1_RagTag-snap-gene-677.4-mRNA-1:30-668|+  80 ESFGRIDVLVNNAGILRDRSvARISDEDWNLIHDVHLKGS 119
+                                                                                            ***************9754313344444444555688888 PP
+
+                                                                                  35253 231 yltlele.sll..dhksrivvvsseshrfanlpadnlteq 267
+                                                                                            +lt++    ++  ++  ri++ ss+s  + n+ + n +  
+  222783at7147_139047_0:00145d|maker-NC_050203.1_RagTag-snap-gene-677.4-mRNA-1:30-668|+ 120 FLTTRAAwPVMkkQNYGRIIMTSSNSGVYGNFGQANYSAA 159
+                                                                                            88877652444113457*****************999999 PP
+
+                                                                                  35253 268 klspp.aekywsmmaynnaklcnvl 291
+                                                                                            kl     ++  ++    n   cnv+
+  222783at7147_139047_0:00145d|maker-NC_050203.1_RagTag-snap-gene-677.4-mRNA-1:30-668|+ 160 KLGLVgLANTVAIEGAKNNIHCNVI 184
+                                                                                            9865413444555555555567776 PP
+
+>> 222783at7147_42026_0:001c50|augustus_masked-NC_050203.1_RagTag-processed-gene-219.47-mRNA-1:21-674|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   27.2   0.2     3e-09   1.5e-07     118     207 ..       1      88 [.       1     106 [. 0.83
+
+  Alignments for each domain:
+  == domain 1  score: 27.2 bits;  conditional E-value: 3e-09
+                                                                                                 35253 118 lavitGanvGiGfetarslalhgcevilacrnrksteeai 157
+                                                                                                           +a++tGa++GiG  t ++la  g   +  +r  +     +
+  222783at7147_42026_0:001c50|augustus_masked-NC_050203.1_RagTag-processed-gene-219.47-mRNA-1:21-674|+   1 VAIVTGASSGIGAATVKALANAGMITFGLARRVER----V 36 
+                                                                                                           79******************998755444444444....4 PP
+
+                                                                                                 35253 158 ekiakekea..rkrlrfleldlaslksvkkfveevkksvk 195
+                                                                                                           e++++e +a  r+rl+ +++d++  + +  + ++v +++ 
+  222783at7147_42026_0:001c50|augustus_masked-NC_050203.1_RagTag-processed-gene-219.47-mRNA-1:21-674|+  37 EELKSELPAdvRDRLHAVQCDITKEEDILAAFRQVEEKCG 76 
+                                                                                                           55555544322789************************** PP
+
+                                                                                                 35253 196 hidylilnagvf 207
+                                                                                                            +d+li nagv 
+  222783at7147_42026_0:001c50|augustus_masked-NC_050203.1_RagTag-processed-gene-219.47-mRNA-1:21-674|+  77 GVDVLINNAGVA 88 
+                                                                                                           **********95 PP
+
+>> 222783at7147_343691_0:000716|maker-NC_050203.1_RagTag-snap-gene-201.10-mRNA-1:21-716|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   27.0   0.4   3.5e-09   1.8e-07     118     207 ..       1      88 [.       1      99 [. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 27.0 bits;  conditional E-value: 3.5e-09
+                                                                                   35253 118 lavitGanvGiGfetarslalhgcevilacrnrksteeai 157
+                                                                                             +av+tGa++GiG    + la  g   i  +r  +  e+  
+  222783at7147_343691_0:000716|maker-NC_050203.1_RagTag-snap-gene-201.10-mRNA-1:21-716|+   1 VAVVTGASSGIGAAIVKDLAKAGMITIGLARRVERVEQLK 40 
+                                                                                             79********************998887777777777777 PP
+
+                                                                                   35253 158 ekiakekearkrlrfleldlaslksvkkfveevkksvkhi 197
+                                                                                             + ++ke  a +rl+ +++d++  + +++  ++++++   +
+  222783at7147_343691_0:000716|maker-NC_050203.1_RagTag-snap-gene-201.10-mRNA-1:21-716|+  41 KDLSKE--AAARLHAMKCDVSVETDIERTFQRIHDTHGGV 78 
+                                                                                             777665..6689**************************** PP
+
+                                                                                   35253 198 dylilnagvf 207
+                                                                                             d+l+ nag++
+  222783at7147_343691_0:000716|maker-NC_050203.1_RagTag-snap-gene-201.10-mRNA-1:21-716|+  79 DVLVNNAGIV 88 
+                                                                                             ********96 PP
+
+>> 222783at7147_174621_0:00311e|maker-NC_050203.1_RagTag-snap-gene-876.21-mRNA-1:135-791|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   21.5   0.0   1.6e-07     8e-06     115     194 ..       7      81 ..       4     109 .. 0.77
+   2 ?   -2.3   0.0       2.9   1.4e+02     282     315 ..     159     192 ..     147     211 .. 0.65
+
+  Alignments for each domain:
+  == domain 1  score: 21.5 bits;  conditional E-value: 1.6e-07
+                                                                                    35253 115 sgklavitGanvGiGfetarslalhgcevilacrnrkste 154
+                                                                                               g+ avitG++ GiG   a  la  g +v+l +rn+++ +
+  222783at7147_174621_0:00311e|maker-NC_050203.1_RagTag-snap-gene-876.21-mRNA-1:135-791|+   7 YGQWAVITGSSDGIGKGYANYLASQGMKVMLIARNEAKLQ 46 
+                                                                                              6899*********************************999 PP
+
+                                                                                    35253 155 eaiekiakekearkrlrfleldlaslksvkkfveevkksv 194
+                                                                                              +  e+i++++ +++++      +a +   +++ e++ +++
+  222783at7147_174621_0:00311e|maker-NC_050203.1_RagTag-snap-gene-876.21-mRNA-1:135-791|+  47 RVAEEIVAKHGTETKIL-----VADFSQGEHIFERLETEL 81 
+                                                                                              99999998887776654.....344445555555555555 PP
+
+  == domain 2  score: -2.3 bits;  conditional E-value: 2.9
+                                                                                    35253 282 ynnaklcnvlfaaelakrwkergisvfslhPGnl 315
+                                                                                              y  +k     f+  l ++    gi   ++ PG +
+  222783at7147_174621_0:00311e|maker-NC_050203.1_RagTag-snap-gene-876.21-mRNA-1:135-791|+ 159 YAATKAYMTSFSLALREEVTPYGIECQTVSPGYV 192
+                                                                                              5555555556666666666666776666666653 PP
+
+>> 343418at7147_2498891_0:002f79|augustus_masked-NC_050203.1_RagTag-processed-gene-81.7-mRNA-1:39-812|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   -2.1   0.0       2.4   1.2e+02      71      99 ..       2      31 ..       1      38 [. 0.61
+   2 !   20.0   0.0   4.5e-07   2.3e-05      10      45 ..      87     122 ..      80     165 .. 0.80
+
+  Alignments for each domain:
+  == domain 1  score: -2.1 bits;  conditional E-value: 2.4
+                                                                                                 35253 71 ktkqktyidPrlafaveea.pliaevrqrf 99
+                                                                                                          +t+++t+ dPr++  +e    + ++v   f
+  343418at7147_2498891_0:002f79|augustus_masked-NC_050203.1_RagTag-processed-gene-81.7-mRNA-1:39-812|+  2 NTRTTTWEDPRITAMQESLfQQQSSVETLF 31
+                                                                                                          577889999998876665413344555555 PP
+
+  == domain 2  score: 20.0 bits;  conditional E-value: 4.5e-07
+                                                                                                 35253  10 lppgweeratddglvlyvnkqtkttqwthPrtgksk 45 
+                                                                                                           lp gwee  t++g  +y+n+ t++t w  Pr +++ 
+  343418at7147_2498891_0:002f79|augustus_masked-NC_050203.1_RagTag-processed-gene-81.7-mRNA-1:39-812|+  87 LPEGWEEGITEKGERYYINHATRSTTWRDPRLSNQD 122
+                                                                                                           899999999999999999999999999999977654 PP
+
+>> 222783at7147_29031_0:0029c1|maker-NC_050203.1_RagTag-snap-gene-876.23-mRNA-1:117-707|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   18.9   0.1     1e-06   5.1e-05     116     171 ..      11      66 ..       6     196 .. 0.81
+
+  Alignments for each domain:
+  == domain 1  score: 18.9 bits;  conditional E-value: 1e-06
+                                                                                   35253 116 gklavitGanvGiGfetarslalhgcevilacrnrkstee 155
+                                                                                             g+ avitGa+ GiG   a  la    +v+l +rn+++ ++
+  222783at7147_29031_0:0029c1|maker-NC_050203.1_RagTag-snap-gene-876.23-mRNA-1:117-707|+  11 GEWAVITGASDGIGKGYAEYLARKRMNVVLIARNEHKLNR 50 
+                                                                                             788********************************99888 PP
+
+                                                                                   35253 156 aiekiakekearkrlr 171
+                                                                                               ++++++ + r+++ 
+  222783at7147_29031_0:0029c1|maker-NC_050203.1_RagTag-snap-gene-876.23-mRNA-1:117-707|+  51 VATELTQKYSIRTKVV 66 
+                                                                                             8888887776666553 PP
+
+>> 222783at7147_265458_0:001577|maker-NC_050202.1_RagTag-snap-gene-373.81-mRNA-1:99-821|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   19.2   0.3   8.4e-07   4.2e-05     114     216 ..       3     102 ..       1     153 [. 0.81
+
+  Alignments for each domain:
+  == domain 1  score: 19.2 bits;  conditional E-value: 8.4e-07
+                                                                                   35253 114 lsgklavitGanvGiGfetarslalhgcevilacrnrkst 153
+                                                                                              +gk+av+tGa+  iG   a  l+  g  v   +r r++ 
+  222783at7147_265458_0:001577|maker-NC_050202.1_RagTag-snap-gene-373.81-mRNA-1:99-821|+   3 WHGKVAVVTGASGAIGGAIAVELVKAGMIVCALSRRRDKV 42 
+                                                                                             69****************9999999998887777877777 PP
+
+                                                                                   35253 154 eeaiekiakekearkrlrfleldlaslksvkkfveevkks 193
+                                                                                             e+   ++    +    l+++e+d++    +k +   + ++
+  222783at7147_265458_0:001577|maker-NC_050202.1_RagTag-snap-gene-373.81-mRNA-1:99-821|+  43 EKLRVSLF---DVAGTLNYVECDITVEDDIKYAFGWIENT 79 
+                                                                                             66544444...456689*********************** PP
+
+                                                                                   35253 194 vkhidylilnagvfalpytlted 216
+                                                                                             +  +d+l+ nag+++    + ++
+  222783at7147_265458_0:001577|maker-NC_050202.1_RagTag-snap-gene-373.81-mRNA-1:99-821|+  80 YGGVDMLVNNAGIITKCLLTEKN 102
+                                                                                             *************9866544444 PP
+
+>> 222783at7147_343691_0:000716|augustus_masked-NC_050202.1_RagTag-processed-gene-638.24-mRNA-1:3-701|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   14.9   0.0   1.6e-05   0.00081     114     210 ..       1      91 [.       1     225 [. 0.71
+
+  Alignments for each domain:
+  == domain 1  score: 14.9 bits;  conditional E-value: 1.6e-05
+                                                                                                 35253 114 lsgklavitGanvGiGfetarslalhgcevilacrnrkst 153
+                                                                                                           l++ +a++tG  +G+G  t   +a  g +v+l     ++ 
+  222783at7147_343691_0:000716|augustus_masked-NC_050202.1_RagTag-processed-gene-638.24-mRNA-1:3-701|+   1 LKNAVALVTGGASGLGRATVERFARAGYNVLLCDLPTSKG 40 
+                                                                                                           6788**************************9976666555 PP
+
+                                                                                                 35253 154 eeaiekiakekearkrlrfleldlaslksvkkfveevkks 193
+                                                                                                           +e        ke ++++ ++ +d+ s k v+ + +  k++
+  222783at7147_343691_0:000716|augustus_masked-NC_050202.1_RagTag-processed-gene-638.24-mRNA-1:3-701|+  41 NEVA------KELGEKVVYVPVDVLSEKDVTGALDLAKSK 74 
+                                                                                                           5533......4567899*********************** PP
+
+                                                                                                 35253 194 vkhidylilnagvfalp 210
+                                                                                                           + ++d+ +  ag+    
+  222783at7147_343691_0:000716|augustus_masked-NC_050202.1_RagTag-processed-gene-638.24-mRNA-1:3-701|+  75 FGRLDVSVNCAGIAVAV 91 
+                                                                                                           *****999989874333 PP
+
+>> 343418at7147_30069_0:002fad|augustus_masked-NC_050203.1_RagTag-processed-gene-81.6-mRNA-1:0-839|+  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?    9.8   0.0    0.0006      0.03       9      28 ..     261     280 .]     257     280 .] 0.94
+
+  Alignments for each domain:
+  == domain 1  score: 9.8 bits;  conditional E-value: 0.0006
+                                                                                              35253   9 elppgweeratddglvlyvn 28 
+                                                                                                        elppgwe+  t+dg ++y++
+  343418at7147_30069_0:002fad|augustus_masked-NC_050203.1_RagTag-processed-gene-81.6-mRNA-1:0-839|+ 261 ELPPGWEQAKTQDGRIYYIK 280
+                                                                                                        9*****************95 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (399 nodes)
+Target sequences:                       1803  (587004 residues searched)
+Passed MSV filter:                        91  (0.0504714); expected 36.1 (0.02)
+Passed bias filter:                       68  (0.0377149); expected 36.1 (0.02)
+Passed Vit filter:                        39  (0.0216306); expected 1.8 (0.001)
+Passed Fwd filter:                        36  (0.0199667); expected 0.0 (1e-05)
+Initial search space (Z):               1803  [actual number of targets]
+Domain search space  (domZ):              36  [number of targets reported over threshold]
+# CPU time: 0.15u 0.00s 00:00:00.15 Elapsed: 00:00:00.14
+# Mc/sec: 1625.09
+//
+[ok]

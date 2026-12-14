@@ -1,0 +1,20 @@
+#                                                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+snap-NC_050202.1_RagTag-processed-gene-152.21-mRNA-1 -            530 281723               -            327    2e-155  517.0  35.3   1   6      0.31   2.9e+03   -2.8   0.0   141   168    22    49    20    50 0.82 protein AED:0.03 eAED:0.03 QI:0|0|0|1|1|1|5|0|530
+snap-NC_050202.1_RagTag-processed-gene-152.21-mRNA-1 -            530 281723               -            327    2e-155  517.0  35.3   2   6  1.3e-127  1.3e-123  412.5  16.5     1   211    53   266    53   275 0.96 protein AED:0.03 eAED:0.03 QI:0|0|0|1|1|1|5|0|530
+snap-NC_050202.1_RagTag-processed-gene-152.21-mRNA-1 -            530 281723               -            327    2e-155  517.0  35.3   3   6   4.6e-05      0.44    9.8   0.1   204   231   279   306   276   317 0.81 protein AED:0.03 eAED:0.03 QI:0|0|0|1|1|1|5|0|530
+snap-NC_050202.1_RagTag-processed-gene-152.21-mRNA-1 -            530 281723               -            327    2e-155  517.0  35.3   4   6   4.5e-29   4.3e-25   88.7   0.6   229   286   331   390   312   397 0.87 protein AED:0.03 eAED:0.03 QI:0|0|0|1|1|1|5|0|530
+snap-NC_050202.1_RagTag-processed-gene-152.21-mRNA-1 -            530 281723               -            327    2e-155  517.0  35.3   5   6     0.063   5.9e+02   -0.5   0.1   281   302   405   426   402   437 0.80 protein AED:0.03 eAED:0.03 QI:0|0|0|1|1|1|5|0|530
+snap-NC_050202.1_RagTag-processed-gene-152.21-mRNA-1 -            530 281723               -            327    2e-155  517.0  35.3   6   6   3.5e-07    0.0033   16.8   0.0   291   323   456   487   442   491 0.79 protein AED:0.03 eAED:0.03 QI:0|0|0|1|1|1|5|0|530
+maker-NC_050201.1_RagTag-snap-gene-61.77-mRNA-1      -            538 281723               -            327   4.6e-40  137.9   5.0   1   1   8.5e-44     8e-40  137.1   5.0     2   192    49   236    48   266 0.93 protein AED:0.02 eAED:0.68 QI:0|0|0|1|0.5|0.8|5|0|538
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/281723at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/281723at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/281723at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:08:12 2026
+# [ok]

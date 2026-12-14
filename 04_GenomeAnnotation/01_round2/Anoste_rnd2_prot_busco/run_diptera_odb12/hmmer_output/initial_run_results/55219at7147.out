@@ -1,0 +1,15 @@
+#                                                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050202.1_RagTag-augustus-gene-829.52-mRNA-1 -            589 55219                -            688         0 1244.5   0.2   1   1         0         0 1244.3   0.2    97   687     1   585     1   586 0.99 protein AED:0.08 eAED:0.11 QI:0|0|0|1|0.66|0.5|4|0|589
+maker-NC_050202.1_RagTag-augustus-gene-829.53-mRNA-1 -            103 55219                -            688   1.5e-13   50.0   0.0   1   1   1.8e-17   1.7e-13   49.8   0.0     1    79    18   103    18   103 0.72 protein AED:0.60 eAED:0.85 QI:0|0|0|0.66|0|0|3|0|103
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/55219at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/55219at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/55219at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:11:13 2026
+# [ok]

@@ -1,0 +1,63 @@
+# hmmsearch :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query HMM file:                  /usr/local/share/busco_databases/diptera_odb12/hmms/994at7147.hmm
+# target sequence database:        /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta
+# per-dom hits tabular output:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/994at7147.out
+# number of worker threads:        1
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       994  [M=196]
+Scores for complete sequences (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Sequence                                        Description
+    ------- ------ -----    ------- ------ -----   ---- --  --------                                        -----------
+   3.2e-122  405.6   1.1   3.7e-122  405.4   1.1    1.0  1  maker-NC_050202.1_RagTag-snap-gene-347.6-mRNA-1  protein AED:0.00 eAED:0.00 QI:0|
+
+
+Domain annotation for each sequence (and alignments):
+>> maker-NC_050202.1_RagTag-snap-gene-347.6-mRNA-1  protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|2|0|235
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  405.4   1.1    2e-126  3.7e-122       4     196 .]      42     234 ..      39     234 .. 0.98
+
+  Alignments for each domain:
+  == domain 1  score: 405.4 bits;  conditional E-value: 2e-126
+                                              994   4 aakkklkstlyyvtaagvlvvglsyaavplyrlfcqaysyggttsqghdaekvekmkkiedr 65 
+                                                      + + +++st+yyv+aagvl+vglsyaavplyr+fcqaysyggttsqghdaekve+m+k++dr
+  maker-NC_050202.1_RagTag-snap-gene-347.6-mRNA-1  42 ERNFRIRSTVYYVAAAGVLTVGLSYAAVPLYRMFCQAYSYGGTTSQGHDAEKVESMQKVKDR 103
+                                                      66889********************************************************* PP
+
+                                              994  66 vlkirfnadiaasmrwnfkpqqyeikvvpgetalafytaknptdkpvigistynvipfeaga 127
+                                                      vlki+fnadi+asmrwnfkpqq+eikvvpgetalafy+aknptd+pv+gistynvipfeaga
+  maker-NC_050202.1_RagTag-snap-gene-347.6-mRNA-1 104 VLKIKFNADIGASMRWNFKPQQTEIKVVPGETALAFYSAKNPTDHPVVGISTYNVIPFEAGA 165
+                                                      ************************************************************** PP
+
+                                              994 128 yfnkiqcfcfeeqqlnpheevdmpvffyidpefvkdpklelvdtitlsytffeakeglklnl 189
+                                                      yfnkiqcfcfeeqqlnpheevd+pvffyidpef++dpk+elvd+itlsytffe+k+g+++++
+  maker-NC_050202.1_RagTag-snap-gene-347.6-mRNA-1 166 YFNKIQCFCFEEQQLNPHEEVDLPVFFYIDPEFIEDPKMELVDSITLSYTFFESKDGVNIQM 227
+                                                      ************************************************************** PP
+
+                                              994 190 psyakkh 196
+                                                      p y kkh
+  maker-NC_050202.1_RagTag-snap-gene-347.6-mRNA-1 228 PVYGKKH 234
+                                                      ***9987 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (196 nodes)
+Target sequences:                      18812  (8019627 residues searched)
+Passed MSV filter:                       338  (0.0179673); expected 376.2 (0.02)
+Passed bias filter:                      288  (0.0153094); expected 376.2 (0.02)
+Passed Vit filter:                        10  (0.000531576); expected 18.8 (0.001)
+Passed Fwd filter:                         1  (5.31576e-05); expected 0.2 (1e-05)
+Initial search space (Z):              18812  [actual number of targets]
+Domain search space  (domZ):               1  [number of targets reported over threshold]
+# CPU time: 0.19u 0.01s 00:00:00.20 Elapsed: 00:00:00.13
+# Mc/sec: 12026.68
+//
+[ok]

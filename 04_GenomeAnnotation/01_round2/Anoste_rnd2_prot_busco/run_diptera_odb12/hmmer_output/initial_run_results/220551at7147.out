@@ -1,0 +1,20 @@
+#                                                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                                        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#                                ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+maker-NC_050203.1_RagTag-snap-gene-11.0-mRNA-1       -            461 220551               -            443  3.6e-161  537.2   0.0   1   1  8.9e-165  4.2e-161  537.0   0.0     3   443    11   461     9   461 0.93 protein AED:0.00 eAED:0.39 QI:0|0|0|1|0.25|0.4|5|0|461
+snap-NC_050202.1_RagTag-processed-gene-164.27-mRNA-1 -            628 220551               -            443   7.4e-37  127.6   2.2   1   2       1.2   5.7e+03   -3.9   0.0   163   191    83   111    57   128 0.64 protein AED:0.02 eAED:0.03 QI:0|0|0|1|1|1|3|0|628
+snap-NC_050202.1_RagTag-processed-gene-164.27-mRNA-1 -            628 220551               -            443   7.4e-37  127.6   2.2   2   2   1.3e-39   6.3e-36  124.5   1.4     3   443   146   628   144   628 0.69 protein AED:0.02 eAED:0.03 QI:0|0|0|1|1|1|3|0|628
+maker-NC_050203.1_RagTag-snap-gene-180.48-mRNA-1     -            456 220551               -            443     1e-23   84.2   2.5   1   2   1.1e-24     5e-21   75.4   1.0    10   285    18   277    12   290 0.82 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|4|0|456
+maker-NC_050203.1_RagTag-snap-gene-180.48-mRNA-1     -            456 220551               -            443     1e-23   84.2   2.5   2   2     0.002       9.2    5.3   0.0   400   443   405   454   396   454 0.71 protein AED:0.00 eAED:0.00 QI:0|0|0|1|1|1|4|0|456
+maker-NC_050203.1_RagTag-snap-gene-677.3-mRNA-1      -            758 220551               -            443   2.7e-08   33.4   2.5   1   2   9.3e-07    0.0044   16.3   0.1   113   179   540   605   537   620 0.85 protein AED:0.01 eAED:0.01 QI:0|0|0|1|1|1|4|0|758
+maker-NC_050203.1_RagTag-snap-gene-677.3-mRNA-1      -            758 220551               -            443   2.7e-08   33.4   2.5   2   2   7.8e-07    0.0037   16.5   0.9   223   287   618   679   607   690 0.78 protein AED:0.01 eAED:0.01 QI:0|0|0|1|1|1|4|0|758
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /usr/local/share/busco_databases/diptera_odb12/hmms/220551at7147.hmm
+# Target file:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta
+# Option settings: hmmsearch --domtblout /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/Anoste_rnd2_prot_busco/run_diptera_odb12/hmmer_output/initial_run_results/220551at7147.out --cpu 1 /usr/local/share/busco_databases/diptera_odb12/hmms/220551at7147.hmm /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations/maker2_annotation.proteins.fasta 
+# Current dir:     /home/STUDENTI/marta.verant/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
+# Date:            Tue Dec  1 12:05:22 2026
+# [ok]
