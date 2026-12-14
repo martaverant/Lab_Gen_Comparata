@@ -382,8 +382,8 @@ mv Anoste_rnd3_model_stats.log Anoste_rnd3_repeats.log Anoste_rnd3_prot_busco An
 | **Mean Gene Length (bp) (AGAT)** | 3,548 | 4,408 | 5,713 |
 | **Mean CDS Length (bp) (AGAT)** | 1,747 | 1,281 | 1,257 |
 | **Mean Exons per mRNA (AGAT)** | 4.3 | 3.7 | 3.8 |
-| **BUSCO Proteome (`-m prot`)** | C:91.3% `[S:90.5%, D:0.8%], F:3.0%, M:5.7%` | C:92.1% `[S:91.4%, D:0.8%], F:3.0%, M:4.9%` | C:92.4% `[S:91.6%, D:0.8%], F:2.4%, M:5.2%` |
-| **BUSCO Transcriptome (`-m tran`)** | C:91.3% `[S:90.6%, D:0.7%], F:3.0%, M:5.7%` | C:92.4% `[S:91.6%, D:0.8%], F:3.1%, M:4.5%` | C:93.5% `[S:90.2%, D:3.3%], F:2.3%, M:4.2%` |
+| **BUSCO Proteome (`-m prot`)** | C: 91.3% `[S:90.5%, D:0.8%], F:3.0%, M:5.7%` | C: 92.1% `[S:91.4%, D:0.8%], F:3.0%, M:4.9%` | C: 92.4% `[S:91.6%, D:0.8%], F:2.4%, M:5.2%` |
+| **BUSCO Transcriptome (`-m tran`)** | C: 91.3% `[S:90.6%, D:0.7%], F:3.0%, M:5.7%` | C: 92.4% `[S:91.6%, D:0.8%], F:3.1%, M:4.5%` | C: 93.5% `[S:90.2%, D:3.3%], F:2.3%, M:4.2%` |
 
 
 
