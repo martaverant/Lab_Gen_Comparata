@@ -336,8 +336,10 @@ maker -base Anoste_rnd2
 First, we created a symbolic link to the compressed archive and then extracted it: 
 
 ```bash
+cd ~/Lab_Gen_Comparata/04_GenomeAnnotation
 ln -s /home/PERSONALE/mirko.martini3/Lab_CompGeno/maker_annotations.tar.gz .
 tar -z -xf maker_annotations.tar.gz
+cd annotations/
 ```
 
 ### MAKER Round 2 and MAKER Round 3: Run BUSCO and AGAT for Quality Control
@@ -362,17 +364,12 @@ busco -m prot -l $BUSCO/diptera_odb12 -c 8 -o Anoste_rnd3_prot_busco -i maker3_a
 busco -m tran -l $BUSCO/diptera_odb12 -c 8 -o Anoste_rnd3_tran_busco -i maker3_annotation.transcripts.fasta
 ```
 
-#### Move the Results into the Folders 01_round2 and 02_round3 (DEVO ANCORA FARLO) E ANCHE SALVARLO!!!
-```bash
-mv Anoste_rnd2_model_stats.log ../01_round2/
-mv Anoste_rnd2_repeats.log ../01_round2/
-mv Anoste_rnd2_prot_busco ../01_round2/
-mv Anoste_rnd2_tran_busco ../01_round2/
+#### Move the Results into the Folders 01_round2 and 02_round3
+Organize the generated AGAT logs and BUSCO output folders into their respective round directories (and upload the .log files plus the small short_summary.*.txt files to GitHub):
 
-mv Anoste_rnd3_model_stats.log ../02_round3/
-mv Anoste_rnd3_repeats.log ../02_round3/
-mv Anoste_rnd3_prot_busco ../02_round3/
-mv Anoste_rnd3_tran_busco ../02_round3/
+```bash
+mv Anoste_rnd2_model_stats.log Anoste_rnd2_repeats.log Anoste_rnd2_prot_busco Anoste_rnd2_tran_busco ../01_round2/
+mv Anoste_rnd3_model_stats.log Anoste_rnd3_repeats.log Anoste_rnd3_prot_busco Anoste_rnd3_tran_busco ../02_round3/
 ```
 
 ## Summary and Round Comparison 
@@ -382,11 +379,14 @@ mv Anoste_rnd3_tran_busco ../02_round3/
 
 ## Copy Best Round into Dataset
 After verifying the best result from BUSCO and AGAT, copy the protein file into the proteomes dataset folder: 
+>(Note: Round 3 in Mirko's archive was generated using additional transcriptome data and contains multiple isoforms, which slightly lowered its completeness compared to Round 2 therefore, Round 2 (`maker2_annotation.proteins.fasta`) was selected as our final proteome for comparative genomics.)
 
 ```bash
 cd ~/Lab_Gen_Comparata/04_GenomeAnnotation/annotations
 cp maker2_annotation.proteins.fasta ../../00_data/02_proteoms/Anoste.faa
 ```
+
+> **Next steps:** See [`00_data/README.md`](../00_data/README.md) for how to prepare the comparative dataset and proceed with the genome comparison.
 
 
 
