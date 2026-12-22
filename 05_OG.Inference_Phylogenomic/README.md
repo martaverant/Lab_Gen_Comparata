@@ -195,3 +195,80 @@ done
 #### Parameters
 - `--auto`: Automatically selects the optimal alignment strategy (e.g., L-INS-i, FFT-NS-i, or FFT-NS-2) based on dataset size and sequence length.
 - `--anysymbol`: Ensures non-standard amino acid characters (such as `U`, `X`, `B`, `Z`) are accepted without raising errors.
+
+
+### Trim Multiple Sequence Alignments with `BMGE`
+After aligning the 200 randomly selected single-copy orthogroups with `MAFFT`, we remove poorly aligned, highly variable, and gap-rich positions using **BMGE V2.0**. For options check `bmge --help`.
+First, deactivate the `sequence` environment (BMGE V2.0 runs outside it), create the `01_trimmed/` output directory inside `00_orthogroups/`, and move into `00_alignments/`:
+
+```bash
+# Deactivate the 'sequence' environment to use BMGE V2.0
+conda deactivate
+
+# Create output directory and move into 00_alignments/
+cd ~/Lab_Gen_Comparata/05_OG.Inference_Phylogenomic/05_tree/00_species/00_orthogroups
+mkdir 01_trimmed
+cd 00_alignments/
+
+# Trim all 200 aligned orthogroup files
+for aln in *; do
+    bmge -i "$aln" -t AA -m BLOSUM62 -e 0.5 -g 0.4 -of ../01_trimmed/${aln/_aligned.faa/_trimmed.faa};
+done
+```
+
+#### Parameter Breakdown (`bmge`)
+- `-i "$aln"`: Input aligned FASTA file.
+- `-t AA`: Sequence type (amino acids).
+- `-m BLOSUM62`: Substitution matrix used to score amino acid similarities.
+- `-e 0.5`: Maximum entropy value threshold (default: `0.5`).
+- `-g 0.4`: Maximum gap rate allowed per character/position (default: `0.5`).
+- `-of`: Output file path, replacing `_aligned.faa` with `_trimmed.faa`.
+
+
+### Reconstruct the Species Tree with `IQ-TREE`
+
+Move back to `00_species/`, activate the `tree` environment and launch **IQ-TREE** on the trimmed alignments:
+
+```bash
+cd ~/Lab_Gen_Comparata/05_OG.Inference_Phylogenomic/05_tree/00_species
+conda activate tree
+
+iqtree -m TESTNEW -b 100 -s 00_orthogroups/01_trimmed --prefix species_tree -nt 10
+```
+
+*(Note: At the start of the run, IQ-TREE checks all orthogroups and sequences; seeing `Failed!` messages here is normal. Additional option noted in class: `-msub nuclear`.)*
+
+
+### Reduce Dataset to 100 Orthogroups & Rerun `IQ-TREE` (22/12/2026)
+
+Because the initial `IQ-TREE` run on 200 orthogroups was taking too long, we interrupted it (`Ctrl+C`), randomly deleted 100 trimmed orthogroup files, and restarted the analysis with a restricted substitution model set (`-mset LG`):
+
+```bash
+# 1. Stop the running IQ-TREE job with Ctrl+C
+
+# 2. Move into 01_trimmed/ and preview 100 randomly selected files
+cd ~/Lab_Gen_Comparata/05_OG.Inference_Phylogenomic/05_tree/00_species/00_orthogroups/01_trimmed
+for i in $(ls | shuf -n 100); do echo "$i"; done
+
+# 3. Delete 100 randomly selected orthogroup files
+for i in $(ls | shuf -n 100); do rm "$i"; done
+
+# 4. Verify that 100 trimmed alignment files remain
+ls | wc -l
+
+# 5. Return to 00_species/ and rerun IQ-TREE
+cd ../..
+iqtree -m TESTNEW -b 100 -s 00_orthogroups/01_trimmed --prefix species_tree -nt 10 -mset LG -redo
+```
+
+#### Parameter Breakdown (`iqtree`)
+- `-m TESTNEW`: Automatically selects the best-fitting substitution model.
+- `-b 100`: Performs 100 bootstrap replicates.
+- `-s 00_orthogroups/01_trimmed`: Input directory containing the trimmed alignments.
+- `--prefix species_tree`: Prefix for all output files (including `species_tree.treefile`).
+- `-nt 10`: Number of CPU threads.
+- `-mset LG`: Restricts model selection to the `LG` substitution matrix to speed up computation.
+- `-redo`: Overwrites previous output files from the interrupted run.
+
+
+>*Note: Once `IQ-TREE` has finished running, the species tree will be located at `05_OG.Inference_Phylogenomic/05_tree/00_species/species_tree.treefile` and can be calibrated in the next folder (`06_DivergenceTime_Estimation`) using `calibration.txt` file.*
