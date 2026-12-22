@@ -33,7 +33,7 @@ cut -f2 diptera_dataset.tsv | sed 's/_/ /g'
 ### Step 3: Save the Species List as a `.txt` File
 
 1. Copy the printed species names (one species per line).
-2. Paste them into any plain text editor on your computer.
+2. Paste them into any plain text editor on your computer and add Anopheles stephensi. 
 3. Save the file as a plain `.txt` file (e.g., `species_list.txt`).
 
 ### Step 4: Upload to `timetree.org` & Inspect the Consensus Tree
@@ -59,10 +59,10 @@ Format each valid internal node on its own line:
 taxon1,taxon2	estimated_time
 ```
 
-* **Node definition (column 1):** List the species defining the node separated by commas (`,`), in the order they appear in the tree.
-* **Delimiter:** Separate the node definition from the time value with a **tab** (`\t`).
-* **Divergence time (column 2):** Enter the **Estimated Time** (or adjusted time) reported by TimeTree.
-* Include all available nodes **except** those involving `*`-marked substitute species.
+- **Node definition (column 1):** List the species defining the node separated by commas (`,`), in the order they appear in the tree.
+- **Delimiter:** Separate the node definition from the time value with a **tab** (`\t`).
+- **Divergence time (column 2):** Enter the **Estimated Time** (or adjusted time) reported by TimeTree.
+- Include all available nodes **except** those involving `*`-marked substitute species.
 
 Verify the file structure:
 
