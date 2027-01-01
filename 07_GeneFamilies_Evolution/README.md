@@ -60,7 +60,7 @@ mv 05_OG.Inference_Phylogenomic/family_count.tsv 07_GeneFamilies_Evolution/
 ls -lh 07_GeneFamilies_Evolution/
 ```
 
-## 2. Theory & Workflow for `CAFE v5` (22/12/2026)
+## 2. Theory & Workflow for `CAFE v5`
 
 ### Biological & Statistical Background
 
