@@ -239,7 +239,7 @@ iqtree -m TESTNEW -b 100 -s 00_orthogroups/01_trimmed --prefix species_tree -nt 
 *(Note: At the start of the run, IQ-TREE checks all orthogroups and sequences; seeing `Failed!` messages here is normal. Additional option noted in class: `-msub nuclear`.)*
 
 
-### Reduce Dataset to 100 Orthogroups & Rerun `IQ-TREE` (22/12/2026)
+### Reduce Dataset to 100 Orthogroups & Rerun `IQ-TREE`
 
 Because the initial `IQ-TREE` run on 200 orthogroups was taking too long, we interrupted it (`Ctrl+C`), randomly deleted 100 trimmed orthogroup files, and restarted the analysis with a restricted substitution model set (`-mset LG`):
 
