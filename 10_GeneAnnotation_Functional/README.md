@@ -1,6 +1,6 @@
 # 10_GeneAnnotation_Functional
 
-## 1. Extract Representative Longest Protein per Orthogroup (22/12/2026)
+## 1. Extract Representative Longest Protein per Orthogroup
 
 To build a manageable, representative dataset for downstream functional annotation and inter-orthogroup variability analyses (~10,000 orthogroups in `02_disco_OG/`), we run the instructor's `longest` script, which selects only the **longest protein sequence** from each orthogroup.
 
