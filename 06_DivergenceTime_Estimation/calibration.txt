@@ -1,0 +1,4 @@
+Anopheles_stephensi, Culex pipiens pallens	139.5
+Culex_pipiens_pallens,Aedes_aegypti	108.2 
+Zeugodacus_cucurbitae,Drosophila_suzukii	93.4
+Culex_pipiens_pallens,Drosophila_suzukii	251.7
