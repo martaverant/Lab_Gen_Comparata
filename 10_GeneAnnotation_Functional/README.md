@@ -16,7 +16,7 @@ ls | wc -l
 Execute the script provided in class using `bash` (replace `<path_to_longest_script>` with the exact path shared by the instructor):
 
 ```bash
-bash <path_to_longest_script>
+bash /home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/99_scripts/longest_protein_OG.sh
 ```
 
 This generates the output file: **`longest_protein_OGs.txt`** (containing 1 representative sequence per orthogroup — the longest).
