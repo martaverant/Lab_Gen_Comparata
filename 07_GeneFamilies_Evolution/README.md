@@ -51,7 +51,7 @@ head ../../../family_count.tsv
 
 ```bash
 cd ~/Lab_Gen_Comparata
-mkdir -p 07_GeneFamilies_Evolution
+mkdir 07_GeneFamilies_Evolution
 
 # Move family_count.tsv into the new directory
 mv 05_OG.Inference_Phylogenomic/family_count.tsv 07_GeneFamilies_Evolution/
