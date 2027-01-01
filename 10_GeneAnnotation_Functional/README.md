@@ -13,7 +13,7 @@ ls | wc -l
 
 ### Step 2: Run the `longest` Script
 
-Execute the script provided in class using `bash` (replace `<path_to_longest_script>` with the exact path shared by the instructor):
+Execute the script provided in class using `bash`:
 
 ```bash
 bash /home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/99_scripts/longest_protein_OG.sh
