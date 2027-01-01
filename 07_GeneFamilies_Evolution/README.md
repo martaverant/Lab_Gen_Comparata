@@ -1,6 +1,6 @@
 # 07_GeneFamilies_Evolution
 
-## 1. Prepare Gene Family Count Table for `CAFE v5` (21/12/2026)
+## 1. Prepare Gene Family Count Table for `CAFE v5`
 
 While `IQ-TREE` ran in the background, we prepared the gene count input matrix required by **CAFE v5** using OrthoFinder's `Orthogroups.GeneCount.tsv` (located in `05_OG.Inference_Phylogenomic/00_orthofinder/Results_Dec14/Orthogroups/`). Each row represents an orthogroup (gene family), and each column gives the number of sequences per species.
 
